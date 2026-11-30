@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25607.2,
@@ -58,9 +58,10 @@
       "ath_pct_60d": -2.38
     }
   },
-  "market_mood": "neutral",
+  "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
+    "Global macro risk-off (-0.27) \u2014 Overall macro mood is risk-off (-0.27). US Dow +1.2% overnight. Crude -0.7%. USD/INR +0.2%. Notable: Geopolitical confli",
     "PCR low (0.59) \u2014 market complacent, caution"
   ],
   "leading_sectors": [
@@ -76,21 +77,21 @@
   "intraday_regime": "mixed",
   "macro": {
     "date": "2026-11-30",
-    "session": "preopen",
-    "generated_at": "2026-11-30T03:05:42.663928",
-    "global_score": 0.292,
-    "india_score": 0.0,
-    "overall_score": 0.161,
-    "mood": "neutral",
+    "session": "midday",
+    "generated_at": "2026-11-30T06:15:44.480233",
+    "global_score": 0.33,
+    "india_score": -1.0,
+    "overall_score": -0.269,
+    "mood": "risk_off",
     "drivers": [
+      "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+      "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
       "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
       "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
       "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
       "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
       "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
-      "My friends play \u2018credit-card roulette\u2019 to see who pays for dinner \u2014 but one \u2018winner\u2019 still Venmoed me afterward. Should I say something?"
+      "A stock-market bottom could be forming \u2014 but the Fed remains a wild card"
     ],
     "global_cues": {
       "dow": {
@@ -106,30 +107,31 @@
         "chg_pct": 1.6
       },
       "nikkei": {
-        "last": 59465.29,
-        "chg_pct": 1.28
+        "last": 59969.28,
+        "chg_pct": 2.14
       },
       "crude": {
-        "last": 83.57,
-        "chg_pct": 0.59
+        "last": 83.08,
+        "chg_pct": -0.72
       },
       "usdinr": {
-        "last": 92.98,
-        "chg_pct": 0.57
+        "last": 92.6,
+        "chg_pct": 0.16
       },
       "gold": {
-        "last": 3697.3,
-        "chg_pct": 1.59
+        "last": 3639.6,
+        "chg_pct": 2.94
       }
     },
-    "summary": "Overall macro mood is neutral (+0.16). US Dow +1.2% overnight. Crude +0.6%. USD/INR +0.6%. Notable: Geopolitical conflict / war.",
+    "summary": "Overall macro mood is risk-off (-0.27). US Dow +1.2% overnight. Crude -0.7%. USD/INR +0.2%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
     "playbook": [
-      "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
+      "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
+      "Trade-war headlines spook global markets; IT & export names react most."
     ],
     "playbook_bias": "risk_off",
     "article_count": 60
   },
-  "macro_risk_factor": 1.0,
+  "macro_risk_factor": 0.7,
   "fii_dii": {
     "date": "2026-11-30",
     "fii_net_cr": 1634.33,

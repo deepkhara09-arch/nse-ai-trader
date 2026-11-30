@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-08-21T07:45:50.415646",
-    "date": "2026-08-21",
-    "ticker": "BAJFINANCE.NS",
-    "session": "afternoon",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 58.3,
-    "entry": 1092.7,
-    "stop_loss": 1057.02,
-    "target": 1164.06,
-    "reason": "paper afternoon",
-    "patterns": [
-      "bullish_harami",
-      "supertrend_bullish",
-      "bb_midline_support",
-      "stoch_rsi_oversold_reversal",
-      "rsi_bearish_divergence",
-      "full_bullish_alignment"
-    ]
-  },
-  {
     "timestamp": "2026-08-21T07:45:50.416143",
     "date": "2026-08-21",
     "ticker": "SIEMENS.NS",
@@ -21291,6 +21270,26 @@
       "adx_strong_trend_down",
       "engulfing_bearish",
       "pivot_s1_breakdown"
+    ]
+  },
+  {
+    "timestamp": "2026-11-30T09:45:43.148020",
+    "date": "2026-11-30",
+    "ticker": "HOMEFIRST.NS",
+    "session": "intraday_close",
+    "action": "BUY",
+    "signal": "BUY",
+    "confidence": 62.6,
+    "entry": 979.6,
+    "stop_loss": 881.64,
+    "target": 1116.74,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "adx_ranging_market",
+      "bb_lower_bounce",
+      "pivot_s1_breakdown",
+      "full_bearish_alignment",
+      "three_black_crows"
     ]
   }
 ]

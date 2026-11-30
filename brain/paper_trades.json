@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 385.85,
-      "unrealized_pnl": 39.0,
+      "current_price": 387.85,
+      "unrealized_pnl": 15.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -56,8 +56,8 @@
       "view_hist": [
         0,
         0,
-        0,
-        1
+        1,
+        0
       ]
     },
     {
@@ -98,8 +98,8 @@
         "\u26a0 Sector momentum +0.42 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 24% vs stop 59% \u2192 29% win when it resolves, expected -0.2% [unfavourable]"
       ],
-      "current_price": 916.2,
-      "unrealized_pnl": -91.25,
+      "current_price": 921.0,
+      "unrealized_pnl": -115.25,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -157,8 +157,8 @@
         "MACD histogram negative",
         "Broke below Pivot S1 support \u2014 bearish"
       ],
-      "current_price": 986.5,
-      "unrealized_pnl": -70.8,
+      "current_price": 979.6,
+      "unrealized_pnl": -98.4,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -694,16 +694,23 @@
       "capital": 87626.4,
       "open_positions": 3,
       "daily_pnl": 118.21
+    },
+    {
+      "date": "2026-11-30",
+      "portfolio_value": 100603.5,
+      "capital": 87626.4,
+      "open_positions": 3,
+      "daily_pnl": 0.0
     }
   ],
   "daily_pnl_today": 0.0,
-  "last_snapshot_date": "2026-11-27",
+  "last_snapshot_date": "2026-11-30",
   "lifetime_wins": 7,
   "lifetime_losses": 0,
   "lifetime_pnl": 1285.67,
   "last_pnl_reset_date": "2026-11-30",
-  "max_drawdown_pct": 0.09,
-  "current_drawdown_pct": 0.09,
+  "max_drawdown_pct": 0.15,
+  "current_drawdown_pct": 0.15,
   "portfolio_peak": 100753.1,
-  "sessions_since_peak": 1
+  "sessions_since_peak": 2
 }

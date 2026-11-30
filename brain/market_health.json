@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-28",
-  "session": "preclose",
+  "date": "2026-11-30",
+  "session": "preopen",
   "nifty": {
     "symbol": "^NSEI",
-    "value": 25884.5,
-    "day_change_pct": 0.25,
-    "trend_5d": "up",
+    "value": 25607.2,
+    "day_change_pct": -1.07,
+    "trend_5d": "sideways",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -0.42
+    "ath_pct_60d": -1.48
   },
   "vix": {
-    "value": 16.84,
+    "value": 16.55,
     "level": "normal",
-    "percentile_30d": 69.0,
-    "avg_30d": 16.03
+    "percentile_30d": 61.0,
+    "avg_30d": 16.17
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
-    "value": 63535.3,
-    "day_change_pct": -0.26,
-    "trend_5d": "sideways",
+    "value": 63040.9,
+    "day_change_pct": -0.78,
+    "trend_5d": "down",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -2.54,
+    "ath_pct_60d": -3.3,
     "diverging": false
   },
   "sectors": {
     "IT": {
       "symbol": "ITBEES.NS",
-      "value": 37.02,
-      "day_change_pct": 3.55,
+      "value": 36.55,
+      "day_change_pct": -1.27,
       "trend_5d": "strong_up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -2.55
+      "ath_pct_60d": -3.79
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
@@ -43,19 +43,19 @@
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
-      "value": 658.44,
-      "day_change_pct": -0.31,
-      "trend_5d": "up",
+      "value": 653.24,
+      "day_change_pct": -0.79,
+      "trend_5d": "down",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -2.69
+      "ath_pct_60d": -3.46
     },
     "Infra": {
       "symbol": "INFRABEES.NS",
-      "value": 992.58,
-      "day_change_pct": 0.07,
-      "trend_5d": "sideways",
+      "value": 983.64,
+      "day_change_pct": -0.9,
+      "trend_5d": "down",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.49
+      "ath_pct_60d": -2.38
     }
   },
   "market_mood": "neutral",
@@ -65,73 +65,72 @@
   ],
   "leading_sectors": [
     "IT",
-    "Pharma",
-    "Bank"
+    "Pharma"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.75,
-  "lagging_sectors": [],
-  "broad_market_strength": true,
-  "intraday_regime": "mixed",
+  "sector_breadth": 0.5,
+  "lagging_sectors": [
+    "Bank",
+    "Infra"
+  ],
   "macro": {
-    "date": "2026-11-27",
-    "session": "midday",
-    "generated_at": "2026-11-27T06:21:21.474095",
-    "global_score": 0.08,
-    "india_score": -0.5,
-    "overall_score": -0.181,
+    "date": "2026-11-30",
+    "session": "preopen",
+    "generated_at": "2026-11-30T03:05:42.663928",
+    "global_score": 0.292,
+    "india_score": 0.0,
+    "overall_score": 0.161,
     "mood": "neutral",
     "drivers": [
-      "Is the stock market open on Black Friday?",
-      "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
       "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
-      "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "\u2018I\u2019ve been a stay-at-home mom\u2019: I\u2019m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-      "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
+      "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
       "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
-      "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?"
+      "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
+      "My friends play \u2018credit-card roulette\u2019 to see who pays for dinner \u2014 but one \u2018winner\u2019 still Venmoed me afterward. Should I say something?"
     ],
     "global_cues": {
       "dow": {
-        "last": 50182.95,
-        "chg_pct": 0.33
+        "last": 50774.94,
+        "chg_pct": 1.18
       },
       "nasdaq": {
-        "last": 23585.8,
-        "chg_pct": -0.62
+        "last": 24129.5,
+        "chg_pct": 2.31
       },
       "sp500": {
-        "last": 7182.78,
-        "chg_pct": -0.25
+        "last": 7297.49,
+        "chg_pct": 1.6
       },
       "nikkei": {
-        "last": 58627.69,
-        "chg_pct": 1.96
+        "last": 59465.29,
+        "chg_pct": 1.28
       },
       "crude": {
-        "last": 86.29,
-        "chg_pct": 3.12
+        "last": 83.57,
+        "chg_pct": 0.59
       },
       "usdinr": {
-        "last": 92.92,
-        "chg_pct": 0.74
+        "last": 92.98,
+        "chg_pct": 0.57
       },
       "gold": {
-        "last": 3674.3,
-        "chg_pct": 3.92
+        "last": 3697.3,
+        "chg_pct": 1.59
       }
     },
-    "summary": "Overall macro mood is neutral (-0.18). US Dow +0.3% overnight. Crude +3.1%. USD/INR +0.7%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is neutral (+0.16). US Dow +1.2% overnight. Crude +0.6%. USD/INR +0.6%. Notable: Geopolitical conflict / war.",
     "playbook": [
-      "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
-      "Trade-war headlines spook global markets; IT & export names react most."
+      "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],
     "playbook_bias": "risk_off",
     "article_count": 60
   },
   "macro_risk_factor": 1.0,
   "fii_dii": {
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "fii_net_cr": 1634.33,
     "dii_net_cr": -556.42,
     "combined_net_cr": 1077.91,
@@ -139,12 +138,6 @@
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-10-21",
-        "fii": -1148.64,
-        "dii": 3201.19,
-        "combined": 2052.55
-      },
       {
         "date": "2026-10-22",
         "fii": 1022.32,
@@ -318,11 +311,17 @@
         "fii": 1634.33,
         "dii": -556.42,
         "combined": 1077.91
+      },
+      {
+        "date": "2026-11-30",
+        "fii": 1634.33,
+        "dii": -556.42,
+        "combined": 1077.91
       }
     ]
   },
   "pcr": {
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "pcr": 0.588,
     "reading": "complacent_caution",
     "total_pe_oi": 2332563,

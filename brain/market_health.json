@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "session": "intraday_close",
+  "date": "2026-12-02",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 26150.55,
@@ -36,11 +36,11 @@
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 30.09,
-      "day_change_pct": 1.28,
-      "trend_5d": "strong_up",
+      "value": 30.46,
+      "day_change_pct": 1.23,
+      "trend_5d": "up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.7
+      "ath_pct_60d": -1.23
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
@@ -62,7 +62,6 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Nifty choppy intraday \u2014 wait for cleaner setups",
     "Global macro risk-off (-0.22) \u2014 Overall macro mood is risk-off (-0.22). US Dow +0.1% overnight. Crude -0.8%. USD/INR -1.0%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [
@@ -74,7 +73,7 @@
   "sector_breadth": 0.75,
   "lagging_sectors": [],
   "broad_market_strength": true,
-  "intraday_regime": "choppy",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-01",
     "session": "midday",
@@ -133,20 +132,14 @@
   },
   "macro_risk_factor": 0.7,
   "fii_dii": {
-    "date": "2026-12-01",
-    "fii_net_cr": 6305.37,
-    "dii_net_cr": -2305.55,
-    "combined_net_cr": 3999.82,
-    "signal": "strong_inflow",
+    "date": "2026-12-02",
+    "fii_net_cr": 604.06,
+    "dii_net_cr": -119.36,
+    "combined_net_cr": 484.7,
+    "signal": "neutral",
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-10-23",
-        "fii": -3458.7,
-        "dii": 2891.32,
-        "combined": -567.38
-      },
       {
         "date": "2026-10-26",
         "fii": 887.65,
@@ -320,22 +313,27 @@
         "fii": 6305.37,
         "dii": -2305.55,
         "combined": 3999.82
+      },
+      {
+        "date": "2026-12-02",
+        "fii": 604.06,
+        "dii": -119.36,
+        "combined": 484.7
       }
     ]
   },
-  "flow_tailwind": true,
   "pcr": {
-    "date": "2026-12-01",
-    "pcr": 1.266,
-    "reading": "bullish_bias",
-    "total_pe_oi": 3364315,
-    "total_ce_oi": 2656814,
-    "spot": 26150.55,
+    "date": "2026-12-02",
+    "pcr": 0.772,
+    "reading": "bearish_bias",
+    "total_pe_oi": 2677639,
+    "total_ce_oi": 3467140,
+    "spot": 25893.25,
     "max_pain": 25900.0,
-    "max_pain_dist_pct": 0.96,
-    "oi_bias": "put_heavy_support",
+    "max_pain_dist_pct": -0.03,
+    "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""
   },
-  "oi_note": "Heavy put OI below spot \u2014 option writers see a floor (bullish lean)"
+  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
 }

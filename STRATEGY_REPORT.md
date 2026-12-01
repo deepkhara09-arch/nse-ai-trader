@@ -1,5 +1,5 @@
 # NSE AI Trader — Strategy Report
-> Updated: 2026-12-01 &nbsp;|&nbsp; Day 66 &nbsp;|&nbsp; Phase: paper_trading
+> Updated: 2026-12-02 &nbsp;|&nbsp; Day 67 &nbsp;|&nbsp; Phase: paper_trading
 
 ---
 
@@ -29,15 +29,15 @@ Check back after the paper trading phase accumulates enough data.
 - HOMEFIRST.NS
 - ADANIPORTS.NS
 - UNIONBANK.NS
-- POWERGRID.NS
-- IDFCFIRSTB.NS
 - BANDHANBNK.NS
 - VBL.NS
 - ADANIGREEN.NS
-- PAYTM.NS
 - COALINDIA.NS
 - ONGC.NS
 - LICI.NS
+- ASIANPAINT.NS
+- NESTLEIND.NS
+- TITAN.NS
 
 ---
 

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 26150.55,
@@ -62,7 +62,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.21) \u2014 Overall macro mood is risk-off (-0.21). US Dow +0.1% overnight. Crude +0.8%. USD/INR -0.8%. Notable: Geopolitical confli"
+    "Global macro risk-off (-0.22) \u2014 Overall macro mood is risk-off (-0.22). US Dow +0.1% overnight. Crude -0.8%. USD/INR -1.0%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [
     "IT",
@@ -77,11 +77,11 @@
   "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-01",
-    "session": "preopen",
-    "generated_at": "2026-12-01T03:05:47.132853",
-    "global_score": 0.433,
+    "session": "midday",
+    "generated_at": "2026-12-01T06:21:28.278850",
+    "global_score": 0.416,
     "india_score": -1.0,
-    "overall_score": -0.212,
+    "overall_score": -0.221,
     "mood": "risk_off",
     "drivers": [
       "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
@@ -107,23 +107,23 @@
         "chg_pct": 0.65
       },
       "nikkei": {
-        "last": 60454.41,
-        "chg_pct": 0.64
+        "last": 60427.89,
+        "chg_pct": 0.59
       },
       "crude": {
-        "last": 83.05,
-        "chg_pct": 0.79
+        "last": 82.4,
+        "chg_pct": -0.82
       },
       "usdinr": {
-        "last": 92.29,
-        "chg_pct": -0.75
+        "last": 92.04,
+        "chg_pct": -1.02
       },
       "gold": {
-        "last": 3643.4,
-        "chg_pct": -0.61
+        "last": 3665.8,
+        "chg_pct": 0.72
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.21). US Dow +0.1% overnight. Crude +0.8%. USD/INR -0.8%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is risk-off (-0.22). US Dow +0.1% overnight. Crude -0.8%. USD/INR -1.0%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
     "playbook": [
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
       "Trade-war headlines spook global markets; IT & export names react most."

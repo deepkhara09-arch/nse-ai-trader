@@ -1,27 +1,28 @@
 {
-  "date": "2026-11-30",
-  "session": "intraday_close",
+  "date": "2026-12-01",
+  "session": "preopen",
   "nifty": {
     "symbol": "^NSEI",
-    "value": 25607.2,
-    "day_change_pct": -1.07,
-    "trend_5d": "sideways",
+    "value": 26150.55,
+    "day_change_pct": 2.12,
+    "trend_5d": "strong_up",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -1.48
+    "ath_pct_60d": 0.0,
+    "intraday_surge": true
   },
   "vix": {
-    "value": 16.55,
+    "value": 16.16,
     "level": "normal",
-    "percentile_30d": 61.0,
-    "avg_30d": 16.17
+    "percentile_30d": 50.0,
+    "avg_30d": 16.25
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
-    "value": 63040.9,
-    "day_change_pct": -0.78,
-    "trend_5d": "down",
+    "value": 64787.15,
+    "day_change_pct": 2.77,
+    "trend_5d": "strong_up",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -3.3,
+    "ath_pct_60d": -0.62,
     "diverging": false
   },
   "sectors": {
@@ -35,11 +36,11 @@
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 29.71,
-      "day_change_pct": -0.54,
-      "trend_5d": "up",
+      "value": 30.09,
+      "day_change_pct": 1.28,
+      "trend_5d": "strong_up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -2.94
+      "ath_pct_60d": -1.7
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
@@ -61,8 +62,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.27) \u2014 Overall macro mood is risk-off (-0.27). US Dow +1.2% overnight. Crude -0.7%. USD/INR +0.2%. Notable: Geopolitical confli",
-    "PCR low (0.59) \u2014 market complacent, caution"
+    "Global macro risk-off (-0.21) \u2014 Overall macro mood is risk-off (-0.21). US Dow +0.1% overnight. Crude +0.8%. USD/INR -0.8%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [
     "IT",
@@ -74,56 +74,56 @@
     "Bank",
     "Infra"
   ],
-  "intraday_regime": "trending_up",
+  "intraday_regime": "mixed",
   "macro": {
-    "date": "2026-11-30",
-    "session": "midday",
-    "generated_at": "2026-11-30T06:15:44.480233",
-    "global_score": 0.33,
+    "date": "2026-12-01",
+    "session": "preopen",
+    "generated_at": "2026-12-01T03:05:47.132853",
+    "global_score": 0.433,
     "india_score": -1.0,
-    "overall_score": -0.269,
+    "overall_score": -0.212,
     "mood": "risk_off",
     "drivers": [
-      "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
-      "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
-      "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
-      "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
+      "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
       "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "A stock-market bottom could be forming \u2014 but the Fed remains a wild card"
+      "These were the worst-performing stocks during a November marked by market mood swings",
+      "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear.",
+      "The S&P 500\u2019s 200-day moving average used to predict bear markets. Not anymore \u2014 here\u2019s what broke it.",
+      "Micron\u2019s stock took a beating in November. Here\u2019s how December could change its fortunes."
     ],
     "global_cues": {
       "dow": {
-        "last": 50774.94,
-        "chg_pct": 1.18
+        "last": 50823.73,
+        "chg_pct": 0.1
       },
       "nasdaq": {
-        "last": 24129.5,
-        "chg_pct": 2.31
+        "last": 24479.21,
+        "chg_pct": 1.45
       },
       "sp500": {
-        "last": 7297.49,
-        "chg_pct": 1.6
+        "last": 7344.73,
+        "chg_pct": 0.65
       },
       "nikkei": {
-        "last": 59969.28,
-        "chg_pct": 2.14
+        "last": 60454.41,
+        "chg_pct": 0.64
       },
       "crude": {
-        "last": 83.08,
-        "chg_pct": -0.72
+        "last": 83.05,
+        "chg_pct": 0.79
       },
       "usdinr": {
-        "last": 92.6,
-        "chg_pct": 0.16
+        "last": 92.29,
+        "chg_pct": -0.75
       },
       "gold": {
-        "last": 3639.6,
-        "chg_pct": 2.94
+        "last": 3643.4,
+        "chg_pct": -0.61
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.27). US Dow +1.2% overnight. Crude -0.7%. USD/INR +0.2%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is risk-off (-0.21). US Dow +0.1% overnight. Crude +0.8%. USD/INR -0.8%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
     "playbook": [
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
       "Trade-war headlines spook global markets; IT & export names react most."
@@ -133,20 +133,14 @@
   },
   "macro_risk_factor": 0.7,
   "fii_dii": {
-    "date": "2026-11-30",
-    "fii_net_cr": 1634.33,
-    "dii_net_cr": -556.42,
-    "combined_net_cr": 1077.91,
-    "signal": "inflow",
+    "date": "2026-12-01",
+    "fii_net_cr": 6305.37,
+    "dii_net_cr": -2305.55,
+    "combined_net_cr": 3999.82,
+    "signal": "strong_inflow",
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-10-22",
-        "fii": 1022.32,
-        "dii": 1614.32,
-        "combined": 2636.64
-      },
       {
         "date": "2026-10-23",
         "fii": -3458.7,
@@ -320,21 +314,28 @@
         "fii": 1634.33,
         "dii": -556.42,
         "combined": 1077.91
+      },
+      {
+        "date": "2026-12-01",
+        "fii": 6305.37,
+        "dii": -2305.55,
+        "combined": 3999.82
       }
     ]
   },
+  "flow_tailwind": true,
   "pcr": {
-    "date": "2026-11-30",
-    "pcr": 0.588,
-    "reading": "complacent_caution",
-    "total_pe_oi": 2332563,
-    "total_ce_oi": 3965365,
-    "spot": 25607.2,
-    "max_pain": 25700.0,
-    "max_pain_dist_pct": -0.36,
-    "oi_bias": "call_heavy_resistance",
+    "date": "2026-12-01",
+    "pcr": 1.266,
+    "reading": "bullish_bias",
+    "total_pe_oi": 3364315,
+    "total_ce_oi": 2656814,
+    "spot": 26150.55,
+    "max_pain": 25900.0,
+    "max_pain_dist_pct": 0.96,
+    "oi_bias": "put_heavy_support",
     "ok": true,
     "error": ""
   },
-  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
+  "oi_note": "Heavy put OI below spot \u2014 option writers see a floor (bullish lean)"
 }

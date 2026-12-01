@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 66,
-  "session": "intraday_close",
+  "session": "preopen",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-11-04",
   "last_counted_date": "2026-11-04",
   "cohort_last_tick_date": "2026-11-04",
-  "last_updated": "2026-11-30T09:45:43.205382",
+  "last_updated": "2026-12-01T03:05:48.670528",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 183.67
   },
   "brain_notes": [
-    "[2026-08-21] Cohort batch #28 complete \u2014 30 candidates ready",
     "[2026-08-24] Pre-open macro: neutral (-0.03)",
     "[2026-08-24] Focus refresh \u2014 promoted: ['BANKBARODA', 'LT', 'RELIANCE'] | demoted: ['NTPC', 'BAJFINANCE', 'MARICO']",
     "[2026-08-25] Pre-open macro: risk_on (+0.49)",
@@ -167,7 +166,8 @@
     "[2026-11-25] Pre-open macro: neutral (+0.20)",
     "[2026-11-26] Pre-open macro: risk_on (+0.31)",
     "[2026-11-27] Pre-open macro: neutral (-0.18)",
-    "[2026-11-30] Pre-open macro: neutral (+0.16)"
+    "[2026-11-30] Pre-open macro: neutral (+0.16)",
+    "[2026-12-01] Pre-open macro: risk_off (-0.21)"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -397,10 +397,6 @@
     "scored_date": "2026-11-04"
   },
   "sessions_done": {
-    "preopen": "2026-11-30",
-    "morning": "2026-11-30",
-    "midday": "2026-11-30",
-    "afternoon": "2026-11-30",
-    "intraday_close": "2026-11-30"
+    "preopen": "2026-12-01"
   }
 }

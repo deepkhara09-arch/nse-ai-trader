@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25893.25,
@@ -60,7 +60,9 @@
   },
   "market_mood": "neutral",
   "trade_allowed": true,
-  "warnings": [],
+  "warnings": [
+    "Nifty choppy intraday \u2014 wait for cleaner setups"
+  ],
   "leading_sectors": [
     "IT",
     "Pharma",
@@ -70,7 +72,7 @@
   "sector_breadth": 0.75,
   "lagging_sectors": [],
   "broad_market_strength": true,
-  "intraday_regime": "mixed",
+  "intraday_regime": "choppy",
   "macro": {
     "date": "2026-12-02",
     "session": "midday",
@@ -321,13 +323,13 @@
   },
   "pcr": {
     "date": "2026-12-02",
-    "pcr": 0.772,
+    "pcr": 0.686,
     "reading": "bearish_bias",
-    "total_pe_oi": 2677639,
-    "total_ce_oi": 3467140,
-    "spot": 25893.25,
-    "max_pain": 25900.0,
-    "max_pain_dist_pct": -0.03,
+    "total_pe_oi": 1660527,
+    "total_ce_oi": 2419129,
+    "spot": 25670.0,
+    "max_pain": 25700.0,
+    "max_pain_dist_pct": -0.12,
     "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""

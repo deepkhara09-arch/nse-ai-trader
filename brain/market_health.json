@@ -1,28 +1,27 @@
 {
   "date": "2026-12-02",
-  "session": "preclose",
+  "session": "preopen",
   "nifty": {
     "symbol": "^NSEI",
-    "value": 26150.55,
-    "day_change_pct": 2.12,
-    "trend_5d": "strong_up",
+    "value": 25893.25,
+    "day_change_pct": -0.98,
+    "trend_5d": "sideways",
     "trend_20d": "strong_up",
-    "ath_pct_60d": 0.0,
-    "intraday_surge": true
+    "ath_pct_60d": -0.98
   },
   "vix": {
-    "value": 16.16,
+    "value": 15.77,
     "level": "normal",
-    "percentile_30d": 50.0,
-    "avg_30d": 16.25
+    "percentile_30d": 45.0,
+    "avg_30d": 16.23
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
-    "value": 64787.15,
-    "day_change_pct": 2.77,
-    "trend_5d": "strong_up",
+    "value": 64168.05,
+    "day_change_pct": -0.96,
+    "trend_5d": "sideways",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -0.62,
+    "ath_pct_60d": -1.57,
     "diverging": false
   },
   "sectors": {
@@ -59,11 +58,9 @@
       "ath_pct_60d": -1.71
     }
   },
-  "market_mood": "bearish",
+  "market_mood": "neutral",
   "trade_allowed": true,
-  "warnings": [
-    "Global macro risk-off (-0.22) \u2014 Overall macro mood is risk-off (-0.22). US Dow +0.1% overnight. Crude -0.8%. USD/INR -1.0%. Notable: Geopolitical confli"
-  ],
+  "warnings": [],
   "leading_sectors": [
     "IT",
     "Pharma",
@@ -75,62 +72,62 @@
   "broad_market_strength": true,
   "intraday_regime": "mixed",
   "macro": {
-    "date": "2026-12-01",
-    "session": "midday",
-    "generated_at": "2026-12-01T06:21:28.278850",
-    "global_score": 0.416,
-    "india_score": -1.0,
-    "overall_score": -0.221,
-    "mood": "risk_off",
+    "date": "2026-12-02",
+    "session": "preopen",
+    "generated_at": "2026-12-02T03:05:43.714448",
+    "global_score": 0.249,
+    "india_score": 0.0,
+    "overall_score": 0.137,
+    "mood": "neutral",
     "drivers": [
+      "Warren Buffett, the world\u2019s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+      "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market",
       "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-      "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
-      "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "These were the worst-performing stocks during a November marked by market mood swings",
-      "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear.",
-      "The S&P 500\u2019s 200-day moving average used to predict bear markets. Not anymore \u2014 here\u2019s what broke it.",
-      "Micron\u2019s stock took a beating in November. Here\u2019s how December could change its fortunes."
+      "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
+      "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+      "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "All I want for Christmas is cash. How can I ask for money without sounding greedy?"
     ],
     "global_cues": {
       "dow": {
-        "last": 50823.73,
-        "chg_pct": 0.1
+        "last": 50935.33,
+        "chg_pct": 0.22
       },
       "nasdaq": {
-        "last": 24479.21,
-        "chg_pct": 1.45
+        "last": 24800.05,
+        "chg_pct": 1.31
       },
       "sp500": {
-        "last": 7344.73,
-        "chg_pct": 0.65
+        "last": 7404.2,
+        "chg_pct": 0.81
       },
       "nikkei": {
-        "last": 60427.89,
-        "chg_pct": 0.59
+        "last": 61357.52,
+        "chg_pct": 1.66
       },
       "crude": {
-        "last": 82.4,
-        "chg_pct": -0.82
+        "last": 86.55,
+        "chg_pct": 0.16
       },
       "usdinr": {
-        "last": 92.04,
-        "chg_pct": -1.02
+        "last": 92.49,
+        "chg_pct": 0.24
       },
       "gold": {
-        "last": 3665.8,
-        "chg_pct": 0.72
+        "last": 3601.4,
+        "chg_pct": -0.72
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.22). US Dow +0.1% overnight. Crude -0.8%. USD/INR -1.0%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is neutral (+0.14). US Dow +0.2% overnight. Crude +0.2%. USD/INR +0.2%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war.",
     "playbook": [
-      "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
-      "Trade-war headlines spook global markets; IT & export names react most."
+      "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
+      "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],
     "playbook_bias": "risk_off",
     "article_count": 60
   },
-  "macro_risk_factor": 0.7,
+  "macro_risk_factor": 1.0,
   "fii_dii": {
     "date": "2026-12-02",
     "fii_net_cr": 604.06,

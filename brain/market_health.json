@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "session": "afternoon",
+  "session": "intraday_close",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25670.0,
@@ -27,11 +27,11 @@
   "sectors": {
     "IT": {
       "symbol": "ITBEES.NS",
-      "value": 37.1,
-      "day_change_pct": -0.05,
-      "trend_5d": "strong_up",
-      "trend_20d": "up",
-      "ath_pct_60d": -2.34
+      "value": 36.18,
+      "day_change_pct": -2.48,
+      "trend_5d": "down",
+      "trend_20d": "sideways",
+      "ath_pct_60d": -4.76
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
@@ -43,19 +43,19 @@
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
-      "value": 666.79,
-      "day_change_pct": 0.52,
-      "trend_5d": "up",
+      "value": 658.67,
+      "day_change_pct": -1.22,
+      "trend_5d": "sideways",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.46
+      "ath_pct_60d": -2.66
     },
     "Infra": {
       "symbol": "INFRABEES.NS",
-      "value": 994.54,
-      "day_change_pct": 0.36,
-      "trend_5d": "sideways",
-      "trend_20d": "strong_up",
-      "ath_pct_60d": -1.36
+      "value": 975.08,
+      "day_change_pct": -1.96,
+      "trend_5d": "down",
+      "trend_20d": "up",
+      "ath_pct_60d": -3.29
     }
   },
   "market_mood": "bearish",
@@ -65,14 +65,14 @@
     "Global macro risk-off (-0.45) \u2014 Overall macro mood is risk-off (-0.45). US Dow +0.6% overnight. Crude +0.7%. USD/INR +0.4%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [
-    "IT",
-    "Pharma",
-    "Bank"
+    "Pharma"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.75,
-  "lagging_sectors": [],
-  "broad_market_strength": true,
+  "sector_breadth": 0.25,
+  "lagging_sectors": [
+    "IT",
+    "Infra"
+  ],
   "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-03",

@@ -55,7 +55,7 @@
       },
       "view_hist": [
         0,
-        0,
+        1,
         1,
         1
       ]
@@ -98,8 +98,8 @@
         "\u26a0 Sector momentum +0.42 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 24% vs stop 59% \u2192 29% win when it resolves, expected -0.2% [unfavourable]"
       ],
-      "current_price": 913.2,
-      "unrealized_pnl": -76.25,
+      "current_price": 913.0,
+      "unrealized_pnl": -75.25,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -157,8 +157,8 @@
         "MACD histogram negative",
         "Broke below Pivot S1 support \u2014 bearish"
       ],
-      "current_price": 960.15,
-      "unrealized_pnl": -176.2,
+      "current_price": 964.5,
+      "unrealized_pnl": -158.8,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -715,16 +715,23 @@
       "capital": 87626.4,
       "open_positions": 3,
       "daily_pnl": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "portfolio_value": 100559.7,
+      "capital": 87626.4,
+      "open_positions": 3,
+      "daily_pnl": 0.0
     }
   ],
   "daily_pnl_today": 0.0,
-  "last_snapshot_date": "2026-12-02",
+  "last_snapshot_date": "2026-12-03",
   "lifetime_wins": 7,
   "lifetime_losses": 0,
   "lifetime_pnl": 1285.67,
   "last_pnl_reset_date": "2026-12-03",
   "max_drawdown_pct": 0.26,
-  "current_drawdown_pct": 0.18,
+  "current_drawdown_pct": 0.19,
   "portfolio_peak": 100753.1,
-  "sessions_since_peak": 4
+  "sessions_since_peak": 5
 }

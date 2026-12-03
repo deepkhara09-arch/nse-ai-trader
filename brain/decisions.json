@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-08-21T07:45:50.418276",
-    "date": "2026-08-21",
-    "ticker": "DMART.NS",
-    "session": "afternoon",
-    "action": "SELL",
-    "signal": "SELL",
-    "confidence": 55.5,
-    "entry": 3884.0,
-    "stop_loss": 3996.33,
-    "target": 3659.34,
-    "reason": "paper afternoon",
-    "patterns": [
-      "low_volume_drift",
-      "pivot_s1_breakdown",
-      "full_bearish_alignment",
-      "three_black_crows",
-      "ema_death_cross",
-      "adx_ranging_market"
-    ]
-  },
-  {
     "timestamp": "2026-08-21T09:45:37.591803",
     "date": "2026-08-21",
     "ticker": "ABCAPITAL.NS",
@@ -21298,6 +21277,29 @@
       "adx_strong_trend_down",
       "inside_bar",
       "pivot_s1_breakdown"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T09:57:18.586050",
+    "date": "2026-12-03",
+    "ticker": "COALINDIA.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 76.0,
+    "entry": 389.8,
+    "stop_loss": 400.23,
+    "target": 365.46,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "inside_bar",
+      "rsi_bearish_divergence",
+      "pivot_s1_breakdown",
+      "engulfing_bearish",
+      "tweezer_top",
+      "full_bearish_alignment",
+      "adx_strong_trend_down",
+      "early_recovery"
     ]
   }
 ]

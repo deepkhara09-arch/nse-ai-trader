@@ -1,25 +1,5 @@
 [
   {
-    "timestamp": "2026-08-21T07:45:50.416143",
-    "date": "2026-08-21",
-    "ticker": "SIEMENS.NS",
-    "session": "afternoon",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 54.4,
-    "entry": 3901.4,
-    "stop_loss": 3743.05,
-    "target": 4218.09,
-    "reason": "paper afternoon",
-    "patterns": [
-      "inside_bar",
-      "low_volume_drift",
-      "pivot_point_test",
-      "adx_strong_trend_up",
-      "full_bullish_alignment"
-    ]
-  },
-  {
     "timestamp": "2026-08-21T07:45:50.416765",
     "date": "2026-08-21",
     "ticker": "SHRIRAMFIN.NS",
@@ -21290,6 +21270,28 @@
       "pivot_s1_breakdown",
       "full_bearish_alignment",
       "three_black_crows"
+    ]
+  },
+  {
+    "timestamp": "2026-12-03T04:17:23.157866",
+    "date": "2026-12-03",
+    "ticker": "COALINDIA.NS",
+    "session": "morning",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 64.2,
+    "entry": 391.7,
+    "stop_loss": 402.13,
+    "target": 367.36,
+    "reason": "paper morning",
+    "patterns": [
+      "early_recovery",
+      "full_bearish_alignment",
+      "inside_bar",
+      "rsi_bearish_divergence",
+      "pivot_point_test",
+      "adx_strong_trend_down",
+      "tweezer_top"
     ]
   }
 ]

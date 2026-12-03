@@ -7,36 +7,6 @@
       "patterns": "three_black_crows, bb_lower_bounce",
       "rsi": 21.8
     },
-    "queued_at": "2026-11-30T07:45:56.394388"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_point_test, engulfing_bearish mean for a swing trade on COALINDIA? Current RSI=45, MACD hist=-0.7488, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "COALINDIA.NS",
-      "signal": "SELL",
-      "patterns": "pivot_point_test, engulfing_bearish",
-      "rsi": 44.6
-    },
-    "queued_at": "2026-11-30T07:45:56.418694"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_point_test, engulfing_bearish mean for a swing trade on COALINDIA? Current RSI=45, MACD hist=-0.7488, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "COALINDIA.NS",
-      "signal": "SELL",
-      "patterns": "pivot_point_test, engulfing_bearish",
-      "rsi": 44.6
-    },
-    "queued_at": "2026-11-30T07:45:56.437927"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of three_black_crows, bb_lower_bounce mean for a swing trade on HOMEFIRST? Current RSI=22, MACD hist=-7.1180, Vol=1.4x average. Signal is BUY.",
-    "context": {
-      "ticker": "HOMEFIRST.NS",
-      "signal": "BUY",
-      "patterns": "three_black_crows, bb_lower_bounce",
-      "rsi": 21.8
-    },
     "queued_at": "2026-11-30T07:45:56.472940"
   },
   {
@@ -98,5 +68,35 @@
       "rsi": 21.8
     },
     "queued_at": "2026-12-01T03:05:48.890179"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of inside_bar, rsi_bearish_divergence, pivot_point_test mean for a swing trade on COALINDIA? Current RSI=34, MACD hist=+0.2153, Vol=0.6x average. Signal is SELL.",
+    "context": {
+      "ticker": "COALINDIA.NS",
+      "signal": "SELL",
+      "patterns": "inside_bar, rsi_bearish_divergence, pivot_point_test",
+      "rsi": 34.2
+    },
+    "queued_at": "2026-12-03T04:17:23.157560"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of inside_bar, rsi_bearish_divergence, pivot_point_test mean for a swing trade on COALINDIA? Current RSI=34, MACD hist=+0.2153, Vol=0.6x average. Signal is SELL.",
+    "context": {
+      "ticker": "COALINDIA.NS",
+      "signal": "SELL",
+      "patterns": "inside_bar, rsi_bearish_divergence, pivot_point_test",
+      "rsi": 34.2
+    },
+    "queued_at": "2026-12-03T04:17:23.183153"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of inside_bar, rsi_bearish_divergence, pivot_point_test mean for a swing trade on COALINDIA? Current RSI=34, MACD hist=+0.2153, Vol=0.6x average. Signal is SELL.",
+    "context": {
+      "ticker": "COALINDIA.NS",
+      "signal": "SELL",
+      "patterns": "inside_bar, rsi_bearish_divergence, pivot_point_test",
+      "rsi": 34.2
+    },
+    "queued_at": "2026-12-03T04:17:23.307177"
   }
 ]

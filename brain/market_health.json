@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "session": "midday",
+  "session": "afternoon",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25670.0,
@@ -62,7 +62,6 @@
   "trade_allowed": true,
   "warnings": [
     "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
-    "Nifty in intraday downtrend \u2014 avoid new longs this session",
     "Global macro risk-off (-0.45) \u2014 Overall macro mood is risk-off (-0.45). US Dow +0.6% overnight. Crude +0.7%. USD/INR +0.4%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [
@@ -74,7 +73,7 @@
   "sector_breadth": 0.75,
   "lagging_sectors": [],
   "broad_market_strength": true,
-  "intraday_regime": "trending_down",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-03",
     "session": "midday",

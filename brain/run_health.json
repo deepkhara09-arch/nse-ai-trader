@@ -1,11 +1,44 @@
 {
-  "issues": [],
-  "counts": {},
+  "issues": [
+    {
+      "ts": "2026-12-04 08:41 IST",
+      "session": "preopen",
+      "component": "fii_dii",
+      "detail": "NSE FII/DII",
+      "message": "HTTP 403"
+    },
+    {
+      "ts": "2026-12-04 08:41 IST",
+      "session": "",
+      "component": "options_flow",
+      "detail": "NIFTY option chain",
+      "message": "contract-info HTTP 403"
+    },
+    {
+      "ts": "2026-12-04 08:41 IST",
+      "session": "preopen",
+      "component": "options_flow",
+      "detail": "NIFTY option chain",
+      "message": "contract-info HTTP 403"
+    }
+  ],
+  "counts": {
+    "fii_dii": {
+      "total": 1,
+      "last_seen": "2026-12-04 08:41 IST",
+      "last_session": "preopen"
+    },
+    "options_flow": {
+      "total": 2,
+      "last_seen": "2026-12-04 08:41 IST",
+      "last_session": "preopen"
+    }
+  },
   "last_run": {
-    "date": "2026-12-03",
-    "session": "intraday_close",
-    "finished_at": "2026-12-03 15:27 IST",
-    "ok": true,
-    "issue_count": 0
+    "date": "2026-12-04",
+    "session": "preopen",
+    "finished_at": "2026-12-04 08:41 IST",
+    "ok": false,
+    "issue_count": 3
   }
 }

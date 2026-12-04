@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "session": "intraday_close",
+  "date": "2026-12-05",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25648.5,
@@ -35,11 +35,11 @@
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 30.68,
-      "day_change_pct": 0.99,
-      "trend_5d": "strong_up",
+      "value": 30.79,
+      "day_change_pct": 0.36,
+      "trend_5d": "up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.45
+      "ath_pct_60d": -1.31
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
@@ -127,20 +127,14 @@
   },
   "macro_risk_factor": 1.0,
   "fii_dii": {
-    "date": "2026-12-03",
-    "fii_net_cr": 1288.4,
-    "dii_net_cr": 2268.03,
-    "combined_net_cr": 3556.43,
-    "signal": "strong_inflow",
+    "date": "2026-12-05",
+    "fii_net_cr": -456.31,
+    "dii_net_cr": 743.19,
+    "combined_net_cr": 286.88,
+    "signal": "neutral",
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-10-27",
-        "fii": -1462.49,
-        "dii": 2609.57,
-        "combined": 1147.08
-      },
       {
         "date": "2026-10-28",
         "fii": 4240.39,
@@ -314,22 +308,26 @@
         "fii": 1288.4,
         "dii": 2268.03,
         "combined": 3556.43
+      },
+      {
+        "date": "2026-12-05",
+        "fii": -456.31,
+        "dii": 743.19,
+        "combined": 286.88
       }
     ]
   },
-  "flow_tailwind": true,
   "pcr": {
-    "date": "2026-12-03",
-    "pcr": 0.679,
-    "reading": "bearish_bias",
-    "total_pe_oi": 1624660,
-    "total_ce_oi": 2391900,
-    "spot": 25670.0,
+    "date": "2026-12-05",
+    "pcr": 0.903,
+    "reading": "neutral",
+    "total_pe_oi": 2572747,
+    "total_ce_oi": 2850314,
+    "spot": 25698.9,
     "max_pain": 25700.0,
-    "max_pain_dist_pct": -0.12,
-    "oi_bias": "call_heavy_resistance",
+    "max_pain_dist_pct": -0.0,
+    "oi_bias": "balanced",
     "ok": true,
     "error": ""
-  },
-  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "capital": 87626.39667,
+  "capital": 82270.07667000001,
   "open_positions": [
     {
       "ticker": "COALINDIA.NS",
@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 388.8,
-      "unrealized_pnl": 3.6,
+      "current_price": 389.15,
+      "unrealized_pnl": -0.6,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -98,8 +98,8 @@
         "\u26a0 Sector momentum +0.42 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 24% vs stop 59% \u2192 29% win when it resolves, expected -0.2% [unfavourable]"
       ],
-      "current_price": 914.3,
-      "unrealized_pnl": -81.75,
+      "current_price": 915.25,
+      "unrealized_pnl": -86.5,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -157,8 +157,8 @@
         "MACD histogram negative",
         "Broke below Pivot S1 support \u2014 bearish"
       ],
-      "current_price": 957.9,
-      "unrealized_pnl": -185.2,
+      "current_price": 958.2,
+      "unrealized_pnl": -184.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -179,6 +179,57 @@
         0,
         0
       ]
+    },
+    {
+      "ticker": "ONGC.NS",
+      "sector": "Energy",
+      "open_date": "2026-12-07",
+      "open_session": "morning",
+      "action": "SELL",
+      "entry": 223.18,
+      "qty": 24,
+      "invested": 5356.32,
+      "stop_loss": 230.97,
+      "target": 212.27,
+      "style": "swing",
+      "confidence": 70.2,
+      "patterns": [
+        "near_52w_low",
+        "bearish_harami",
+        "ema_death_cross",
+        "full_bearish_alignment",
+        "low_volume_drift",
+        "pivot_point_test",
+        "inside_bar",
+        "tweezer_top"
+      ],
+      "buy_reasons": [
+        "RSI=43 in healthy buy zone",
+        "Positive news sentiment (0.25, news 0.6x reliable here)",
+        "All EMAs stacked bearish",
+        "MACD histogram negative",
+        "Candlestick: bearish harami",
+        "Candlestick: tweezer top",
+        "In a long-term strong downtrend (2yr)",
+        "\u2713 Daily setup aligned with the higher-timeframe trend",
+        "Monte Carlo (3000 paths): hits target 18% vs stop 33% \u2192 35% win when it resolves, expected +0.0% [unfavourable]"
+      ],
+      "current_price": 223.18,
+      "unrealized_pnl": 0.0,
+      "max_held_days": 40,
+      "vol_regime_pct": 0.09,
+      "entry_market": {
+        "nifty_trend": "down",
+        "vix": 15.06,
+        "mood": "bearish",
+        "regime": "choppy",
+        "sector_momentum": -0.193,
+        "delivery_signal": "neutral",
+        "rsi": 42.6,
+        "mtf_alignment": "aligned",
+        "opposing_ratio": 0.14,
+        "hist_long_trend": "strong_downtrend"
+      }
     }
   ],
   "closed_trades": [
@@ -736,7 +787,7 @@
   "lifetime_wins": 7,
   "lifetime_losses": 0,
   "lifetime_pnl": 1285.67,
-  "last_pnl_reset_date": "2026-12-04",
+  "last_pnl_reset_date": "2026-12-07",
   "max_drawdown_pct": 0.26,
   "current_drawdown_pct": 0.21,
   "portfolio_peak": 100753.1,

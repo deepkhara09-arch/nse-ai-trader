@@ -2,10 +2,6 @@
   "Energy": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.323
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.342
       },
@@ -120,12 +116,16 @@
       {
         "date": "2026-12-04",
         "momentum": -0.189
+      },
+      {
+        "date": "2026-12-07",
+        "momentum": -0.193
       }
     ],
     "latest": {
-      "momentum": -0.189,
-      "avg_rsi": 45.8,
-      "avg_macd": -2.0581,
+      "momentum": -0.193,
+      "avg_rsi": 45.5,
+      "avg_macd": -2.0883,
       "avg_vol_rel": 1.23,
       "stock_count": 13,
       "stocks": [
@@ -143,16 +143,12 @@
         "IOC",
         "HINDPETRO"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "IT": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.399
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.399
       },
@@ -266,6 +262,10 @@
       },
       {
         "date": "2026-12-04",
+        "momentum": 0.358
+      },
+      {
+        "date": "2026-12-07",
         "momentum": 0.358
       }
     ],
@@ -282,15 +282,11 @@
         "WIPRO",
         "TECHM"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Banking": {
     "history": [
-      {
-        "date": "2026-11-25",
-        "momentum": 0.345
-      },
       {
         "date": "2026-11-26",
         "momentum": 0.341
@@ -406,13 +402,17 @@
       {
         "date": "2026-12-04",
         "momentum": 0.405
+      },
+      {
+        "date": "2026-12-07",
+        "momentum": 0.445
       }
     ],
     "latest": {
-      "momentum": 0.405,
-      "avg_rsi": 65.5,
-      "avg_macd": 1.6885,
-      "avg_vol_rel": 1.14,
+      "momentum": 0.445,
+      "avg_rsi": 65.6,
+      "avg_macd": 1.6282,
+      "avg_vol_rel": 1.34,
       "stock_count": 13,
       "stocks": [
         "HDFCBANK",
@@ -429,16 +429,12 @@
         "UNIONBANK",
         "FEDERALBNK"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Telecom": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.671
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.671
       },
@@ -552,6 +548,10 @@
       },
       {
         "date": "2026-12-04",
+        "momentum": -0.064
+      },
+      {
+        "date": "2026-12-07",
         "momentum": -0.064
       }
     ],
@@ -564,15 +564,11 @@
       "stocks": [
         "BHARTIARTL"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "FMCG": {
     "history": [
-      {
-        "date": "2026-11-25",
-        "momentum": 0.407
-      },
       {
         "date": "2026-11-26",
         "momentum": 0.407
@@ -688,13 +684,17 @@
       {
         "date": "2026-12-04",
         "momentum": 0.442
+      },
+      {
+        "date": "2026-12-07",
+        "momentum": 0.448
       }
     ],
     "latest": {
-      "momentum": 0.442,
-      "avg_rsi": 62.4,
-      "avg_macd": 6.9326,
-      "avg_vol_rel": 1.77,
+      "momentum": 0.448,
+      "avg_rsi": 62.8,
+      "avg_macd": 6.8559,
+      "avg_vol_rel": 1.78,
       "stock_count": 11,
       "stocks": [
         "HINDUNILVR",
@@ -709,15 +709,11 @@
         "EMAMILTD",
         "VBL"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Infra": {
     "history": [
-      {
-        "date": "2026-11-25",
-        "momentum": 0.101
-      },
       {
         "date": "2026-11-26",
         "momentum": 0.113
@@ -833,13 +829,17 @@
       {
         "date": "2026-12-04",
         "momentum": -0.079
+      },
+      {
+        "date": "2026-12-07",
+        "momentum": -0.076
       }
     ],
     "latest": {
-      "momentum": -0.079,
-      "avg_rsi": 51.2,
-      "avg_macd": -1.5499,
-      "avg_vol_rel": 1.72,
+      "momentum": -0.076,
+      "avg_rsi": 51.6,
+      "avg_macd": -1.4355,
+      "avg_vol_rel": 1.71,
       "stock_count": 12,
       "stocks": [
         "LT",
@@ -855,16 +855,12 @@
         "ANANTRAJ",
         "BHEL"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "NBFC": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.097
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.097
       },
@@ -978,6 +974,10 @@
       },
       {
         "date": "2026-12-04",
+        "momentum": -0.184
+      },
+      {
+        "date": "2026-12-07",
         "momentum": -0.184
       }
     ],
@@ -996,15 +996,11 @@
         "M&MFIN",
         "JIOFIN"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Consumer": {
     "history": [
-      {
-        "date": "2026-11-25",
-        "momentum": 0.347
-      },
       {
         "date": "2026-11-26",
         "momentum": 0.347
@@ -1120,13 +1116,17 @@
       {
         "date": "2026-12-04",
         "momentum": 0.4
+      },
+      {
+        "date": "2026-12-07",
+        "momentum": 0.397
       }
     ],
     "latest": {
-      "momentum": 0.4,
-      "avg_rsi": 57.6,
-      "avg_macd": 22.2206,
-      "avg_vol_rel": 1.67,
+      "momentum": 0.397,
+      "avg_rsi": 58.0,
+      "avg_macd": 21.3306,
+      "avg_vol_rel": 1.6,
       "stock_count": 7,
       "stocks": [
         "ASIANPAINT",
@@ -1137,16 +1137,12 @@
         "BAJAJHLDNG",
         "PGHH"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Auto": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.355
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.355
       },
@@ -1260,6 +1256,10 @@
       },
       {
         "date": "2026-12-04",
+        "momentum": 0.29
+      },
+      {
+        "date": "2026-12-07",
         "momentum": 0.29
       }
     ],
@@ -1276,16 +1276,12 @@
         "ASHOKLEY",
         "TMPV"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Cement": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.571
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.571
       },
@@ -1399,6 +1395,10 @@
       },
       {
         "date": "2026-12-04",
+        "momentum": 0.342
+      },
+      {
+        "date": "2026-12-07",
         "momentum": 0.342
       }
     ],
@@ -1411,16 +1411,12 @@
       "stocks": [
         "ULTRACEMCO"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Pharma": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.446
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.446
       },
@@ -1534,6 +1530,10 @@
       },
       {
         "date": "2026-12-04",
+        "momentum": 0.481
+      },
+      {
+        "date": "2026-12-07",
         "momentum": 0.481
       }
     ],
@@ -1550,16 +1550,12 @@
         "DIVISLAB",
         "APOLLOHOSP"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Metals": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.42
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.393
       },
@@ -1674,13 +1670,17 @@
       {
         "date": "2026-12-04",
         "momentum": 0.196
+      },
+      {
+        "date": "2026-12-07",
+        "momentum": 0.201
       }
     ],
     "latest": {
-      "momentum": 0.196,
-      "avg_rsi": 39.5,
-      "avg_macd": 0.9285,
-      "avg_vol_rel": 1.66,
+      "momentum": 0.201,
+      "avg_rsi": 40.2,
+      "avg_macd": 0.8177,
+      "avg_vol_rel": 1.67,
       "stock_count": 4,
       "stocks": [
         "TATASTEEL",
@@ -1688,16 +1688,12 @@
         "GRASIM",
         "HINDALCO"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Insurance": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": -0.308
-      },
-      {
         "date": "2026-11-26",
         "momentum": -0.315
       },
@@ -1812,12 +1808,16 @@
       {
         "date": "2026-12-04",
         "momentum": 0.33
+      },
+      {
+        "date": "2026-12-07",
+        "momentum": 0.343
       }
     ],
     "latest": {
-      "momentum": 0.33,
-      "avg_rsi": 55.1,
-      "avg_macd": 2.5593,
+      "momentum": 0.343,
+      "avg_rsi": 56.3,
+      "avg_macd": 2.5185,
       "avg_vol_rel": 1.32,
       "stock_count": 6,
       "stocks": [
@@ -1828,16 +1828,12 @@
         "NIACL",
         "ICICIGI"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Digital": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.131
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.109
       },
@@ -1951,6 +1947,10 @@
       },
       {
         "date": "2026-12-04",
+        "momentum": 0.342
+      },
+      {
+        "date": "2026-12-07",
         "momentum": 0.342
       }
     ],
@@ -1968,15 +1968,11 @@
         "ETERNAL",
         "SWIGGY"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Infra Finance": {
     "history": [
-      {
-        "date": "2026-11-25",
-        "momentum": -0.271
-      },
       {
         "date": "2026-11-26",
         "momentum": -0.271
@@ -2092,13 +2088,17 @@
       {
         "date": "2026-12-04",
         "momentum": -0.177
+      },
+      {
+        "date": "2026-12-07",
+        "momentum": -0.177
       }
     ],
     "latest": {
       "momentum": -0.177,
-      "avg_rsi": 45.2,
-      "avg_macd": -1.0373,
-      "avg_vol_rel": 1.33,
+      "avg_rsi": 43.6,
+      "avg_macd": -0.9272,
+      "avg_vol_rel": 1.41,
       "stock_count": 5,
       "stocks": [
         "IRFC",
@@ -2107,16 +2107,12 @@
         "RECLTD",
         "PFC"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   },
   "Asset Management": {
     "history": [
       {
-        "date": "2026-11-25",
-        "momentum": 0.23
-      },
-      {
         "date": "2026-11-26",
         "momentum": 0.23
       },
@@ -2230,6 +2226,10 @@
       },
       {
         "date": "2026-12-04",
+        "momentum": 0.388
+      },
+      {
+        "date": "2026-12-07",
         "momentum": 0.388
       }
     ],
@@ -2244,7 +2244,7 @@
         "MFSL",
         "HDFCAMC"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   }
 }

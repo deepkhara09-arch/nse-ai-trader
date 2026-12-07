@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25698.9,
@@ -76,11 +76,11 @@
   "intraday_regime": "choppy",
   "macro": {
     "date": "2026-12-07",
-    "session": "preopen",
-    "generated_at": "2026-12-07T03:05:44.859343",
-    "global_score": -0.293,
+    "session": "midday",
+    "generated_at": "2026-12-07T06:15:48.039466",
+    "global_score": -0.242,
     "india_score": 0.0,
-    "overall_score": -0.161,
+    "overall_score": -0.133,
     "mood": "neutral",
     "drivers": [
       "Micron\u2019s stock set to fall as Bernstein warns its memory-chip advantage could flip",
@@ -106,23 +106,23 @@
         "chg_pct": -1.47
       },
       "nikkei": {
-        "last": 59918.48,
-        "chg_pct": -0.04
+        "last": 59614.02,
+        "chg_pct": -0.55
       },
       "crude": {
-        "last": 84.23,
-        "chg_pct": 1.3
+        "last": 83.15,
+        "chg_pct": -1.43
       },
       "usdinr": {
-        "last": 92.96,
-        "chg_pct": 0.77
+        "last": 92.69,
+        "chg_pct": 0.47
       },
       "gold": {
-        "last": 3793.1,
-        "chg_pct": 0.26
+        "last": 3783.3,
+        "chg_pct": 0.33
       }
     },
-    "summary": "Overall macro mood is neutral (-0.16). US Dow -0.8% overnight. Crude +1.3%. USD/INR +0.8%. Notable: Geopolitical conflict / war.",
+    "summary": "Overall macro mood is neutral (-0.13). US Dow -0.8% overnight. Crude -1.4%. USD/INR +0.5%. Notable: Geopolitical conflict / war.",
     "playbook": [
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],

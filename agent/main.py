@@ -501,6 +501,21 @@ def _run_phase(state, phase, session, market_health, day, focus):
             except Exception as e:
                 print(f"[news-learn] non-fatal: {e}")
 
+            # ── Background universe exploration (opportunity discovery) ──────────
+            # CRITICAL: this fetches the full universe and advances the exploration
+            # batches that find NEW focus candidates. It used to run only at preclose,
+            # but preclose fires unreliably in production — so batches crawled (one
+            # was on day 5 after 80 calendar days) and 89 of 104 stocks went stale,
+            # leaving the tool stuck on its September focus list, blind to new dips
+            # elsewhere. Running it here (intraday_close, reliable daily) keeps the
+            # universe fresh and candidate discovery alive. It's self-guarded against
+            # double-ticking a day, so the preclose call below stays harmless.
+            if session == "intraday_close":
+                try:
+                    _tick_background_cohorts(state, session)
+                except Exception as e:
+                    print(f"[cohort] intraday_close tick non-fatal: {e}")
+
         save_patterns(patterns)
         save_decisions(decisions)
         save_book(book)
@@ -607,7 +622,11 @@ def _tick_background_cohorts(state: dict, session: str, skip_fetch: bool = False
         {"id": 2, "day": 2, "start_date": "...", "ready": False, "candidates": []},
     ]
     """
-    if session != "preclose":
+    # Run at the end of the trading day. Accept intraday_close as well as preclose:
+    # preclose fires unreliably in production, which starved this exploration (a
+    # batch sat on day 5 for ~80 calendar days and the universe went stale). The
+    # per-day guard below makes running at both sessions harmless (ticks once/day).
+    if session not in ("preclose", "intraday_close"):
         return
 
     # Only tick batches on a real trading day, and only ONCE per day — mirrors the

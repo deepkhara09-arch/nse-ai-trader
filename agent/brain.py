@@ -1329,6 +1329,15 @@ def analyse_stock(
         elif sim_grade == "strong":
             confidence = min(round(confidence * 1.08, 1), 95)
 
+    # ── Confidence must match the ACTION (honesty) ──────────────────────────────
+    # A signal held back to WATCH (e.g. a strong breakout that isn't a deep-dip, or
+    # a short in a non-bearish market) must NOT read as high confidence — the tool
+    # is deliberately NOT trading it. A "95 confidence WATCH" is internally
+    # contradictory and misleading. Cap WATCH confidence so the number reflects the
+    # real, tradeable conviction (which is zero — we're standing aside).
+    if signal == "WATCH":
+        confidence = min(confidence, 40)
+
     # ── Queue a question if a rare signal combination appeared ────────────────
     # The tool asks the coach about setups it hasn't seen much of yet.
     try:

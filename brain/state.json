@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 67,
-  "session": "intraday_close",
+  "session": "preopen",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-02",
   "last_counted_date": "2026-12-02",
   "cohort_last_tick_date": "2026-12-02",
-  "last_updated": "2026-12-07T09:45:42.695441",
+  "last_updated": "2026-12-08T00:03:16.751921",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 183.67
   },
   "brain_notes": [
-    "[2026-08-26] Focus refresh \u2014 promoted: ['COALINDIA'] | demoted: ['RELIANCE']",
     "[2026-08-26] Cohort batch #29 complete \u2014 30 candidates ready",
     "[2026-08-27] Pre-open macro: neutral (-0.05)",
     "[2026-08-27] Focus refresh \u2014 promoted: ['HOMEFIRST', 'VBL', 'JSWSTEEL'] | demoted: ['BANKBARODA', 'CIPLA', 'NIACL']",
@@ -167,7 +166,8 @@
     "[2026-12-02] Pre-open macro: neutral (+0.14)",
     "[2026-12-03] Pre-open macro: risk_off (-0.43)",
     "[2026-12-04] Pre-open macro: neutral (-0.04)",
-    "[2026-12-07] Pre-open macro: neutral (-0.16)"
+    "[2026-12-07] Pre-open macro: neutral (-0.16)",
+    "[2026-12-08] Pre-open macro: risk_off (-0.47)"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -365,10 +365,6 @@
     "scored_date": "2026-11-04"
   },
   "sessions_done": {
-    "preopen": "2026-12-07",
-    "morning": "2026-12-07",
-    "midday": "2026-12-07",
-    "afternoon": "2026-12-07",
-    "intraday_close": "2026-12-07"
+    "preopen": "2026-12-08"
   }
 }

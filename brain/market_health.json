@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25921.2,
@@ -61,7 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.40) \u2014 Overall macro mood is risk-off (-0.40). US Dow -0.7% overnight. Crude -0.6%. USD/INR -0.3%. Notable: Geopolitical confli"
+    "Global macro risk-off (-0.37) \u2014 Overall macro mood is risk-off (-0.37). US Dow -0.7% overnight. Crude -1.9%. USD/INR -0.5%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [
     "Pharma"
@@ -72,14 +72,14 @@
     "IT",
     "Infra"
   ],
-  "intraday_regime": "trending_up",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-08",
-    "session": "preopen",
-    "generated_at": "2026-12-08T03:05:43.015997",
-    "global_score": 0.085,
+    "session": "midday",
+    "generated_at": "2026-12-08T06:15:48.885976",
+    "global_score": 0.143,
     "india_score": -1.0,
-    "overall_score": -0.403,
+    "overall_score": -0.371,
     "mood": "risk_off",
     "drivers": [
       "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
@@ -105,23 +105,23 @@
         "chg_pct": -1.02
       },
       "nikkei": {
-        "last": 59357.21,
-        "chg_pct": -0.45
+        "last": 59912.53,
+        "chg_pct": 0.48
       },
       "crude": {
-        "last": 81.07,
-        "chg_pct": -0.64
+        "last": 81.59,
+        "chg_pct": -1.88
       },
       "usdinr": {
-        "last": 92.71,
-        "chg_pct": -0.28
+        "last": 92.52,
+        "chg_pct": -0.48
       },
       "gold": {
-        "last": 3804.0,
-        "chg_pct": 0.51
+        "last": 3784.8,
+        "chg_pct": 0.04
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.40). US Dow -0.7% overnight. Crude -0.6%. USD/INR -0.3%. Notable: Geopolitical conflict / war.",
+    "summary": "Overall macro mood is risk-off (-0.37). US Dow -0.7% overnight. Crude -1.9%. USD/INR -0.5%. Notable: Geopolitical conflict / war.",
     "playbook": [
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],

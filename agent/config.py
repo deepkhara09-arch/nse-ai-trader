@@ -254,6 +254,33 @@ REVERSAL_CONFIRM_COUNT  = 3    # need this many opposing sessions in the window�
 REVERSAL_WINDOW         = 4    # …out of the last this-many re-analyses
 REVERSAL_MIN_HELD_DAYS  = 2    # never reverse-exit in the first N days (entry room)
 
+# ── Price-action thesis cut (the exit that the signal-based reversal can't give) ─
+# The confident-opposite-signal reversal above almost never fires, because the same
+# entry gates (deep-dip-only, long-bias) that make the strategy work also suppress
+# the OPPOSITE signal — so a loser that moves against us just bleeds to its stop.
+# This cuts a position whose PRICE has turned decisively against the trade, WITHOUT
+# waiting for a signal. CRITICAL TUNING: a dip-BUY is *supposed* to be underwater
+# early (you bought a dip; recovery takes days — our winners took 5-24 days). So the
+# cut must NOT strangle a developing dip-recovery like the old stale-stop did. It
+# only fires when the loss is both DEEP (most of the way to the stop) AND still
+# trending against us — i.e. the thesis is genuinely failing, not just maturing.
+PRICE_CUT_MIN_HELD_DAYS   = 4     # give a dip real time to start recovering first
+PRICE_CUT_STOP_FRACTION   = 0.70  # only cut once price has given back >=70% of the way to the stop
+PRICE_CUT_ADVERSE_TREND   = 1.5   # AND price still trending this % against us over the window…
+PRICE_CUT_TREND_DAYS      = 5     # …measured over this many recent sessions
+# Shorts (SELL) have no recovery edge and fight the market's up-drift, so cut them a
+# touch sooner — a smaller give-back toward the stop is enough.
+PRICE_CUT_STOP_FRACTION_SELL = 0.55
+
+# ── Target extension (let strong winners run past the fixed target) ─────────────
+# A fixed target leaves money on the table when a winner is still trending hard.
+# When price reaches the target WITH strong momentum intact, push the target out
+# (and the trailing stop protects the locked-in gain), so the biggest moves are
+# ridden instead of cut at the first target.
+TARGET_EXTEND_ENABLED     = True
+TARGET_EXTEND_STEP_PCT    = 0.05  # push the target this much further (of entry) each extension
+TARGET_EXTEND_MAX_TIMES   = 3     # cap extensions so it can't chase forever
+
 # ── (REMOVED) Time-decayed stop on stale losers ────────────────────────────────
 # These drove the "stale-loser stop tightening" that the data proved was net
 # harmful (trades it touched went 0-for-9, −₹832; see paper_trader._update_trailing

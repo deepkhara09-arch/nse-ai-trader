@@ -384,18 +384,37 @@ def _update_trailing_stops(book: dict, stock_data: Dict) -> dict:
                     pos["stop_loss"] = new_sl
                     pos["trailing_active"] = True
 
-        # ── (REMOVED) Time-decayed stop on a STALE LOSER ───────────────────────
-        # This rule pulled the stop toward entry the longer a trade sat underwater,
-        # meaning to "cut dead trades early". The live data proved it did the
-        # OPPOSITE of its goal: of 30 closed trades, the 9 it touched went 0-for-9
-        # (0% win rate, −₹832), and it caused 8 of 17 stop-hits — while the trades
-        # it never touched ran 57% win rate near breakeven. It was strangling
-        # trades at −1% to −2.5% that were still developing (winners here take ~5
-        # days to work; this started tightening on day 3), converting normal
-        # drawdown into near-certain small losses. A stop must give a thesis room
-        # to breathe; tightening it on noise is how you guarantee getting shaken
-        # out right before the recovery. Removed entirely — trades now ride their
-        # original ATR stop (with a real minimum distance) until it genuinely hits.
+        # ── Target extension: let a STRONG winner run past the fixed target ─────
+        # A fixed target cuts the biggest moves short. When price reaches (or nearly
+        # reaches) the target WITH momentum still intact — making new session highs
+        # for a long, still trending our way — push the target out one step and let
+        # it ride. The trailing stop (raised above) protects the locked-in gain, so
+        # extending only adds upside, never risk. Capped so it can't chase forever.
+        try:
+            from agent.config import (TARGET_EXTEND_ENABLED, TARGET_EXTEND_STEP_PCT,
+                                      TARGET_EXTEND_MAX_TIMES)
+            tgt = pos.get("target")
+            if (TARGET_EXTEND_ENABLED and tgt and pos.get("trailing_active")
+                    and pos.get("target_extends", 0) < TARGET_EXTEND_MAX_TIMES):
+                step = entry * TARGET_EXTEND_STEP_PCT
+                if pos["action"] == "BUY":
+                    near_target = current >= tgt * 0.985         # within ~1.5% of target
+                    momentum_up = sess_high and current >= sess_high * 0.995  # near session high
+                    if near_target and momentum_up:
+                        pos["target"] = round(tgt + step, 2)
+                        pos["target_extends"] = pos.get("target_extends", 0) + 1
+                        print(f"[paper] {ticker}: TARGET EXTENDED to ₹{pos['target']} "
+                              f"(#{pos['target_extends']}) — strong momentum at target, letting it run")
+                else:
+                    near_target = current <= tgt * 1.015
+                    momentum_dn = sess_low and current <= sess_low * 1.005
+                    if near_target and momentum_dn:
+                        pos["target"] = round(tgt - step, 2)
+                        pos["target_extends"] = pos.get("target_extends", 0) + 1
+                        print(f"[paper] {ticker}: TARGET EXTENDED to ₹{pos['target']} "
+                              f"(#{pos['target_extends']}) — strong downside momentum, letting it run")
+        except Exception:
+            pass
     return book
 
 
@@ -632,6 +651,46 @@ def _check_exits(book: dict, stock_data: Dict, session: str, patterns_db: Dict):
                       f"{n_opp} of last {len(pos.get('view_hist', []))} sessions (no stop/target hit) "
                       f"— exiting early on day {open_days}")
 
+        # ── Price-action thesis cut: the exit the signal-based reversal can't give ─
+        # The reversal above rarely fires (the opposite SIGNAL is gated out by the
+        # entry rules), so a loser just bleeds to its stop. This cuts a position that
+        # is (a) underwater past the grace days and (b) whose PRICE has trended
+        # decisively AGAINST the trade over the recent window — a real adverse move,
+        # not a one-bar wobble. It reads price, not a signal, so it actually triggers.
+        if not hit_target and not hit_stop and not reversed_out and not pos.get("t1_booked"):
+            try:
+                from agent.config import (PRICE_CUT_MIN_HELD_DAYS, PRICE_CUT_STOP_FRACTION,
+                                          PRICE_CUT_STOP_FRACTION_SELL, PRICE_CUT_ADVERSE_TREND,
+                                          PRICE_CUT_TREND_DAYS)
+                entry_p = pos["entry"]
+                stop_p  = pos.get("stop_loss")
+                # How far has price travelled toward the stop? 0 = at entry, 1 = at stop.
+                # This is the safe measure: a dip-buy maturing is NOT near its stop, so
+                # it won't be cut; only a genuinely failing trade gets most of the way.
+                to_stop_frac = 0.0
+                if stop_p and entry_p != stop_p:
+                    if pos["action"] == "BUY":
+                        to_stop_frac = (entry_p - current) / (entry_p - stop_p)
+                    else:
+                        to_stop_frac = (current - entry_p) / (stop_p - entry_p)
+                ph = data.get("price_history_60d") or data.get("price_history") or []
+                adverse = 0.0
+                if len(ph) >= PRICE_CUT_TREND_DAYS:
+                    window = ph[-PRICE_CUT_TREND_DAYS:]
+                    trend_pct = (window[-1] - window[0]) / window[0] * 100 if window[0] else 0
+                    adverse = -trend_pct if pos["action"] == "BUY" else trend_pct
+                frac_bar = PRICE_CUT_STOP_FRACTION_SELL if pos["action"] == "SELL" else PRICE_CUT_STOP_FRACTION
+                if (open_days >= PRICE_CUT_MIN_HELD_DAYS
+                        and to_stop_frac >= frac_bar
+                        and adverse >= PRICE_CUT_ADVERSE_TREND):
+                    reversed_out = True
+                    pos["_price_cut"] = True
+                    print(f"[paper] {ticker}: PRICE-ACTION CUT — {to_stop_frac*100:.0f}% of the way to its "
+                          f"stop on day {open_days}, still trending {adverse:.1f}% against us over "
+                          f"{PRICE_CUT_TREND_DAYS} sessions — cutting the failing trade before the full stop")
+            except Exception:
+                pass
+
         # ── Time-exit grace: don't dump a winner that's about to reach target ──
         # A blunt day-N force-close can exit a position at, say, +2.5% when it's
         # 90% of the way to its target and still climbing. If it's expiring but
@@ -665,7 +724,7 @@ def _check_exits(book: dict, stock_data: Dict, session: str, patterns_db: Dict):
                 exit_reason = "stop_hit"
             elif reversed_out:
                 exit_price = current
-                exit_reason = "reversal_exit"
+                exit_reason = "price_cut" if pos.get("_price_cut") else "reversal_exit"
             else:
                 exit_price = current
                 exit_reason = "time_exit"

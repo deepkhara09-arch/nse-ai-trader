@@ -3,25 +3,25 @@
   "session": "preopen",
   "nifty": {
     "symbol": "^NSEI",
-    "value": 25698.9,
-    "day_change_pct": 0.2,
-    "trend_5d": "down",
+    "value": 25921.2,
+    "day_change_pct": 0.87,
+    "trend_5d": "sideways",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -1.73
+    "ath_pct_60d": -0.88
   },
   "vix": {
-    "value": 15.06,
+    "value": 14.96,
     "level": "normal",
     "percentile_30d": 0.0,
-    "avg_30d": 16.22
+    "avg_30d": 16.18
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
-    "value": 64118.75,
-    "day_change_pct": 1.33,
-    "trend_5d": "down",
+    "value": 64265.6,
+    "day_change_pct": 0.23,
+    "trend_5d": "sideways",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -1.65,
+    "ath_pct_60d": -1.42,
     "diverging": false
   },
   "sectors": {
@@ -61,8 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
-    "Global macro risk-off (-0.47) \u2014 Overall macro mood is risk-off (-0.47). US Dow -0.7% overnight. Crude -2.4%. USD/INR +0.8%. Notable: Geopolitical confli"
+    "Global macro risk-off (-0.40) \u2014 Overall macro mood is risk-off (-0.40). US Dow -0.7% overnight. Crude -0.6%. USD/INR -0.3%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [
     "Pharma"
@@ -77,20 +76,20 @@
   "macro": {
     "date": "2026-12-08",
     "session": "preopen",
-    "generated_at": "2026-12-08T00:03:15.178336",
-    "global_score": -0.027,
+    "generated_at": "2026-12-08T03:05:43.015997",
+    "global_score": 0.085,
     "india_score": -1.0,
-    "overall_score": -0.465,
+    "overall_score": -0.403,
     "mood": "risk_off",
     "drivers": [
-      "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
       "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
       "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
       "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
       "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
       "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
-      "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
-      "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019"
+      "Two reasons why CoreWeave and other neocloud stocks fell on Monday"
     ],
     "global_cues": {
       "dow": {
@@ -106,23 +105,23 @@
         "chg_pct": -1.02
       },
       "nikkei": {
-        "last": 59944.73,
-        "chg_pct": -2.7
+        "last": 59357.21,
+        "chg_pct": -0.45
       },
       "crude": {
-        "last": 81.13,
-        "chg_pct": -2.43
+        "last": 81.07,
+        "chg_pct": -0.64
       },
       "usdinr": {
-        "last": 92.97,
-        "chg_pct": 0.78
+        "last": 92.71,
+        "chg_pct": -0.28
       },
       "gold": {
-        "last": 3802.6,
+        "last": 3804.0,
         "chg_pct": 0.51
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.47). US Dow -0.7% overnight. Crude -2.4%. USD/INR +0.8%. Notable: Geopolitical conflict / war.",
+    "summary": "Overall macro mood is risk-off (-0.40). US Dow -0.7% overnight. Crude -0.6%. USD/INR -0.3%. Notable: Geopolitical conflict / war.",
     "playbook": [
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],

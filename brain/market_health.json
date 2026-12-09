@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25935.35,
@@ -62,7 +62,7 @@
   "trade_allowed": true,
   "warnings": [
     "Nifty choppy intraday \u2014 wait for cleaner setups",
-    "Global macro risk-off (-0.22) \u2014 Overall macro mood is risk-off (-0.22). US Dow +0.6% overnight. Crude -0.4%. USD/INR -0.2%. Notable: US Fed rate cut / d"
+    "Global macro risk-off (-0.24) \u2014 Overall macro mood is risk-off (-0.24). US Dow +0.6% overnight. Crude +0.9%. USD/INR -0.3%. Notable: US Fed rate cut / d"
   ],
   "leading_sectors": [
     "IT",
@@ -76,21 +76,21 @@
   "intraday_regime": "choppy",
   "macro": {
     "date": "2026-12-09",
-    "session": "preopen",
-    "generated_at": "2026-12-09T03:05:48.643440",
-    "global_score": 0.092,
+    "session": "midday",
+    "generated_at": "2026-12-09T06:21:27.224407",
+    "global_score": 0.051,
     "india_score": -0.6,
-    "overall_score": -0.219,
+    "overall_score": -0.242,
     "mood": "risk_off",
     "drivers": [
+      "How to stop money anxiety from ruining your holidays",
       "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
       "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
       "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
       "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
       "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
       "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
-      "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
-      "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
+      "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration."
     ],
     "global_cues": {
       "dow": {
@@ -106,29 +106,28 @@
         "chg_pct": 0.48
       },
       "nikkei": {
-        "last": 59438.66,
-        "chg_pct": -0.96
+        "last": 59361.43,
+        "chg_pct": -1.08
       },
       "crude": {
-        "last": 81.98,
-        "chg_pct": -0.38
+        "last": 82.29,
+        "chg_pct": 0.86
       },
       "usdinr": {
-        "last": 92.53,
-        "chg_pct": -0.22
+        "last": 92.4,
+        "chg_pct": -0.35
       },
       "gold": {
-        "last": 3776.6,
-        "chg_pct": -0.54
+        "last": 3797.1,
+        "chg_pct": 0.32
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.22). US Dow +0.6% overnight. Crude -0.4%. USD/INR -0.2%. Notable: US Fed rate cut / dovish; US Fed rate hike / hawkish; Geopolitical conflict / war.",
+    "summary": "Overall macro mood is risk-off (-0.24). US Dow +0.6% overnight. Crude +0.9%. USD/INR -0.3%. Notable: US Fed rate cut / dovish; Geopolitical conflict / war.",
     "playbook": [
       "Dovish Fed usually lifts EM equities incl. Nifty; FIIs tend to buy.",
-      "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],
-    "playbook_bias": "risk_off",
+    "playbook_bias": "mixed",
     "article_count": 60
   },
   "macro_risk_factor": 0.7,

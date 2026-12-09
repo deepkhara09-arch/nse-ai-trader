@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 67,
-  "session": "morning",
+  "session": "midday",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-02",
   "last_counted_date": "2026-12-02",
   "cohort_last_tick_date": "2026-12-02",
-  "last_updated": "2026-12-09T04:05:51.880884",
+  "last_updated": "2026-12-09T06:29:05.611008",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -58,14 +58,14 @@
     "NIACL.NS"
   ],
   "paper_trade_stats": {
-    "total": 7,
+    "total": 8,
     "wins": 7,
-    "losses": 0,
-    "win_rate": 1.0,
-    "total_pnl": 1285.67,
+    "losses": 1,
+    "win_rate": 0.875,
+    "total_pnl": 987.65,
     "avg_win": 183.67,
-    "avg_loss": 0.0,
-    "expectancy": 183.67
+    "avg_loss": -298.02,
+    "expectancy": 123.46
   },
   "brain_notes": [
     "[2026-08-27] Pre-open macro: neutral (-0.05)",
@@ -366,6 +366,7 @@
   },
   "sessions_done": {
     "preopen": "2026-12-09",
-    "morning": "2026-12-09"
+    "morning": "2026-12-09",
+    "midday": "2026-12-09"
   }
 }

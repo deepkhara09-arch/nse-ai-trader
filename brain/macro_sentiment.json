@@ -1,53 +1,55 @@
 {
-  "date": "2026-12-08",
-  "session": "midday",
-  "generated_at": "2026-12-08T06:15:48.885976",
-  "global_score": 0.143,
-  "india_score": -1.0,
-  "overall_score": -0.371,
+  "date": "2026-12-09",
+  "session": "preopen",
+  "generated_at": "2026-12-09T03:05:48.643440",
+  "global_score": 0.092,
+  "india_score": -0.6,
+  "overall_score": -0.219,
   "mood": "risk_off",
   "drivers": [
-    "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
-    "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-    "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-    "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+    "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
     "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-    "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
-    "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
-    "Two reasons why CoreWeave and other neocloud stocks fell on Monday"
+    "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
+    "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+    "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+    "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
+    "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
+    "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
   ],
   "global_cues": {
     "dow": {
-      "last": 50420.61,
-      "chg_pct": -0.67
+      "last": 50738.8,
+      "chg_pct": 0.63
     },
     "nasdaq": {
-      "last": 23826.04,
-      "chg_pct": -1.49
+      "last": 24026.11,
+      "chg_pct": 0.84
     },
     "sp500": {
-      "last": 7222.54,
-      "chg_pct": -1.02
-    },
-    "nikkei": {
-      "last": 59912.53,
+      "last": 7257.08,
       "chg_pct": 0.48
     },
+    "nikkei": {
+      "last": 59438.66,
+      "chg_pct": -0.96
+    },
     "crude": {
-      "last": 81.59,
-      "chg_pct": -1.88
+      "last": 81.98,
+      "chg_pct": -0.38
     },
     "usdinr": {
-      "last": 92.52,
-      "chg_pct": -0.48
+      "last": 92.53,
+      "chg_pct": -0.22
     },
     "gold": {
-      "last": 3784.8,
-      "chg_pct": 0.04
+      "last": 3776.6,
+      "chg_pct": -0.54
     }
   },
-  "summary": "Overall macro mood is risk-off (-0.37). US Dow -0.7% overnight. Crude -1.9%. USD/INR -0.5%. Notable: Geopolitical conflict / war.",
+  "summary": "Overall macro mood is risk-off (-0.22). US Dow +0.6% overnight. Crude -0.4%. USD/INR -0.2%. Notable: US Fed rate cut / dovish; US Fed rate hike / hawkish; Geopolitical conflict / war.",
   "playbook": [
+    "Dovish Fed usually lifts EM equities incl. Nifty; FIIs tend to buy.",
+    "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
     "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
   ],
   "playbook_bias": "risk_off",

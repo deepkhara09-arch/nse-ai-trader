@@ -1,128 +1,131 @@
 {
-  "date": "2026-12-08",
-  "session": "afternoon",
+  "date": "2026-12-09",
+  "session": "preopen",
   "nifty": {
     "symbol": "^NSEI",
-    "value": 25921.2,
-    "day_change_pct": 0.87,
-    "trend_5d": "sideways",
+    "value": 25935.35,
+    "day_change_pct": 0.05,
+    "trend_5d": "up",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -0.88
+    "ath_pct_60d": -0.82
   },
   "vix": {
-    "value": 14.96,
+    "value": 14.43,
     "level": "normal",
     "percentile_30d": 0.0,
-    "avg_30d": 16.18
+    "avg_30d": 16.12
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
-    "value": 64265.6,
-    "day_change_pct": 0.23,
+    "value": 64155.65,
+    "day_change_pct": -0.17,
     "trend_5d": "sideways",
     "trend_20d": "strong_up",
-    "ath_pct_60d": -1.42,
+    "ath_pct_60d": -1.59,
     "diverging": false
   },
   "sectors": {
     "IT": {
       "symbol": "ITBEES.NS",
-      "value": 36.65,
-      "day_change_pct": 1.81,
-      "trend_5d": "down",
-      "trend_20d": "sideways",
-      "ath_pct_60d": -3.53
+      "value": 38.31,
+      "day_change_pct": 4.53,
+      "trend_5d": "strong_up",
+      "trend_20d": "strong_up",
+      "ath_pct_60d": -0.13
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 31.18,
-      "day_change_pct": 1.27,
+      "value": 31.2,
+      "day_change_pct": 0.06,
       "trend_5d": "up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.17
+      "ath_pct_60d": -1.27
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
-      "value": 665.97,
-      "day_change_pct": 1.85,
+      "value": 664.04,
+      "day_change_pct": -0.29,
       "trend_5d": "sideways",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.58
+      "ath_pct_60d": -1.86
     },
     "Infra": {
       "symbol": "INFRABEES.NS",
-      "value": 977.55,
-      "day_change_pct": 0.01,
+      "value": 976.36,
+      "day_change_pct": -0.12,
       "trend_5d": "down",
-      "trend_20d": "up",
-      "ath_pct_60d": -3.04
+      "trend_20d": "sideways",
+      "ath_pct_60d": -3.16
     }
   },
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.37) \u2014 Overall macro mood is risk-off (-0.37). US Dow -0.7% overnight. Crude -1.9%. USD/INR -0.5%. Notable: Geopolitical confli"
+    "Nifty choppy intraday \u2014 wait for cleaner setups",
+    "Global macro risk-off (-0.22) \u2014 Overall macro mood is risk-off (-0.22). US Dow +0.6% overnight. Crude -0.4%. USD/INR -0.2%. Notable: US Fed rate cut / d"
   ],
   "leading_sectors": [
+    "IT",
     "Pharma"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.25,
+  "sector_breadth": 0.5,
   "lagging_sectors": [
-    "IT",
     "Infra"
   ],
-  "intraday_regime": "mixed",
+  "intraday_regime": "choppy",
   "macro": {
-    "date": "2026-12-08",
-    "session": "midday",
-    "generated_at": "2026-12-08T06:15:48.885976",
-    "global_score": 0.143,
-    "india_score": -1.0,
-    "overall_score": -0.371,
+    "date": "2026-12-09",
+    "session": "preopen",
+    "generated_at": "2026-12-09T03:05:48.643440",
+    "global_score": 0.092,
+    "india_score": -0.6,
+    "overall_score": -0.219,
     "mood": "risk_off",
     "drivers": [
-      "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
-      "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-      "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+      "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
       "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-      "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
-      "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
-      "Two reasons why CoreWeave and other neocloud stocks fell on Monday"
+      "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
+      "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
+      "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
+      "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
     ],
     "global_cues": {
       "dow": {
-        "last": 50420.61,
-        "chg_pct": -0.67
+        "last": 50738.8,
+        "chg_pct": 0.63
       },
       "nasdaq": {
-        "last": 23826.04,
-        "chg_pct": -1.49
+        "last": 24026.11,
+        "chg_pct": 0.84
       },
       "sp500": {
-        "last": 7222.54,
-        "chg_pct": -1.02
-      },
-      "nikkei": {
-        "last": 59912.53,
+        "last": 7257.08,
         "chg_pct": 0.48
       },
+      "nikkei": {
+        "last": 59438.66,
+        "chg_pct": -0.96
+      },
       "crude": {
-        "last": 81.59,
-        "chg_pct": -1.88
+        "last": 81.98,
+        "chg_pct": -0.38
       },
       "usdinr": {
-        "last": 92.52,
-        "chg_pct": -0.48
+        "last": 92.53,
+        "chg_pct": -0.22
       },
       "gold": {
-        "last": 3784.8,
-        "chg_pct": 0.04
+        "last": 3776.6,
+        "chg_pct": -0.54
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.37). US Dow -0.7% overnight. Crude -1.9%. USD/INR -0.5%. Notable: Geopolitical conflict / war.",
+    "summary": "Overall macro mood is risk-off (-0.22). US Dow +0.6% overnight. Crude -0.4%. USD/INR -0.2%. Notable: US Fed rate cut / dovish; US Fed rate hike / hawkish; Geopolitical conflict / war.",
     "playbook": [
+      "Dovish Fed usually lifts EM equities incl. Nifty; FIIs tend to buy.",
+      "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],
     "playbook_bias": "risk_off",
@@ -130,20 +133,14 @@
   },
   "macro_risk_factor": 0.7,
   "fii_dii": {
-    "date": "2026-12-08",
-    "fii_net_cr": 683.64,
-    "dii_net_cr": 3344.6,
-    "combined_net_cr": 4028.24,
-    "signal": "strong_inflow",
+    "date": "2026-12-09",
+    "fii_net_cr": -10230.39,
+    "dii_net_cr": 14879.4,
+    "combined_net_cr": 4649.01,
+    "signal": "neutral",
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-10-30",
-        "fii": -943.6,
-        "dii": 1924.41,
-        "combined": 980.81
-      },
       {
         "date": "2026-11-02",
         "fii": 3598.54,
@@ -317,22 +314,26 @@
         "fii": 683.64,
         "dii": 3344.6,
         "combined": 4028.24
+      },
+      {
+        "date": "2026-12-09",
+        "fii": -10230.39,
+        "dii": 14879.4,
+        "combined": 4649.01
       }
     ]
   },
-  "flow_tailwind": true,
   "pcr": {
-    "date": "2026-12-08",
-    "pcr": 1.292,
-    "reading": "bullish_bias",
-    "total_pe_oi": 3300319,
-    "total_ce_oi": 2555076,
-    "spot": 25921.2,
-    "max_pain": 25800.0,
-    "max_pain_dist_pct": 0.47,
-    "oi_bias": "put_heavy_support",
+    "date": "2026-12-09",
+    "pcr": 0.882,
+    "reading": "neutral",
+    "total_pe_oi": 3369848,
+    "total_ce_oi": 3820915,
+    "spot": 25935.35,
+    "max_pain": 25950.0,
+    "max_pain_dist_pct": -0.06,
+    "oi_bias": "balanced",
     "ok": true,
     "error": ""
-  },
-  "oi_note": "Heavy put OI below spot \u2014 option writers see a floor (bullish lean)"
+  }
 }

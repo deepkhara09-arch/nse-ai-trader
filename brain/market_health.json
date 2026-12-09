@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "session": "midday",
+  "session": "afternoon",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25935.35,
@@ -61,7 +61,6 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Nifty choppy intraday \u2014 wait for cleaner setups",
     "Global macro risk-off (-0.24) \u2014 Overall macro mood is risk-off (-0.24). US Dow +0.6% overnight. Crude +0.9%. USD/INR -0.3%. Notable: US Fed rate cut / d"
   ],
   "leading_sectors": [
@@ -73,7 +72,7 @@
   "lagging_sectors": [
     "Infra"
   ],
-  "intraday_regime": "choppy",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-09",
     "session": "midday",

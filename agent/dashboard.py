@@ -174,6 +174,7 @@ def _build_html(
 
   <!-- ── LEARN tab ── -->
   <section class="tab-panel" id="tab-learn" hidden>
+    {_section_walk_forward()}
     {_section_learning_progress(decisions)}
     {_section_loss_lessons(patterns)}
     {_section_coach(coach_memory)}
@@ -2812,6 +2813,52 @@ def _section_brain(focus, patterns) -> str:
     return f"""<div class="section" id="brain">
   <h2>Brain Insights <span>Learned pattern reliability per focus stock</span></h2>
   <div class="grid2">{cards}</div>
+</div>"""
+
+
+def _section_walk_forward() -> str:
+    """Show the honest out-of-sample verdict: is the dip edge REAL or curve-fit?
+    Runs the walk-forward validator (tune on early history, test on a held-out later
+    slice the tuning never saw). This is the single most important trust signal — it
+    tells you whether to believe the strategy, with no cherry-picking possible."""
+    try:
+        from agent.walk_forward import walk_forward
+        r = walk_forward()
+    except Exception:
+        return ""
+    if not r.get("ok"):
+        return (f'<div class="section" id="walkforward"><h2>Strategy Validation '
+                f'<span>out-of-sample honesty check</span></h2>'
+                f'<div class="card"><p class="muted" style="font-size:.8rem">'
+                f'{r.get("reason","not enough history yet")}</p></div></div>')
+    oos = r.get("out_of_sample", {})
+    isb = r.get("in_sample", {})
+    verdict = r.get("verdict", "")
+    good = "HOLDS" in verdict
+    vcol = "var(--green)" if good else ("#e6a93a" if "marginal" in verdict else "var(--red)")
+    bh = r.get("oos_buy_hold_pct", 0)
+    def stat(label, val, sub=""):
+        return (f'<div class="stat-card"><div class="stat-val">{val}</div>'
+                f'<div class="stat-label">{label}</div>'
+                f'{f"<div class=\'muted\' style=\'font-size:.6rem;margin-top:2px\'>{sub}</div>" if sub else ""}</div>')
+    return f"""<div class="section" id="walkforward">
+  <h2>Strategy Validation <span>out-of-sample honesty check — is the edge real?</span></h2>
+  <div class="card" style="border-color:{vcol}55">
+    <div style="font-size:.9rem;font-weight:700;color:{vcol};margin-bottom:4px">{verdict}</div>
+    <div class="muted" style="font-size:.72rem;margin-bottom:12px">
+      Tuned the dip parameters on the first {r.get('split_week')} weeks of history, then tested
+      them UNCHANGED on the last {r.get('weeks',0)-r.get('split_week',0)} weeks the tuning never saw
+      ({r.get('stocks')} stocks). If the edge holds on data it never fit, it's real.</div>
+    <div class="grid4">
+      {stat("Out-of-sample /trade", f"{oos.get('avg','—')}%", f"{oos.get('win_rate','—')}% win, {oos.get('n','—')} trades")}
+      {stat("Buy &amp; hold (same period)", f"{bh}%", "the bar to beat")}
+      {stat("In-sample /trade", f"{isb.get('avg','—')}%", f"tuned — the optimistic number")}
+      {stat("Best params", f"dip {int(isb.get('dip',0)*100)}%", f"stop {int(isb.get('stop',0)*100)}% · hold {isb.get('hold','')}w")}
+    </div>
+    <div class="muted" style="font-size:.66rem;margin-top:9px">
+      The out-of-sample number is the HONEST expectation — expect performance near it,
+      not the tuned in-sample figure. A gap between the two is normal (optimism decay).</div>
+  </div>
 </div>"""
 
 

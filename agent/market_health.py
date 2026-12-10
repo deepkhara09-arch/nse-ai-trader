@@ -371,11 +371,22 @@ def _fetch_vix_with_percentile(downloader) -> dict:
 
 
 def _sector_strength(start: str, end: str, downloader) -> Dict:
+    # Time-budgeted + circuit-broken: when the index source is unreachable from the
+    # runner, each fetch waits its full timeout and the loop can take minutes. Bail
+    # after a short wall-clock budget or a run of empty fetches — sector strength is
+    # a soft signal, so partial/empty is fine and must never hang the whole run.
     result = {}
+    start_t = time.monotonic()
+    fail_streak = 0
     for name, sym in SECTOR_PROXIES.items():
+        if time.monotonic() - start_t > 30 or fail_streak >= 4:
+            break
         d = _fetch_index(sym, start, end, downloader)
         if d:
             result[name] = d
+            fail_streak = 0
+        else:
+            fail_streak += 1
         time.sleep(0.2)
     return result
 

@@ -26,6 +26,28 @@ from agent.config import (
 )
 from agent.trading_calendar import ist_today
 
+# ── Global data-layer circuit breaker ──────────────────────────────────────────
+# When the data sources are unreachable from the runner, each call waits its full
+# timeout (Stooq + Yahoo crumb + Yahoo fetch ≈ 24s worst case) and the run hangs for
+# 10+ minutes across many tickers, blowing the job timeout. Once we've seen enough
+# TOTAL failures, we conclude the network is down FOR THIS RUN and short-circuit every
+# subsequent fetch to return instantly (empty) — the tool then runs on last-known data,
+# which it already handles gracefully. This guarantees the data layer never hangs.
+_NET_FAILS = 0
+_NET_DEAD  = False
+_NET_FAIL_LIMIT = 12   # total failed source-fetches before declaring the network dead
+
+def _net_record(ok: bool):
+    global _NET_FAILS, _NET_DEAD
+    if ok:
+        _NET_FAILS = 0
+    else:
+        _NET_FAILS += 1
+        if _NET_FAILS >= _NET_FAIL_LIMIT and not _NET_DEAD:
+            _NET_DEAD = True
+            print(f"[data] network looks unreachable ({_NET_FAILS} failed fetches) — "
+                  f"short-circuiting further fetches this run; using last-known data")
+
 # ── Stooq HTTP session (no auth, works from any IP) ──────────────────────────
 _STOOQ = requests.Session()
 _STOOQ.headers.update({
@@ -76,7 +98,7 @@ def _stooq_download(ticker: str, start: str, end: str) -> pd.DataFrame:
         f"&i=d"
     )
     try:
-        r = _STOOQ.get(url, timeout=15)
+        r = _STOOQ.get(url, timeout=6)
         if r.status_code != 200 or len(r.text) < 50:
             return pd.DataFrame()
         df = pd.read_csv(StringIO(r.text))
@@ -100,9 +122,9 @@ def _yf_crumb() -> str:
         return _YF_CRUMB
     try:
         # Step 1: visit finance page to get cookies
-        r = _YF.get("https://finance.yahoo.com", timeout=10)
+        r = _YF.get("https://finance.yahoo.com", timeout=6)
         # Step 2: fetch crumb
-        r2 = _YF.get("https://query1.finance.yahoo.com/v1/test/getcrumb", timeout=10)
+        r2 = _YF.get("https://query1.finance.yahoo.com/v1/test/getcrumb", timeout=6)
         if r2.status_code == 200 and r2.text.strip():
             _YF_CRUMB = r2.text.strip()
     except Exception:
@@ -124,7 +146,7 @@ def _yf_download(ticker: str, start: str, end: str) -> pd.DataFrame:
             f"?period1={p1}&period2={p2}&interval=1d&events=history"
             f"&crumb={crumb}"
         )
-        r = _YF.get(url, timeout=15)
+        r = _YF.get(url, timeout=6)
         if r.status_code != 200:
             return pd.DataFrame()
         data = r.json()
@@ -153,12 +175,18 @@ def _yf_download(ticker: str, start: str, end: str) -> pd.DataFrame:
 
 
 def _download_daily(ticker: str, start: str, end: str) -> pd.DataFrame:
-    """Primary: Stooq. Fallback: Yahoo Finance v8 API."""
+    """Primary: Stooq. Fallback: Yahoo Finance v8 API. Short-circuits instantly once
+    the per-run circuit breaker has declared the network dead (no hang)."""
+    if _NET_DEAD:
+        return pd.DataFrame()
     df = _stooq_download(ticker, start, end)
     if df is not None and not df.empty and len(df) >= 5:
+        _net_record(True)
         return df
     # fallback
-    return _yf_download(ticker, start, end)
+    df = _yf_download(ticker, start, end)
+    _net_record(df is not None and not df.empty)
+    return df
 
 
 # ── Public API ────────────────────────────────────────────────────────────────
@@ -167,16 +195,44 @@ def fetch_stock_data(tickers: List[str], session: str = "morning") -> Dict:
     # Warm NSE session once so live quote API calls have valid cookies
     _warm_nse_session()
 
+    # ── Circuit breaker + global time budget (prevents 10-minute hangs) ─────────
+    # When the data sources are unreachable from the runner (Yahoo/NSE often throttle
+    # cloud IPs), each fetch waits its full timeout, and 100+ tickers × ~15s stacks up
+    # past the 30-min job limit — the job hangs and FAILS. So: (a) if too many fetches
+    # in a row return nothing, the source is down — stop trying and let the tool run on
+    # last-known data (it already merges/falls back gracefully); (b) a hard wall-clock
+    # budget guarantees fetch_stock_data always returns in bounded time, never hangs.
+    import time as _t
+    FAIL_STREAK_LIMIT = 8          # consecutive empty fetches ⇒ source is down, bail
+    TIME_BUDGET_S     = 420        # 7 min hard cap for the whole fetch loop
+    start = _t.monotonic()
+
     result = {}
+    fail_streak = 0
+    bailed = False
     for ticker in tickers:
+        if _t.monotonic() - start > TIME_BUDGET_S:
+            print(f"[data] time budget ({TIME_BUDGET_S}s) hit — stopping fetch early, "
+                  f"using last-known data for the rest")
+            bailed = True; break
         try:
             entry = _fetch_one(ticker, session)
             if entry:
                 result[ticker] = entry
+                fail_streak = 0
+            else:
+                fail_streak += 1
             time.sleep(0.3)
         except Exception as e:
+            fail_streak += 1
             print(f"[data] {ticker}: {e}")
-    print(f"[data] fetched {len(result)}/{len(tickers)} tickers  session={session}")
+        if fail_streak >= FAIL_STREAK_LIMIT:
+            print(f"[data] {fail_streak} empty fetches in a row — data source looks "
+                  f"down; stopping early and using last-known data for the rest")
+            bailed = True; break
+
+    note = " (bailed early — source issues)" if bailed else ""
+    print(f"[data] fetched {len(result)}/{len(tickers)} tickers  session={session}{note}")
     return result
 
 
@@ -226,7 +282,7 @@ def _fetch_intraday_candles(ticker: str) -> list:
             f"?period1={ago_ts}&period2={now_ts}&interval=5m"
             f"&crumb={crumb}"
         )
-        r = _YF.get(url, timeout=15)
+        r = _YF.get(url, timeout=6)
         if r.status_code != 200:
             return []
         data   = r.json()
@@ -310,7 +366,7 @@ def _fetch_intraday_quote(symbol: str) -> dict:
     """
     url = f"https://www.nseindia.com/api/quote-equity?symbol={symbol}"
     try:
-        r = _NSE_SESSION.get(url, timeout=10)
+        r = _NSE_SESSION.get(url, timeout=6)
         if r.status_code != 200:
             return {}
         data = r.json()
@@ -341,7 +397,7 @@ _NSE_SESSION.headers.update({
 def _warm_nse_session() -> bool:
     """Visit NSE homepage to get session cookies before hitting the API."""
     try:
-        _NSE_SESSION.get("https://www.nseindia.com", timeout=10)
+        _NSE_SESSION.get("https://www.nseindia.com", timeout=6)
         return True
     except Exception:
         return False

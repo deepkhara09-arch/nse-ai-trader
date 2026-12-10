@@ -2838,9 +2838,16 @@ def _section_walk_forward() -> str:
     vcol = "var(--green)" if good else ("#e6a93a" if "marginal" in verdict else "var(--red)")
     bh = r.get("oos_buy_hold_pct", 0)
     def stat(label, val, sub=""):
+        # NOTE: build the sub-HTML OUTSIDE the f-string. A backslash inside an
+        # f-string expression is a SyntaxError on Python 3.11 (the GitHub runner),
+        # even though 3.12+ allows it — that is exactly what broke the jobs.
+        sub_html = ""
+        if sub:
+            sub_html = ('<div class="muted" style="font-size:.6rem;margin-top:2px">'
+                        + str(sub) + '</div>')
         return (f'<div class="stat-card"><div class="stat-val">{val}</div>'
                 f'<div class="stat-label">{label}</div>'
-                f'{f"<div class=\'muted\' style=\'font-size:.6rem;margin-top:2px\'>{sub}</div>" if sub else ""}</div>')
+                f'{sub_html}</div>')
     return f"""<div class="section" id="walkforward">
   <h2>Strategy Validation <span>out-of-sample honesty check — is the edge real?</span></h2>
   <div class="card" style="border-color:{vcol}55">

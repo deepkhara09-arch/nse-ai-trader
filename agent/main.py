@@ -899,6 +899,15 @@ def _inject_history_context(stock_data: dict, history_ctx: dict) -> dict:
             d["week52_high"] = rg["week52_high"]
         if rg.get("week52_low"):
             d["week52_low"] = rg["week52_low"]
+        # ── Recompute 52w position from LIVE levels (self-heals stale history) ──
+        # hist_pct_of_52w_range is only refreshed by the daily history-extend, which
+        # can lag for non-focus stocks — leaving 14+ stocks stuck at a wrong 0.0 that
+        # four downstream consumers (brain/ranking/recs/scorer) trusted. Recomputing
+        # it here from the fresh week52_high/low + today's close keeps it always
+        # accurate regardless of history-extend cadence.
+        _hi = d.get("week52_high"); _lo = d.get("week52_low"); _c = d.get("close")
+        if _hi and _lo and _c and _hi > _lo:
+            d["hist_pct_of_52w_range"] = round((_c - _lo) / (_hi - _lo) * 100, 1)
     return stock_data
 
 

@@ -853,14 +853,18 @@ def analyse_stock(
     drawdown   = hist_drawdown or 0            # % off the 2yr high (positive number)
     ret_3m     = d.get("hist_ret_3m")
     ret_6m     = d.get("hist_ret_6m")
-    # "Not broken" = long-term structure intact: not a strong downtrend, 6m return not
-    # badly negative, and not making fresh 52w lows (a knife). ~mirrors the backtest's
-    # "price above 80% of its 200-day average" filter that made the edge robust.
-    not_broken = (
-        hist_long_trend not in ("strong_downtrend", "downtrend")
-        and (ret_6m is None or ret_6m > -18)
-        and (hist_52w_pos is None or hist_52w_pos > 15)
-    )
+    # "Not broken" = long-term structure intact (filters falling knives). Two signals
+    # must agree, and they must agree COHERENTLY — the old version let the 52w-low
+    # check veto a stock that the trend+momentum checks called healthy (e.g. HOMEFIRST:
+    # strong_uptrend, +30% 6m, but a sharp recent dip read pos52=0, so it was wrongly
+    # rejected). Fix: a stock in a confirmed UPTREND with positive 6m momentum is NOT a
+    # knife regardless of its 52w position — the fresh-52w-low veto only applies when
+    # the stock is NOT already proven healthy by trend+momentum.
+    _trend_ok = hist_long_trend not in ("strong_downtrend", "downtrend")
+    _mom_ok   = (ret_6m is None or ret_6m > -18)
+    _proven_strong = hist_long_trend in ("uptrend", "strong_uptrend") and (ret_6m is None or ret_6m > 0)
+    _not_fresh_low = _proven_strong or (hist_52w_pos is None or hist_52w_pos > 15)
+    not_broken = _trend_ok and _mom_ok and _not_fresh_low
     # FUNDAMENTAL QUALITY GATE (idea adapted from the trader-skill screener): a dip
     # is only safe to buy if the COMPANY is sound. Our worst losers were technically
     # "not broken" but fundamentally rotten (PAYTM ROCE 1.6/PE 181, HOMEFIRST ROCE 5)

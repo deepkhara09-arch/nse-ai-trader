@@ -673,7 +673,9 @@ def _check_exits(book: dict, stock_data: Dict, session: str, patterns_db: Dict):
                         to_stop_frac = (entry_p - current) / (entry_p - stop_p)
                     else:
                         to_stop_frac = (current - entry_p) / (stop_p - entry_p)
-                ph = data.get("price_history_60d") or data.get("price_history") or []
+                # 60-day series lives at the TOP level of the entry, not in latest{}.
+                ph = (entry_full.get("price_history_60d")
+                      or data.get("price_history_60d") or data.get("price_history") or [])
                 adverse = 0.0
                 if len(ph) >= PRICE_CUT_TREND_DAYS:
                     window = ph[-PRICE_CUT_TREND_DAYS:]

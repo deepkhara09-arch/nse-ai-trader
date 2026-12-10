@@ -1212,7 +1212,11 @@ def analyse_stock(
     if signal in ("BUY", "SELL"):
         try:
             from agent.outcome_sim import simulate_trade, sim_grade as _grade, DIP_DAILY_DRIFT
-            _ph = d.get("price_history_60d") or d.get("price_history") or []
+            # The 60-day series lives at the TOP level of the entry, not inside
+            # latest{} — reading d.get() silently fell back to the 10-point series,
+            # starving the simulation's volatility estimate. Read the real 60d first.
+            _ph = (stock_entry.get("price_history_60d")
+                   or d.get("price_history_60d") or d.get("price_history") or [])
             _drift = DIP_DAILY_DRIFT if is_dip_buy else 0.0   # only dip-buys carry the proven edge
             sim = simulate_trade(entry, stop_loss, target, price_history=_ph, drift=_drift)
             sim_grade = _grade(sim)

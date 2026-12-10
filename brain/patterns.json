@@ -2698,10 +2698,10 @@
         "last_seen": "2026-11-19"
       },
       "inside_bar": {
-        "wins": 4.452,
-        "losses": 3.209,
-        "reliability": 0.581,
-        "last_seen": "2026-10-21"
+        "wins": 3.335,
+        "losses": 3.404,
+        "reliability": 0.495,
+        "last_seen": "2026-12-10"
       },
       "pivot_s1_bounce": {
         "wins": 2.415,
@@ -2746,10 +2746,10 @@
         "last_seen": "2026-10-19"
       },
       "pivot_s1_breakdown": {
-        "wins": 11.422,
-        "losses": 9.297,
-        "reliability": 0.551,
-        "last_seen": "2026-12-09"
+        "wins": 11.356,
+        "losses": 10.243,
+        "reliability": 0.526,
+        "last_seen": "2026-12-10"
       },
       "stoch_rsi_overbought_reversal": {
         "wins": 6.215,
@@ -2776,10 +2776,10 @@
         "last_seen": "2026-10-08"
       },
       "doji": {
-        "wins": 4.075,
-        "losses": 5.36,
-        "reliability": 0.432,
-        "last_seen": "2026-10-19"
+        "wins": 3.018,
+        "losses": 4.969,
+        "reliability": 0.378,
+        "last_seen": "2026-12-10"
       },
       "pivot_r2_breakout": {
         "wins": 4.431,
@@ -2872,10 +2872,10 @@
         "last_seen": "2026-12-09"
       },
       "full_bearish_alignment": {
-        "wins": 14.398,
-        "losses": 7.864,
-        "reliability": 0.647,
-        "last_seen": "2026-12-09"
+        "wins": 14.315,
+        "losses": 8.819,
+        "reliability": 0.619,
+        "last_seen": "2026-12-10"
       },
       "three_black_crows": {
         "wins": 3.779,
@@ -2908,10 +2908,10 @@
         "last_seen": "2026-09-23"
       },
       "adx_strong_trend_down": {
-        "wins": 8.233,
-        "losses": 5.211,
-        "reliability": 0.612,
-        "last_seen": "2026-11-06"
+        "wins": 6.765,
+        "losses": 5.282,
+        "reliability": 0.562,
+        "last_seen": "2026-12-10"
       },
       "oversold_macd_reversal": {
         "wins": 0.0,
@@ -2950,10 +2950,10 @@
         "last_seen": "2026-09-23"
       },
       "shooting_star": {
-        "wins": 0.881,
-        "losses": 1.0,
-        "reliability": 0.485,
-        "last_seen": "2026-10-21"
+        "wins": 0.66,
+        "losses": 1.749,
+        "reliability": 0.364,
+        "last_seen": "2026-12-10"
       },
       "gap_up_continuation": {
         "wins": 0.0,
@@ -2972,6 +2972,24 @@
         "losses": 2.0,
         "reliability": 0.25,
         "last_seen": "2026-10-29"
+      },
+      "bearish_harami": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.375,
+        "last_seen": "2026-12-10"
+      },
+      "ema_death_cross": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.375,
+        "last_seen": "2026-12-10"
+      },
+      "gap_down_continuation": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.375,
+        "last_seen": "2026-12-10"
       }
     }
   },
@@ -3129,112 +3147,142 @@
     "reliable_patterns": {
       "engulfing_bullish": {
         "wins": 0.0,
-        "losses": 1.021,
-        "reliability": 0.33,
+        "losses": 0.67,
+        "reliability": 0.388,
         "last_seen": "2026-09-28"
       },
       "stoch_rsi_oversold_reversal": {
         "wins": 0.0,
-        "losses": 0.246,
-        "reliability": 0.459,
+        "losses": 0.137,
+        "reliability": 0.477,
         "last_seen": "2026-08-31"
       },
       "adx_strong_trend_up": {
         "wins": 0.0,
-        "losses": 0.246,
-        "reliability": 0.459,
+        "losses": 0.137,
+        "reliability": 0.477,
         "last_seen": "2026-08-31"
       },
       "supertrend_bullish": {
         "wins": 0.0,
-        "losses": 1.988,
-        "reliability": 0.169,
+        "losses": 1.382,
+        "reliability": 0.27,
         "last_seen": "2026-10-08"
       },
       "macd_bearish_crossover": {
         "wins": 0.0,
-        "losses": 0.246,
-        "reliability": 0.459,
+        "losses": 0.137,
+        "reliability": 0.477,
         "last_seen": "2026-08-31"
       },
       "full_bullish_alignment": {
         "wins": 0.0,
-        "losses": 0.246,
-        "reliability": 0.459,
+        "losses": 0.137,
+        "reliability": 0.477,
         "last_seen": "2026-08-31"
       },
       "inside_bar": {
         "wins": 0.0,
-        "losses": 0.246,
-        "reliability": 0.459,
-        "last_seen": "2026-08-31"
+        "losses": 1.137,
+        "reliability": 0.31,
+        "last_seen": "2026-12-10"
       },
       "full_bearish_alignment": {
-        "wins": 1.989,
-        "losses": 2.525,
-        "reliability": 0.441,
-        "last_seen": "2026-11-06"
+        "wins": 1.634,
+        "losses": 3.075,
+        "reliability": 0.347,
+        "last_seen": "2026-12-10"
       },
       "rsi_bullish_divergence": {
         "wins": 0.0,
-        "losses": 1.407,
-        "reliability": 0.266,
+        "losses": 0.978,
+        "reliability": 0.337,
         "last_seen": "2026-10-08"
       },
       "pivot_s2_bounce": {
         "wins": 0.0,
-        "losses": 0.724,
-        "reliability": 0.379,
+        "losses": 0.503,
+        "reliability": 0.416,
         "last_seen": "2026-10-08"
       },
       "pivot_s1_bounce": {
         "wins": 0.0,
-        "losses": 0.724,
-        "reliability": 0.379,
+        "losses": 0.503,
+        "reliability": 0.416,
         "last_seen": "2026-10-08"
       },
       "pivot_s1_breakdown": {
-        "wins": 1.989,
-        "losses": 0.881,
-        "reliability": 0.685,
-        "last_seen": "2026-11-06"
+        "wins": 1.634,
+        "losses": 1.724,
+        "reliability": 0.487,
+        "last_seen": "2026-12-10"
       },
       "bb_lower_bounce": {
         "wins": 0.0,
-        "losses": 0.785,
-        "reliability": 0.369,
+        "losses": 0.568,
+        "reliability": 0.405,
         "last_seen": "2026-10-15"
       },
       "stoch_rsi_overbought_reversal": {
-        "wins": 1.989,
+        "wins": 1.634,
         "losses": 0.0,
-        "reliability": 0.832,
+        "reliability": 0.772,
         "last_seen": "2026-11-06"
       },
       "adx_strong_trend_down": {
-        "wins": 1.989,
-        "losses": 0.0,
-        "reliability": 0.832,
-        "last_seen": "2026-11-06"
+        "wins": 1.634,
+        "losses": 1.0,
+        "reliability": 0.606,
+        "last_seen": "2026-12-10"
       },
       "engulfing_bearish": {
-        "wins": 1.989,
+        "wins": 1.634,
         "losses": 0.0,
-        "reliability": 0.832,
+        "reliability": 0.772,
         "last_seen": "2026-11-06"
+      },
+      "doji": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2026-12-10"
+      },
+      "bearish_harami": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2026-12-10"
+      },
+      "ema_death_cross": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2026-12-10"
+      },
+      "shooting_star": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2026-12-10"
+      },
+      "gap_down_continuation": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2026-12-10"
       }
     },
     "preferred_style": "swing",
     "swing_wins": 2,
-    "swing_losses": 4,
+    "swing_losses": 5,
     "intraday_wins": 0,
     "intraday_losses": 0,
     "long_term_wins": 0,
     "long_term_losses": 0,
     "atr_stop_hits": 5,
     "atr_target_hits": 0,
-    "atr_multiplier": 1.6,
-    "last_updated": "2026-11-06",
+    "atr_multiplier": 1.7,
+    "last_updated": "2026-12-10",
     "attribution": {
       "by_pattern": {
         "stoch_rsi_overbought_reversal": {

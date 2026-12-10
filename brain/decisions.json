@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-08-21T09:45:37.596267",
-    "date": "2026-08-21",
-    "ticker": "SIEMENS.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 54.4,
-    "entry": 3920.0,
-    "stop_loss": 3761.65,
-    "target": 4236.69,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "inside_bar",
-      "pivot_point_test",
-      "full_bullish_alignment",
-      "adx_strong_trend_up",
-      "low_volume_drift"
-    ]
-  },
-  {
-    "timestamp": "2026-08-21T09:45:37.597208",
-    "date": "2026-08-21",
-    "ticker": "SHRIRAMFIN.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 49.5,
-    "entry": 1130.0,
-    "stop_loss": 1090.29,
-    "target": 1209.41,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "full_bullish_alignment",
-      "supertrend_bullish"
-    ]
-  },
-  {
     "timestamp": "2026-08-21T09:45:37.598204",
     "date": "2026-08-21",
     "ticker": "ASIANPAINT.NS",
@@ -21300,6 +21263,47 @@
       "stoch_rsi_overbought_reversal",
       "pivot_s1_breakdown",
       "tweezer_top"
+    ]
+  },
+  {
+    "timestamp": "2026-12-10T18:45:56.251223",
+    "date": "2026-12-11",
+    "ticker": "HOMEFIRST.NS",
+    "session": "preclose",
+    "action": "BUY",
+    "signal": "BUY",
+    "confidence": 95,
+    "entry": 917.15,
+    "stop_loss": 825.43,
+    "target": 1045.55,
+    "reason": "paper preclose",
+    "patterns": [
+      "three_black_crows",
+      "full_bearish_alignment",
+      "near_52w_low",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-10T18:45:56.272771",
+    "date": "2026-12-11",
+    "ticker": "COALINDIA.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 64.7,
+    "entry": 385.9,
+    "stop_loss": 394.95,
+    "target": 364.78,
+    "reason": "paper preclose",
+    "patterns": [
+      "tweezer_top",
+      "full_bearish_alignment",
+      "engulfing_bearish",
+      "pivot_s1_breakdown",
+      "stoch_rsi_overbought_reversal",
+      "rsi_bullish_divergence"
     ]
   }
 ]

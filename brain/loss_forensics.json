@@ -39,9 +39,9 @@
       "avg_loss_pct": 1.51
     },
     "weak_pattern:adx_ranging_market": {
-      "count": 9,
-      "sum_loss_pct": 25.8,
-      "last": "2026-09-17",
+      "count": 10,
+      "sum_loss_pct": 33.22,
+      "last": "2026-12-11",
       "examples": [
         "JSWSTEEL",
         "GAIL",
@@ -50,7 +50,7 @@
         "HOMEFIRST",
         "LICI"
       ],
-      "avg_loss_pct": 2.87
+      "avg_loss_pct": 3.32
     },
     "weak_pattern:spinning_top": {
       "count": 1,
@@ -62,23 +62,23 @@
       "avg_loss_pct": 3.66
     },
     "weak_pattern:doji": {
-      "count": 7,
-      "sum_loss_pct": 12.84,
-      "last": "2026-09-18",
+      "count": 8,
+      "sum_loss_pct": 16.25,
+      "last": "2026-12-11",
       "examples": [
-        "SIEMENS",
         "IDFCFIRSTB",
         "MARICO",
         "BAJFINANCE",
         "GRASIM",
-        "HOMEFIRST"
+        "HOMEFIRST",
+        "HINDALCO"
       ],
-      "avg_loss_pct": 1.83
+      "avg_loss_pct": 2.03
     },
     "bought_bearish_tape": {
-      "count": 8,
-      "sum_loss_pct": 18.139999999999997,
-      "last": "2026-09-18",
+      "count": 9,
+      "sum_loss_pct": 25.559999999999995,
+      "last": "2026-12-11",
       "examples": [
         "JSWSTEEL",
         "SIEMENS",
@@ -87,7 +87,7 @@
         "GAIL",
         "HOMEFIRST"
       ],
-      "avg_loss_pct": 2.27
+      "avg_loss_pct": 2.84
     },
     "failed_immediately": {
       "count": 2,
@@ -203,10 +203,10 @@
     },
     "inside_bar": {
       "wins": 6,
-      "losses": 3,
+      "losses": 4,
       "sum_win_pct": 9.870000000000001,
-      "sum_loss_pct": 10.41,
-      "edge": -0.02
+      "sum_loss_pct": 13.82,
+      "edge": -0.132
     },
     "pivot_s1_bounce": {
       "wins": 3,
@@ -245,10 +245,10 @@
     },
     "adx_ranging_market": {
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "sum_win_pct": 6.57,
-      "sum_loss_pct": 25.8,
-      "edge": -0.493
+      "sum_loss_pct": 33.22,
+      "edge": -0.635
     },
     "stoch_rsi_oversold_reversal": {
       "wins": 5,
@@ -259,10 +259,10 @@
     },
     "pivot_s1_breakdown": {
       "wins": 14,
-      "losses": 11,
+      "losses": 13,
       "sum_win_pct": 90.3,
-      "sum_loss_pct": 26.759999999999998,
-      "edge": 0.847
+      "sum_loss_pct": 37.59,
+      "edge": 0.651
     },
     "stoch_rsi_overbought_reversal": {
       "wins": 7,
@@ -294,10 +294,10 @@
     },
     "doji": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "sum_win_pct": 8.55,
-      "sum_loss_pct": 12.84,
-      "edge": -0.13
+      "sum_loss_pct": 16.25,
+      "edge": -0.214
     },
     "pivot_r2_breakout": {
       "wins": 0,
@@ -399,17 +399,17 @@
     },
     "macd_bearish_crossover": {
       "wins": 4,
-      "losses": 2,
+      "losses": 3,
       "sum_win_pct": 30.080000000000002,
-      "sum_loss_pct": 3.89,
-      "edge": 1.0
+      "sum_loss_pct": 11.31,
+      "edge": 0.894
     },
     "full_bearish_alignment": {
       "wins": 12,
-      "losses": 5,
+      "losses": 7,
       "sum_win_pct": 77.99,
-      "sum_loss_pct": 17.12,
-      "edge": 1.0
+      "sum_loss_pct": 27.95,
+      "edge": 0.878
     },
     "three_black_crows": {
       "wins": 4,
@@ -448,10 +448,10 @@
     },
     "adx_strong_trend_down": {
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "sum_win_pct": 45.16,
-      "sum_loss_pct": 12.8,
-      "edge": 0.981
+      "sum_loss_pct": 16.21,
+      "edge": 0.804
     },
     "oversold_macd_reversal": {
       "wins": 0,
@@ -493,6 +493,34 @@
       "losses": 2,
       "sum_win_pct": 0.0,
       "sum_loss_pct": 10.4,
+      "edge": 0.0
+    },
+    "bearish_harami": {
+      "wins": 0,
+      "losses": 1,
+      "sum_win_pct": 0.0,
+      "sum_loss_pct": 3.41,
+      "edge": 0.0
+    },
+    "ema_death_cross": {
+      "wins": 0,
+      "losses": 1,
+      "sum_win_pct": 0.0,
+      "sum_loss_pct": 3.41,
+      "edge": 0.0
+    },
+    "shooting_star": {
+      "wins": 0,
+      "losses": 1,
+      "sum_win_pct": 0.0,
+      "sum_loss_pct": 3.41,
+      "edge": 0.0
+    },
+    "gap_down_continuation": {
+      "wins": 0,
+      "losses": 1,
+      "sum_win_pct": 0.0,
+      "sum_loss_pct": 3.41,
       "edge": 0.0
     }
   },
@@ -794,6 +822,23 @@
       "loss_pct": 5.82,
       "causes": [
         "clean_setup_still_lost"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "HOMEFIRST",
+      "loss_pct": 7.42,
+      "causes": [
+        "weak_pattern:adx_ranging_market",
+        "bought_bearish_tape"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "HINDALCO",
+      "loss_pct": 3.41,
+      "causes": [
+        "weak_pattern:doji"
       ]
     }
   ]

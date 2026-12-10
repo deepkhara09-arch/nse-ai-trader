@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "session": "midday",
+  "date": "2026-12-11",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25963.35,
@@ -27,35 +27,35 @@
   "sectors": {
     "IT": {
       "symbol": "ITBEES.NS",
-      "value": 38.63,
-      "day_change_pct": 0.84,
+      "value": 39.16,
+      "day_change_pct": 1.37,
       "trend_5d": "strong_up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.15
+      "ath_pct_60d": -0.48
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 31.24,
-      "day_change_pct": 0.13,
+      "value": 31.14,
+      "day_change_pct": -0.32,
       "trend_5d": "up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -2.31
+      "ath_pct_60d": -4.6
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
-      "value": 666.01,
-      "day_change_pct": 0.3,
+      "value": 665.33,
+      "day_change_pct": -0.1,
       "trend_5d": "up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.57
+      "ath_pct_60d": -1.67
     },
     "Infra": {
       "symbol": "INFRABEES.NS",
-      "value": 975.65,
-      "day_change_pct": -0.07,
+      "value": 973.61,
+      "day_change_pct": -0.21,
       "trend_5d": "sideways",
       "trend_20d": "sideways",
-      "ath_pct_60d": -3.23
+      "ath_pct_60d": -3.43
     }
   },
   "market_mood": "bearish",
@@ -133,20 +133,14 @@
   },
   "macro_risk_factor": 0.7,
   "fii_dii": {
-    "date": "2026-12-10",
-    "fii_net_cr": 3412.23,
-    "dii_net_cr": -654.44,
-    "combined_net_cr": 2757.79,
+    "date": "2026-12-11",
+    "fii_net_cr": 4985.56,
+    "dii_net_cr": 3944.39,
+    "combined_net_cr": 8929.95,
     "signal": "strong_inflow",
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-11-03",
-        "fii": 3114.68,
-        "dii": -392.2,
-        "combined": 2722.48
-      },
       {
         "date": "2026-11-04",
         "fii": 7284.03,
@@ -320,21 +314,28 @@
         "fii": 3412.23,
         "dii": -654.44,
         "combined": 2757.79
+      },
+      {
+        "date": "2026-12-11",
+        "fii": 4985.56,
+        "dii": 3944.39,
+        "combined": 8929.95
       }
     ]
   },
   "flow_tailwind": true,
   "pcr": {
-    "date": "2026-12-10",
-    "pcr": 0.896,
-    "reading": "neutral",
-    "total_pe_oi": 1723902,
-    "total_ce_oi": 1923282,
-    "spot": 25963.35,
-    "max_pain": 26000.0,
-    "max_pain_dist_pct": -0.14,
-    "oi_bias": "balanced",
+    "date": "2026-12-11",
+    "pcr": 0.608,
+    "reading": "bearish_bias",
+    "total_pe_oi": 2035227,
+    "total_ce_oi": 3348694,
+    "spot": 25719.45,
+    "max_pain": 25850.0,
+    "max_pain_dist_pct": -0.51,
+    "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""
-  }
+  },
+  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
 }

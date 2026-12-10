@@ -1,21 +1,19 @@
 {
   "phase": "paper_trading",
-  "day": 67,
-  "session": "midday",
+  "day": 68,
+  "session": "morning",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
-  "last_run_date": "2026-12-02",
-  "last_counted_date": "2026-12-02",
-  "cohort_last_tick_date": "2026-12-02",
-  "last_updated": "2026-12-10T06:15:59.203650",
+  "last_run_date": "2026-12-11",
+  "last_counted_date": "2026-12-11",
+  "cohort_last_tick_date": "2026-12-11",
+  "last_updated": "2026-12-10T18:53:09.073931",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
     "HINDALCO.NS",
-    "HOMEFIRST.NS",
     "ADANIPORTS.NS",
     "UNIONBANK.NS",
-    "BANDHANBNK.NS",
     "VBL.NS",
     "ADANIGREEN.NS",
     "COALINDIA.NS",
@@ -23,38 +21,40 @@
     "LICI.NS",
     "ASIANPAINT.NS",
     "NESTLEIND.NS",
-    "TITAN.NS"
+    "TITAN.NS",
+    "MARICO.NS",
+    "ICICIBANK.NS"
   ],
   "dropped_stocks": [
-    "HOMEFIRST.NS",
-    "SBIN.NS",
-    "BAJFINANCE.NS",
-    "DRREDDY.NS",
     "LT.NS",
-    "COALINDIA.NS",
-    "POWERGRID.NS",
-    "SIEMENS.NS",
-    "PAYTM.NS",
-    "FEDERALBNK.NS",
-    "BANKBARODA.NS",
-    "NHPC.NS",
     "ABCAPITAL.NS",
     "ICICIBANK.NS",
-    "LICI.NS",
-    "NESTLEIND.NS",
-    "TITAN.NS",
-    "NYKAA.NS",
-    "SHRIRAMFIN.NS",
-    "BANDHANBNK.NS",
-    "RELIANCE.NS",
-    "GRASIM.NS",
-    "DMART.NS",
-    "IDFCFIRSTB.NS",
-    "GAIL.NS",
     "INDUSINDBK.NS",
+    "GRASIM.NS",
+    "IDFCFIRSTB.NS",
+    "RELIANCE.NS",
+    "POWERGRID.NS",
+    "DMART.NS",
+    "GAIL.NS",
+    "BAJFINANCE.NS",
     "AXISBANK.NS",
     "ASIANPAINT.NS",
+    "BANKBARODA.NS",
+    "PAYTM.NS",
+    "HOMEFIRST.NS",
+    "FEDERALBNK.NS",
+    "BANDHANBNK.NS",
+    "DRREDDY.NS",
+    "NYKAA.NS",
+    "SIEMENS.NS",
+    "SBIN.NS",
+    "NHPC.NS",
     "NTPC.NS",
+    "TITAN.NS",
+    "SHRIRAMFIN.NS",
+    "LICI.NS",
+    "COALINDIA.NS",
+    "NESTLEIND.NS",
     "NIACL.NS"
   ],
   "paper_trade_stats": {
@@ -68,7 +68,6 @@
     "expectancy": 92.75
   },
   "brain_notes": [
-    "[2026-08-27] Focus refresh \u2014 promoted: ['HOMEFIRST', 'VBL', 'JSWSTEEL'] | demoted: ['BANKBARODA', 'CIPLA', 'NIACL']",
     "[2026-08-27] Cohort batch #30 complete \u2014 30 candidates ready",
     "[2026-08-28] Cohort batch #31 complete \u2014 30 candidates ready",
     "[2026-08-28] Pre-open macro: neutral (+0.11)",
@@ -167,7 +166,8 @@
     "[2026-12-07] Pre-open macro: neutral (-0.16)",
     "[2026-12-08] Pre-open macro: risk_off (-0.47)",
     "[2026-12-09] Pre-open macro: risk_off (-0.22)",
-    "[2026-12-10] Pre-open macro: risk_off (-0.38)"
+    "[2026-12-10] Pre-open macro: risk_off (-0.38)",
+    "[2026-12-11] Focus refresh \u2014 promoted: ['MARICO', 'ICICIBANK'] | demoted: ['HOMEFIRST', 'BANDHANBNK']"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -291,35 +291,35 @@
     },
     {
       "id": 44,
-      "day": 5,
+      "day": 6,
       "start_date": "2026-09-17",
       "ready": false,
       "candidates": []
     },
     {
       "id": 45,
-      "day": 4,
+      "day": 5,
       "start_date": "2026-09-18",
       "ready": false,
       "candidates": []
     },
     {
       "id": 46,
-      "day": 3,
+      "day": 4,
       "start_date": "2026-09-21",
       "ready": false,
       "candidates": []
     },
     {
       "id": 47,
-      "day": 2,
+      "day": 3,
       "start_date": "2026-11-04",
       "ready": false,
       "candidates": []
     },
     {
       "id": 48,
-      "day": 1,
+      "day": 2,
       "start_date": "2026-12-02",
       "ready": false,
       "candidates": []
@@ -365,8 +365,6 @@
     "scored_date": "2026-11-04"
   },
   "sessions_done": {
-    "preopen": "2026-12-10",
-    "morning": "2026-12-10",
-    "midday": "2026-12-10"
+    "preclose": "2026-12-11"
   }
 }

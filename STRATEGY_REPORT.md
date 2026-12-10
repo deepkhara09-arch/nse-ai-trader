@@ -1,5 +1,5 @@
 # NSE AI Trader — Strategy Report
-> Updated: 2026-12-07 &nbsp;|&nbsp; Day 67 &nbsp;|&nbsp; Phase: paper_trading
+> Updated: 2026-12-11 &nbsp;|&nbsp; Day 68 &nbsp;|&nbsp; Phase: paper_trading
 
 ---
 
@@ -7,12 +7,12 @@
 
 | Metric | Value |
 |--------|-------|
-| Trades | 7 (7 wins / 0 losses) |
-| Win Rate | 100.0% |
-| Total P&L | ₹+1,286 |
+| Trades | 9 (7 wins / 2 losses) |
+| Win Rate | 77.8% |
+| Total P&L | ₹+835 |
 | Avg Win | ₹+184 |
-| Avg Loss | ₹+0 |
-| Expectancy / trade | ₹+184 |
+| Avg Loss | ₹-225 |
+| Expectancy / trade | ₹+93 |
 
 ---
 
@@ -26,10 +26,8 @@ Check back after the paper trading phase accumulates enough data.
 - PIDILITIND.NS
 - GAIL.NS
 - HINDALCO.NS
-- HOMEFIRST.NS
 - ADANIPORTS.NS
 - UNIONBANK.NS
-- BANDHANBNK.NS
 - VBL.NS
 - ADANIGREEN.NS
 - COALINDIA.NS
@@ -38,6 +36,8 @@ Check back after the paper trading phase accumulates enough data.
 - ASIANPAINT.NS
 - NESTLEIND.NS
 - TITAN.NS
+- MARICO.NS
+- ICICIBANK.NS
 
 ---
 

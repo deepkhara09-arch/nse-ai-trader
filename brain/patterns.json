@@ -1617,10 +1617,49 @@
     "atr_multiplier": 2.5,
     "last_updated": "2026-12-09",
     "attribution": {
-      "by_pattern": {},
-      "by_session": {},
-      "by_mood": {},
-      "by_style": {}
+      "by_pattern": {
+        "full_bearish_alignment": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        },
+        "adx_ranging_market": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        },
+        "macd_bearish_crossover": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        },
+        "pivot_s1_breakdown": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        }
+      },
+      "by_session": {
+        "midday": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        }
+      },
+      "by_mood": {
+        "neutral": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        }
+      },
+      "by_style": {
+        "swing": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        }
+      }
     }
   },
   "NESTLEIND.NS": {
@@ -3292,13 +3331,13 @@
         },
         "adx_strong_trend_down": {
           "wins": 2,
-          "losses": 0,
-          "total": 2
+          "losses": 1,
+          "total": 3
         },
         "pivot_s1_breakdown": {
           "wins": 2,
-          "losses": 0,
-          "total": 2
+          "losses": 1,
+          "total": 3
         },
         "engulfing_bearish": {
           "wins": 2,
@@ -3307,8 +3346,38 @@
         },
         "full_bearish_alignment": {
           "wins": 2,
-          "losses": 0,
-          "total": 2
+          "losses": 1,
+          "total": 3
+        },
+        "doji": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        },
+        "bearish_harami": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        },
+        "inside_bar": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        },
+        "ema_death_cross": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        },
+        "shooting_star": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
+        },
+        "gap_down_continuation": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
         }
       },
       "by_session": {
@@ -3316,20 +3385,25 @@
           "wins": 2,
           "losses": 0,
           "total": 2
+        },
+        "midday": {
+          "wins": 0,
+          "losses": 1,
+          "total": 1
         }
       },
       "by_mood": {
         "neutral": {
           "wins": 2,
-          "losses": 0,
-          "total": 2
+          "losses": 1,
+          "total": 3
         }
       },
       "by_style": {
         "swing": {
           "wins": 2,
-          "losses": 0,
-          "total": 2
+          "losses": 1,
+          "total": 3
         }
       }
     }

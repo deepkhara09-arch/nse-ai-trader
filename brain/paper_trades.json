@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 390.6,
-      "unrealized_pnl": -18.0,
+      "current_price": 385.9,
+      "unrealized_pnl": 38.4,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -94,8 +94,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 18% vs stop 33% \u2192 35% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 221.86,
-      "unrealized_pnl": 31.68,
+      "current_price": 221.4,
+      "unrealized_pnl": 42.72,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -677,7 +677,8 @@
       "costs": 11.62,
       "pnl_pct": -7.42,
       "won": false,
-      "open_days": 9
+      "open_days": 9,
+      "forensic_done": true
     },
     {
       "ticker": "HINDALCO.NS",
@@ -749,7 +750,8 @@
       "costs": 13.68,
       "pnl_pct": -3.41,
       "won": false,
-      "open_days": 11
+      "open_days": 11,
+      "forensic_done": true
     }
   ],
   "daily_snapshots": [
@@ -815,16 +817,23 @@
       "capital": 82270.08,
       "open_positions": 4,
       "daily_pnl": 0.0
+    },
+    {
+      "date": "2026-12-11",
+      "portfolio_value": 100432.32,
+      "capital": 90325.68,
+      "open_positions": 2,
+      "daily_pnl": -152.93
     }
   ],
   "daily_pnl_today": -152.92812499999954,
-  "last_snapshot_date": "2026-12-07",
+  "last_snapshot_date": "2026-12-11",
   "lifetime_wins": 7,
   "lifetime_losses": 2,
   "lifetime_pnl": 834.72,
   "last_pnl_reset_date": "2026-12-10",
   "max_drawdown_pct": 0.36,
-  "current_drawdown_pct": 0.36,
+  "current_drawdown_pct": 0.32,
   "portfolio_peak": 100753.1,
-  "sessions_since_peak": 7
+  "sessions_since_peak": 8
 }

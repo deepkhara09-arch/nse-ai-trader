@@ -71,6 +71,9 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Syntax check (compile all modules under this Python)
+        run: python -m py_compile agent/*.py
+
       - name: Sync to latest before recording
         # Belt-and-braces with the concurrency group: pull immediately before
         # reading/writing brain/ so we always act on the freshest state (e.g. a

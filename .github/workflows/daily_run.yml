@@ -88,6 +88,12 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # Fail FAST and CLEARLY on any syntax error, under the runner's exact Python.
+      # (A backslash-in-f-string once passed on a newer local Python but was a hard
+      # SyntaxError here, crashing the agent mid-startup with a cryptic failure.)
+      - name: Syntax check (compile all modules under this Python)
+        run: python -m py_compile agent/*.py
+
       - name: Detect session from schedule
         id: session
         run: |

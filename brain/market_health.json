@@ -40,22 +40,6 @@
       "trend_5d": "up",
       "trend_20d": "strong_up",
       "ath_pct_60d": -4.6
-    },
-    "Bank": {
-      "symbol": "BANKBEES.NS",
-      "value": 665.33,
-      "day_change_pct": -0.1,
-      "trend_5d": "up",
-      "trend_20d": "strong_up",
-      "ath_pct_60d": -1.67
-    },
-    "Infra": {
-      "symbol": "INFRABEES.NS",
-      "value": 973.61,
-      "day_change_pct": -0.21,
-      "trend_5d": "sideways",
-      "trend_20d": "sideways",
-      "ath_pct_60d": -3.43
     }
   },
   "market_mood": "bearish",
@@ -65,11 +49,10 @@
   ],
   "leading_sectors": [
     "IT",
-    "Pharma",
-    "Bank"
+    "Pharma"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.75,
+  "sector_breadth": 1.0,
   "lagging_sectors": [],
   "broad_market_strength": true,
   "intraday_regime": "mixed",

@@ -31,37 +31,19 @@ DEFAULT_RUNS    = 3000
 DEFAULT_SEED    = 1234
 
 
-def _log_returns(price_history: List[float]) -> List[float]:
-    if not price_history or len(price_history) < 2:
-        return []
-    return [math.log(price_history[i] / price_history[i - 1])
-            for i in range(1, len(price_history))
-            if price_history[i - 1] > 0 and price_history[i] > 0]
-
-
 def _daily_vol(price_history: List[float]) -> float:
     """Daily log-return standard deviation from recent closes. Falls back to a
     sane 1.5%/day if history is too short."""
-    rets = _log_returns(price_history)
+    if not price_history or len(price_history) < 6:
+        return 0.015
+    rets = [math.log(price_history[i] / price_history[i - 1])
+            for i in range(1, len(price_history))
+            if price_history[i - 1] > 0 and price_history[i] > 0]
     if len(rets) < 5:
         return 0.015
     v = statistics.pstdev(rets)
     # Clamp to a believable band (0.4%–8%/day) so a data glitch can't distort odds.
     return max(0.004, min(0.08, v))
-
-
-def _bootstrap_pool(price_history: List[float]) -> Optional[List[float]]:
-    """A DE-MEANED pool of the stock's REAL daily returns, for a smarter simulation.
-    Sampling from these (instead of a bell curve) captures the stock's true move
-    SHAPE — fat tails, gaps, skew — which a Gaussian underestimates. We de-mean them
-    so the pool carries only the SHAPE, not the recent trend bias (a dipping stock's
-    recent returns are negative; we bet on reversion, and add the validated recovery
-    drift separately). Needs enough history to be meaningful (>=20 returns ≈ a month)."""
-    rets = _log_returns(price_history)
-    if len(rets) < 20:
-        return None
-    m = statistics.mean(rets)
-    return [r - m for r in rets]
 
 
 def simulate_trade(
@@ -82,11 +64,6 @@ def simulate_trade(
     rng = random.Random(seed)
     vol = _daily_vol(price_history)
     is_long = target > entry   # BUY if target above entry, else SELL/short
-    # Smarter engine: if we have enough real history, SAMPLE the stock's own de-meaned
-    # returns (true move shape incl. fat tails) instead of a bell curve. Otherwise fall
-    # back to the Gaussian walk. Both re-center on the validated recovery drift.
-    pool = _bootstrap_pool(price_history)
-    step_drift = drift if is_long else -drift
 
     hit_target = hit_stop = 0
     finals = []
@@ -94,11 +71,7 @@ def simulate_trade(
         p = entry
         resolved = False
         for _ in range(horizon_days):
-            if pool is not None:
-                shock = rng.choice(pool) + step_drift   # real return shape + proven edge
-            else:
-                shock = rng.gauss(step_drift, vol)      # Gaussian fallback (thin history)
-            p *= math.exp(shock)
+            p *= math.exp(rng.gauss(drift if is_long else -drift, vol))
             if is_long:
                 if p >= target:
                     hit_target += 1; resolved = True; break
@@ -117,7 +90,6 @@ def simulate_trade(
     return {
         "ok": True,
         "runs": runs,
-        "engine":          "bootstrap" if pool is not None else "gaussian",
         "daily_vol_pct":   round(vol * 100, 2),
         "target_pct":      round(hit_target / runs * 100, 1),   # % of paths hitting target first
         "stop_pct":        round(hit_stop / runs * 100, 1),

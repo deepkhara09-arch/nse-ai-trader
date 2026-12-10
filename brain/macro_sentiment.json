@@ -1,56 +1,58 @@
 {
-  "date": "2026-12-09",
-  "session": "midday",
-  "generated_at": "2026-12-09T06:21:27.224407",
-  "global_score": 0.051,
-  "india_score": -0.6,
-  "overall_score": -0.242,
+  "date": "2026-12-10",
+  "session": "preopen",
+  "generated_at": "2026-12-10T00:34:22.500179",
+  "global_score": -0.044,
+  "india_score": -0.8,
+  "overall_score": -0.384,
   "mood": "risk_off",
   "drivers": [
-    "How to stop money anxiety from ruining your holidays",
-    "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-    "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
-    "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
-    "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-    "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
-    "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration."
+    "Broadcom\u2019s stock rises as the chip maker expects revenue to double",
+    "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already \u2018postquantum resilient\u2019",
+    "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+    "Jensen Huang\u2019s Nvidia pay is now just $1 \u2014 while his fellow executives get big bonuses if they stay on",
+    "Microsoft\u2019s stock just had its worst day since June. Here\u2019s why.",
+    "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
+    "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+    "Your boss is buying lunch. Is it rude to order a $54 lobster salad?"
   ],
   "global_cues": {
     "dow": {
-      "last": 50738.8,
-      "chg_pct": 0.63
+      "last": 50735.17,
+      "chg_pct": -0.01
     },
     "nasdaq": {
-      "last": 24026.11,
-      "chg_pct": 0.84
+      "last": 24063.38,
+      "chg_pct": 0.16
     },
     "sp500": {
-      "last": 7257.08,
-      "chg_pct": 0.48
+      "last": 7258.07,
+      "chg_pct": 0.01
     },
     "nikkei": {
-      "last": 59361.43,
-      "chg_pct": -1.08
+      "last": 60446.61,
+      "chg_pct": 0.72
     },
     "crude": {
-      "last": 82.29,
-      "chg_pct": 0.86
+      "last": 82.17,
+      "chg_pct": -0.15
     },
     "usdinr": {
-      "last": 92.4,
-      "chg_pct": -0.35
+      "last": 92.43,
+      "chg_pct": -0.12
     },
     "gold": {
-      "last": 3797.1,
-      "chg_pct": 0.32
+      "last": 3838.1,
+      "chg_pct": 1.08
     }
   },
-  "summary": "Overall macro mood is risk-off (-0.24). US Dow +0.6% overnight. Crude +0.9%. USD/INR -0.3%. Notable: US Fed rate cut / dovish; Geopolitical conflict / war.",
+  "summary": "Overall macro mood is risk-off (-0.38). US Dow -0.0% overnight. Crude -0.1%. USD/INR -0.1%. Notable: US Fed rate cut / dovish; US Fed rate hike / hawkish; Geopolitical conflict / war; Tariffs / trade war.",
   "playbook": [
     "Dovish Fed usually lifts EM equities incl. Nifty; FIIs tend to buy.",
-    "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
+    "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
+    "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
+    "Trade-war headlines spook global markets; IT & export names react most."
   ],
-  "playbook_bias": "mixed",
+  "playbook_bias": "risk_off",
   "article_count": 60
 }

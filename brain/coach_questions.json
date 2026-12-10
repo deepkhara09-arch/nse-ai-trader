@@ -7,16 +7,6 @@
       "patterns": "tweezer_top, engulfing_bearish, rsi_bearish_divergence",
       "rsi": 34.2
     },
-    "queued_at": "2026-12-03T07:45:48.608013"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of tweezer_top, engulfing_bearish, rsi_bearish_divergence mean for a swing trade on COALINDIA? Current RSI=34, MACD hist=+0.2153, Vol=0.6x average. Signal is SELL.",
-    "context": {
-      "ticker": "COALINDIA.NS",
-      "signal": "SELL",
-      "patterns": "tweezer_top, engulfing_bearish, rsi_bearish_divergence",
-      "rsi": 34.2
-    },
     "queued_at": "2026-12-03T07:45:48.772955"
   },
   {
@@ -98,5 +88,15 @@
       "rsi": 49.4
     },
     "queued_at": "2026-12-09T07:45:53.192496"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of tweezer_top, pivot_point_test, spinning_top mean for a swing trade on COALINDIA? Current RSI=49, MACD hist=+0.2884, Vol=0.8x average. Signal is SELL.",
+    "context": {
+      "ticker": "COALINDIA.NS",
+      "signal": "SELL",
+      "patterns": "tweezer_top, pivot_point_test, spinning_top",
+      "rsi": 49.4
+    },
+    "queued_at": "2026-12-10T00:34:24.486518"
   }
 ]

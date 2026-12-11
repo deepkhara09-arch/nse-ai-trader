@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 68,
-  "session": "morning",
+  "session": "preopen",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-11",
   "last_counted_date": "2026-12-11",
   "cohort_last_tick_date": "2026-12-11",
-  "last_updated": "2026-12-10T18:53:09.073931",
+  "last_updated": "2026-12-11T00:00:35.712445",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 92.75
   },
   "brain_notes": [
-    "[2026-08-27] Cohort batch #30 complete \u2014 30 candidates ready",
     "[2026-08-28] Cohort batch #31 complete \u2014 30 candidates ready",
     "[2026-08-28] Pre-open macro: neutral (+0.11)",
     "[2026-08-31] Pre-open macro: neutral (-0.00)",
@@ -167,7 +166,8 @@
     "[2026-12-08] Pre-open macro: risk_off (-0.47)",
     "[2026-12-09] Pre-open macro: risk_off (-0.22)",
     "[2026-12-10] Pre-open macro: risk_off (-0.38)",
-    "[2026-12-11] Focus refresh \u2014 promoted: ['MARICO', 'ICICIBANK'] | demoted: ['HOMEFIRST', 'BANDHANBNK']"
+    "[2026-12-11] Focus refresh \u2014 promoted: ['MARICO', 'ICICIBANK'] | demoted: ['HOMEFIRST', 'BANDHANBNK']",
+    "[2026-12-11] Pre-open macro: risk_off (-0.23)"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -365,6 +365,7 @@
     "scored_date": "2026-11-04"
   },
   "sessions_done": {
-    "preclose": "2026-12-11"
+    "preclose": "2026-12-11",
+    "preopen": "2026-12-11"
   }
 }

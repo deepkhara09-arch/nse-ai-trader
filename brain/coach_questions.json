@@ -7,16 +7,6 @@
       "patterns": "near_52w_low, bearish_harami, ema_death_cross",
       "rsi": 42.6
     },
-    "queued_at": "2026-12-07T04:05:47.949550"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of near_52w_low, bearish_harami, ema_death_cross mean for a swing trade on ONGC? Current RSI=43, MACD hist=-0.3298, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ONGC.NS",
-      "signal": "SELL",
-      "patterns": "near_52w_low, bearish_harami, ema_death_cross",
-      "rsi": 42.6
-    },
     "queued_at": "2026-12-07T04:05:48.215063"
   },
   {
@@ -98,5 +88,15 @@
       "rsi": 51.6
     },
     "queued_at": "2026-12-10T18:53:09.189412"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of tweezer_top, engulfing_bearish, rsi_bullish_divergence mean for a swing trade on COALINDIA? Current RSI=52, MACD hist=+0.2416, Vol=0.9x average. Signal is SELL.",
+    "context": {
+      "ticker": "COALINDIA.NS",
+      "signal": "SELL",
+      "patterns": "tweezer_top, engulfing_bearish, rsi_bullish_divergence",
+      "rsi": 51.6
+    },
+    "queued_at": "2026-12-11T00:00:35.866992"
   }
 ]

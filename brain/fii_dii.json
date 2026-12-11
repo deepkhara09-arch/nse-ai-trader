@@ -1,18 +1,12 @@
 {
-  "date": "2026-12-11",
-  "fii_net_cr": 4985.56,
-  "dii_net_cr": 3944.39,
-  "combined_net_cr": 8929.95,
-  "signal": "strong_inflow",
+  "date": "2026-12-12",
+  "fii_net_cr": -444.45,
+  "dii_net_cr": 1272.32,
+  "combined_net_cr": 827.87,
+  "signal": "neutral",
   "ok": true,
   "error": "",
   "history": [
-    {
-      "date": "2026-11-04",
-      "fii": 7284.03,
-      "dii": -3712.23,
-      "combined": 3571.8
-    },
     {
       "date": "2026-11-05",
       "fii": 7284.03,
@@ -186,6 +180,12 @@
       "fii": 4985.56,
       "dii": 3944.39,
       "combined": 8929.95
+    },
+    {
+      "date": "2026-12-12",
+      "fii": -444.45,
+      "dii": 1272.32,
+      "combined": 827.87
     }
   ]
 }

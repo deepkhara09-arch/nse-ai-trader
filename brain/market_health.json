@@ -61,7 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.23) \u2014 Overall macro mood is risk-off (-0.23). US Dow -3.1% overnight. Crude -1.1%. USD/INR -0.1%. Notable: US Fed rate hike / "
+    "Global macro risk-off (-0.42) \u2014 Overall macro mood is risk-off (-0.42). US Dow -3.1% overnight. Crude -1.3%. USD/INR +0.2%. Notable: US Fed rate hike / "
   ],
   "leading_sectors": [
     "IT",
@@ -76,20 +76,20 @@
   "macro": {
     "date": "2026-12-11",
     "session": "preopen",
-    "generated_at": "2026-12-11T00:00:34.074857",
-    "global_score": 0.064,
-    "india_score": -0.6,
-    "overall_score": -0.235,
+    "generated_at": "2026-12-11T01:56:40.749329",
+    "global_score": -0.049,
+    "india_score": -0.867,
+    "overall_score": -0.417,
     "mood": "risk_off",
     "drivers": [
+      "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
       "Costco says it\u2019s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
       "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
       "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
       "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
       "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
       "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
-      "These investors didn\u2019t blink when their retirement accounts fell 30%",
-      "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
+      "These investors didn\u2019t blink when their retirement accounts fell 30%"
     ],
     "global_cues": {
       "dow": {
@@ -105,23 +105,23 @@
         "chg_pct": -2.91
       },
       "nikkei": {
-        "last": 59354.99,
-        "chg_pct": -1.1
+        "last": 57922.6,
+        "chg_pct": -2.41
       },
       "crude": {
-        "last": 81.14,
-        "chg_pct": -1.06
+        "last": 80.92,
+        "chg_pct": -1.33
       },
       "usdinr": {
-        "last": 92.5,
-        "chg_pct": -0.05
+        "last": 92.66,
+        "chg_pct": 0.17
       },
       "gold": {
-        "last": 3686.9,
-        "chg_pct": -3.02
+        "last": 3682.9,
+        "chg_pct": -3.13
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.23). US Dow -3.1% overnight. Crude -1.1%. USD/INR -0.1%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is risk-off (-0.42). US Dow -3.1% overnight. Crude -1.3%. USD/INR +0.2%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war; Tariffs / trade war.",
     "playbook": [
       "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",

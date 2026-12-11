@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25719.45,
@@ -325,16 +325,16 @@
   "flow_tailwind": true,
   "pcr": {
     "date": "2026-12-11",
-    "pcr": 0.614,
-    "reading": "bearish_bias",
-    "total_pe_oi": 2141756,
-    "total_ce_oi": 3490806,
-    "spot": 25616.55,
-    "max_pain": 25800.0,
-    "max_pain_dist_pct": -0.72,
-    "oi_bias": "call_heavy_resistance",
+    "pcr": 1.212,
+    "reading": "bullish_bias",
+    "total_pe_oi": 3377287,
+    "total_ce_oi": 2786721,
+    "spot": 25921.8,
+    "max_pain": 25900.0,
+    "max_pain_dist_pct": 0.08,
+    "oi_bias": "put_heavy_support",
     "ok": true,
     "error": ""
   },
-  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
+  "oi_note": "Heavy put OI below spot \u2014 option writers see a floor (bullish lean)"
 }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25719.45,
@@ -61,8 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Nifty choppy intraday \u2014 wait for cleaner setups",
-    "Global macro risk-off (-0.41) \u2014 Overall macro mood is risk-off (-0.41). US Dow -3.1% overnight. Crude -2.1%. USD/INR +0.2%. Notable: US Fed rate hike / "
+    "Global macro risk-off (-0.45) \u2014 Overall macro mood is risk-off (-0.45). US Dow -3.1% overnight. Crude -0.1%. USD/INR +0.2%. Notable: US Fed rate hike / "
   ],
   "leading_sectors": [
     "IT",
@@ -73,14 +72,14 @@
   "sector_breadth": 0.75,
   "lagging_sectors": [],
   "broad_market_strength": true,
-  "intraday_regime": "choppy",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-11",
-    "session": "preopen",
-    "generated_at": "2026-12-11T03:48:33.255431",
-    "global_score": -0.036,
+    "session": "midday",
+    "generated_at": "2026-12-11T06:15:49.347013",
+    "global_score": -0.108,
     "india_score": -0.867,
-    "overall_score": -0.41,
+    "overall_score": -0.45,
     "mood": "risk_off",
     "drivers": [
       "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
@@ -106,23 +105,23 @@
         "chg_pct": -2.91
       },
       "nikkei": {
-        "last": 58010.76,
-        "chg_pct": -3.01
+        "last": 57754.86,
+        "chg_pct": -3.44
       },
       "crude": {
-        "last": 80.18,
-        "chg_pct": -2.11
+        "last": 81.91,
+        "chg_pct": -0.12
       },
       "usdinr": {
-        "last": 92.72,
-        "chg_pct": 0.25
+        "last": 92.71,
+        "chg_pct": 0.23
       },
       "gold": {
-        "last": 3678.8,
-        "chg_pct": -1.79
+        "last": 3745.8,
+        "chg_pct": -1.47
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.41). US Dow -3.1% overnight. Crude -2.1%. USD/INR +0.2%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is risk-off (-0.45). US Dow -3.1% overnight. Crude -0.1%. USD/INR +0.2%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war; Tariffs / trade war.",
     "playbook": [
       "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",

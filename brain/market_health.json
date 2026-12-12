@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "session": "preclose",
+  "session": "preopen",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25719.45,
@@ -61,7 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.45) \u2014 Overall macro mood is risk-off (-0.45). US Dow -3.1% overnight. Crude -0.1%. USD/INR +0.2%. Notable: US Fed rate hike / "
+    "Global macro risk-off (-0.22) \u2014 Overall macro mood is risk-off (-0.22). US Dow -0.3% overnight. Crude -6.1%. USD/INR +0.3%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [
     "IT"
@@ -73,58 +73,56 @@
   ],
   "intraday_regime": "mixed",
   "macro": {
-    "date": "2026-12-11",
-    "session": "midday",
-    "generated_at": "2026-12-11T06:15:49.347013",
-    "global_score": -0.108,
-    "india_score": -0.867,
-    "overall_score": -0.45,
+    "date": "2026-12-12",
+    "session": "preopen",
+    "generated_at": "2026-12-12T00:25:38.103564",
+    "global_score": 0.094,
+    "india_score": -0.6,
+    "overall_score": -0.218,
     "mood": "risk_off",
     "drivers": [
-      "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
-      "Costco says it\u2019s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-      "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
-      "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-      "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-      "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
-      "These investors didn\u2019t blink when their retirement accounts fell 30%"
+      "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
+      "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue.",
+      "Principal Financial\u2019s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "COVID cases are spiking as a new \u2018perijove\u2019 variant looks \u2018primed to infect more people\u2019"
     ],
     "global_cues": {
       "dow": {
-        "last": 49148.59,
-        "chg_pct": -3.13
+        "last": 48993.88,
+        "chg_pct": -0.31
       },
       "nasdaq": {
-        "last": 23334.34,
-        "chg_pct": -3.03
+        "last": 23587.96,
+        "chg_pct": 1.09
       },
       "sp500": {
-        "last": 7046.57,
-        "chg_pct": -2.91
+        "last": 7066.17,
+        "chg_pct": 0.28
       },
       "nikkei": {
-        "last": 57754.86,
-        "chg_pct": -3.44
+        "last": 59814.04,
+        "chg_pct": 0.77
       },
       "crude": {
-        "last": 81.91,
-        "chg_pct": -0.12
+        "last": 76.95,
+        "chg_pct": -6.06
       },
       "usdinr": {
-        "last": 92.71,
-        "chg_pct": 0.23
+        "last": 92.75,
+        "chg_pct": 0.27
       },
       "gold": {
-        "last": 3745.8,
-        "chg_pct": -1.47
+        "last": 3753.4,
+        "chg_pct": 0.2
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.45). US Dow -3.1% overnight. Crude -0.1%. USD/INR +0.2%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is risk-off (-0.22). US Dow -0.3% overnight. Crude -6.1%. USD/INR +0.3%. Notable: Geopolitical conflict / war.",
     "playbook": [
-      "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
-      "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
-      "Trade-war headlines spook global markets; IT & export names react most."
+      "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],
     "playbook_bias": "risk_off",
     "article_count": 60

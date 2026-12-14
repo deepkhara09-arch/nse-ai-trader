@@ -1,5 +1,5 @@
 # NSE AI Trader — Strategy Report
-> Updated: 2026-12-14 &nbsp;|&nbsp; Day 68 &nbsp;|&nbsp; Phase: paper_trading
+> Updated: 2026-12-14 &nbsp;|&nbsp; Day 69 &nbsp;|&nbsp; Phase: paper_trading
 
 ---
 
@@ -29,15 +29,15 @@ Check back after the paper trading phase accumulates enough data.
 - ADANIPORTS.NS
 - UNIONBANK.NS
 - VBL.NS
-- ADANIGREEN.NS
 - COALINDIA.NS
 - ONGC.NS
 - LICI.NS
 - ASIANPAINT.NS
-- NESTLEIND.NS
 - TITAN.NS
 - MARICO.NS
 - ICICIBANK.NS
+- CUMMINSIND.NS
+- SIEMENS.NS
 
 ---
 

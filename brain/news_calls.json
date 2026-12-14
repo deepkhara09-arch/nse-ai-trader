@@ -2,15 +2,6 @@
   "calls": [
     {
       "date": "2026-07-06",
-      "ticker": "MARICO.NS",
-      "direction": 1,
-      "score": 0.41,
-      "price_at_call": 838.1,
-      "evaluated": true,
-      "outcome": "right"
-    },
-    {
-      "date": "2026-07-06",
       "ticker": "FEDERALBNK.NS",
       "direction": 1,
       "score": 0.214,
@@ -4470,6 +4461,42 @@
       "direction": -1,
       "score": -0.317,
       "price_at_call": 936.25,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "PIDILITIND.NS",
+      "direction": 1,
+      "score": 0.311,
+      "price_at_call": 1644.7,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "GAIL.NS",
+      "direction": 1,
+      "score": 0.362,
+      "price_at_call": 200.88,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "ADANIPORTS.NS",
+      "direction": 1,
+      "score": 0.328,
+      "price_at_call": 1862.5,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "LICI.NS",
+      "direction": 1,
+      "score": 0.308,
+      "price_at_call": 412.0,
       "evaluated": false,
       "outcome": ""
     }

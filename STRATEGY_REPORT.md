@@ -1,5 +1,5 @@
 # NSE AI Trader — Strategy Report
-> Updated: 2026-12-15 &nbsp;|&nbsp; Day 70 &nbsp;|&nbsp; Phase: paper_trading
+> Updated: 2026-12-16 &nbsp;|&nbsp; Day 71 &nbsp;|&nbsp; Phase: paper_trading
 
 ---
 
@@ -25,10 +25,8 @@ Check back after the paper trading phase accumulates enough data.
 
 - PIDILITIND.NS
 - GAIL.NS
-- HINDALCO.NS
 - ADANIPORTS.NS
 - UNIONBANK.NS
-- VBL.NS
 - COALINDIA.NS
 - ONGC.NS
 - LICI.NS
@@ -38,6 +36,8 @@ Check back after the paper trading phase accumulates enough data.
 - ICICIBANK.NS
 - CUMMINSIND.NS
 - SIEMENS.NS
+- INDUSINDBK.NS
+- FEDERALBNK.NS
 
 ---
 

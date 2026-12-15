@@ -2,33 +2,6 @@
   "calls": [
     {
       "date": "2026-07-06",
-      "ticker": "FEDERALBNK.NS",
-      "direction": 1,
-      "score": 0.214,
-      "price_at_call": 330.3,
-      "evaluated": true,
-      "outcome": "flat"
-    },
-    {
-      "date": "2026-07-06",
-      "ticker": "NESTLEIND.NS",
-      "direction": 1,
-      "score": 0.574,
-      "price_at_call": 1473.7,
-      "evaluated": true,
-      "outcome": "flat"
-    },
-    {
-      "date": "2026-07-06",
-      "ticker": "ICICIBANK.NS",
-      "direction": 1,
-      "score": 0.327,
-      "price_at_call": 1425.9,
-      "evaluated": true,
-      "outcome": "wrong"
-    },
-    {
-      "date": "2026-07-06",
       "ticker": "BAJFINANCE.NS",
       "direction": 1,
       "score": 0.419,
@@ -4317,8 +4290,8 @@
       "direction": 1,
       "score": 0.284,
       "price_at_call": 1599.8,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "right"
     },
     {
       "date": "2026-12-11",
@@ -4326,8 +4299,8 @@
       "direction": 1,
       "score": 0.259,
       "price_at_call": 201.38,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "wrong"
     },
     {
       "date": "2026-12-11",
@@ -4335,8 +4308,8 @@
       "direction": 1,
       "score": 0.372,
       "price_at_call": 910.4,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "right"
     },
     {
       "date": "2026-12-11",
@@ -4344,8 +4317,8 @@
       "direction": 1,
       "score": 0.213,
       "price_at_call": 917.15,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "flat"
     },
     {
       "date": "2026-12-11",
@@ -4353,8 +4326,8 @@
       "direction": 1,
       "score": 0.368,
       "price_at_call": 1882.8,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "wrong"
     },
     {
       "date": "2026-12-11",
@@ -4362,8 +4335,8 @@
       "direction": 1,
       "score": 0.213,
       "price_at_call": 385.9,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "flat"
     },
     {
       "date": "2026-12-11",
@@ -4371,8 +4344,8 @@
       "direction": 1,
       "score": 0.388,
       "price_at_call": 405.3,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "right"
     },
     {
       "date": "2026-12-11",
@@ -4380,8 +4353,8 @@
       "direction": 1,
       "score": 0.312,
       "price_at_call": 4813.7,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "flat"
     },
     {
       "date": "2026-12-11",
@@ -4389,8 +4362,8 @@
       "direction": -1,
       "score": -0.317,
       "price_at_call": 944.95,
-      "evaluated": false,
-      "outcome": ""
+      "evaluated": true,
+      "outcome": "wrong"
     },
     {
       "date": "2026-12-14",
@@ -4499,14 +4472,41 @@
       "price_at_call": 412.0,
       "evaluated": false,
       "outcome": ""
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "PIDILITIND.NS",
+      "direction": 1,
+      "score": 0.248,
+      "price_at_call": 1636.0,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "GAIL.NS",
+      "direction": 1,
+      "score": 0.259,
+      "price_at_call": 186.65,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "COALINDIA.NS",
+      "direction": 1,
+      "score": 0.2,
+      "price_at_call": 384.95,
+      "evaluated": false,
+      "outcome": ""
     }
   ],
   "reliability": {
     "MARICO.NS": {
-      "wins": 7.656,
-      "losses": 8.764,
-      "reliability": 0.466,
-      "last_seen": "2026-08-27"
+      "wins": 4.032,
+      "losses": 5.616,
+      "reliability": 0.418,
+      "last_seen": "2026-12-16"
     },
     "ICICIBANK.NS": {
       "wins": 4.235,
@@ -4569,10 +4569,10 @@
       "last_seen": "2026-09-07"
     },
     "GAIL.NS": {
-      "wins": 2.52,
-      "losses": 0.0,
-      "reliability": 0.92,
-      "last_seen": "2026-09-07"
+      "wins": 1.414,
+      "losses": 1.0,
+      "reliability": 0.569,
+      "last_seen": "2026-12-16"
     },
     "HOMEFIRST.NS": {
       "wins": 1.002,
@@ -4587,10 +4587,10 @@
       "last_seen": "2026-07-23"
     },
     "PIDILITIND.NS": {
-      "wins": 8.111,
-      "losses": 4.299,
-      "reliability": 0.654,
-      "last_seen": "2026-12-11"
+      "wins": 8.88,
+      "losses": 4.177,
+      "reliability": 0.68,
+      "last_seen": "2026-12-16"
     },
     "JSWSTEEL.NS": {
       "wins": 0.75,
@@ -4623,10 +4623,10 @@
       "last_seen": "2026-09-16"
     },
     "LICI.NS": {
-      "wins": 2.55,
-      "losses": 4.436,
-      "reliability": 0.365,
-      "last_seen": "2026-12-04"
+      "wins": 3.379,
+      "losses": 4.139,
+      "reliability": 0.449,
+      "last_seen": "2026-12-16"
     },
     "GRASIM.NS": {
       "wins": 0.851,
@@ -4653,10 +4653,10 @@
       "last_seen": "2026-09-02"
     },
     "HINDALCO.NS": {
-      "wins": 1.132,
-      "losses": 5.663,
-      "reliability": 0.167,
-      "last_seen": "2026-12-02"
+      "wins": 2.044,
+      "losses": 5.223,
+      "reliability": 0.281,
+      "last_seen": "2026-12-16"
     },
     "LT.NS": {
       "wins": 0.0,
@@ -4689,10 +4689,10 @@
       "last_seen": "2026-12-02"
     },
     "ADANIPORTS.NS": {
-      "wins": 5.703,
-      "losses": 5.77,
-      "reliability": 0.497,
-      "last_seen": "2026-12-11"
+      "wins": 5.541,
+      "losses": 6.606,
+      "reliability": 0.456,
+      "last_seen": "2026-12-16"
     },
     "BHEL.NS": {
       "wins": 0.0,

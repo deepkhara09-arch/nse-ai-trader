@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "session": "preopen",
+  "session": "morning",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25931.5,
@@ -61,13 +61,13 @@
   "market_mood": "neutral",
   "trade_allowed": true,
   "warnings": [
-    "Nifty choppy intraday \u2014 wait for cleaner setups"
+    "Nifty in intraday downtrend \u2014 avoid new longs this session"
   ],
   "leading_sectors": [],
   "market_regime": "normal",
   "sector_breadth": 0.0,
   "lagging_sectors": [],
-  "intraday_regime": "choppy",
+  "intraday_regime": "trending_down",
   "macro": {
     "date": "2026-12-15",
     "session": "preopen",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "session": "afternoon",
+  "session": "intraday_close",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25931.5,
@@ -27,11 +27,11 @@
   "sectors": {
     "IT": {
       "symbol": "ITBEES.NS",
-      "value": 38.15,
-      "day_change_pct": -0.96,
-      "trend_5d": "sideways",
+      "value": 37.78,
+      "day_change_pct": -0.97,
+      "trend_5d": "down",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -3.05
+      "ath_pct_60d": -3.99
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
@@ -43,31 +43,32 @@
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
-      "value": 668.49,
-      "day_change_pct": 0.81,
+      "value": 664.83,
+      "day_change_pct": -0.55,
       "trend_5d": "sideways",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.2
+      "ath_pct_60d": -1.75
     },
     "Infra": {
       "symbol": "INFRABEES.NS",
-      "value": 969.36,
-      "day_change_pct": 0.52,
-      "trend_5d": "sideways",
+      "value": 967.64,
+      "day_change_pct": -0.18,
+      "trend_5d": "down",
       "trend_20d": "down",
-      "ath_pct_60d": -3.86
+      "ath_pct_60d": -4.03
     }
   },
   "market_mood": "neutral",
   "trade_allowed": true,
-  "warnings": [
-    "Nifty choppy intraday \u2014 wait for cleaner setups"
-  ],
+  "warnings": [],
   "leading_sectors": [],
   "market_regime": "normal",
   "sector_breadth": 0.0,
-  "lagging_sectors": [],
-  "intraday_regime": "choppy",
+  "lagging_sectors": [
+    "IT",
+    "Infra"
+  ],
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-15",
     "session": "midday",

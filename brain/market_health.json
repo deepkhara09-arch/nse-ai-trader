@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25931.5,
@@ -62,7 +62,8 @@
   "trade_allowed": true,
   "warnings": [
     "Global macro risk-off (-0.25) \u2014 Overall macro mood is risk-off (-0.25). US Dow -1.0% overnight. Crude -1.9%. USD/INR -0.3%. Notable: US Fed rate hike / ",
-    "Net institutional outflow (\u20b9-1,408 Cr)"
+    "Net institutional outflow (\u20b9-1,408 Cr)",
+    "PCR low (0.60) \u2014 market complacent, caution"
   ],
   "leading_sectors": [
     "Pharma"
@@ -323,13 +324,13 @@
   },
   "pcr": {
     "date": "2026-12-16",
-    "pcr": 0.814,
-    "reading": "neutral",
-    "total_pe_oi": 1417329,
-    "total_ce_oi": 1740587,
-    "spot": 25838.9,
-    "max_pain": 25900.0,
-    "max_pain_dist_pct": -0.24,
+    "pcr": 0.596,
+    "reading": "complacent_caution",
+    "total_pe_oi": 1622807,
+    "total_ce_oi": 2723796,
+    "spot": 25666.7,
+    "max_pain": 25800.0,
+    "max_pain_dist_pct": -0.52,
     "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""

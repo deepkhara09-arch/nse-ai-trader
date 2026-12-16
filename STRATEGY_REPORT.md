@@ -7,12 +7,12 @@
 
 | Metric | Value |
 |--------|-------|
-| Trades | 9 (7 wins / 2 losses) |
-| Win Rate | 77.8% |
-| Total P&L | ₹+835 |
-| Avg Win | ₹+184 |
+| Trades | 10 (8 wins / 2 losses) |
+| Win Rate | 80.0% |
+| Total P&L | ₹+892 |
+| Avg Win | ₹+168 |
 | Avg Loss | ₹-225 |
-| Expectancy / trade | ₹+93 |
+| Expectancy / trade | ₹+89 |
 
 ---
 

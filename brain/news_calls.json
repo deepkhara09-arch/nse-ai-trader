@@ -2,15 +2,6 @@
   "calls": [
     {
       "date": "2026-07-06",
-      "ticker": "BAJFINANCE.NS",
-      "direction": 1,
-      "score": 0.419,
-      "price_at_call": 1029.1,
-      "evaluated": true,
-      "outcome": "wrong"
-    },
-    {
-      "date": "2026-07-06",
       "ticker": "AXISBANK.NS",
       "direction": 1,
       "score": 0.238,
@@ -4497,6 +4488,15 @@
       "direction": 1,
       "score": 0.2,
       "price_at_call": 384.95,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "FEDERALBNK.NS",
+      "direction": 1,
+      "score": 0.447,
+      "price_at_call": 344.2,
       "evaluated": false,
       "outcome": ""
     }

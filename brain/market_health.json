@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "session": "preopen",
+  "session": "morning",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25931.5,
@@ -61,6 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
+    "Nifty choppy intraday \u2014 wait for cleaner setups",
     "Global macro risk-off (-0.29) \u2014 Overall macro mood is risk-off (-0.29). US Dow -1.6% overnight. Crude +0.7%. USD/INR -0.1%. Notable: US Fed rate hike / ",
     "Net institutional outflow (\u20b9-1,408 Cr)"
   ],
@@ -73,7 +74,7 @@
     "IT",
     "Infra"
   ],
-  "intraday_regime": "unknown",
+  "intraday_regime": "choppy",
   "macro": {
     "date": "2026-12-16",
     "session": "preopen",

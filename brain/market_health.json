@@ -61,7 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.29) \u2014 Overall macro mood is risk-off (-0.29). US Dow -1.6% overnight. Crude +0.8%. USD/INR -0.2%. Notable: US Fed rate hike / ",
+    "Global macro risk-off (-0.29) \u2014 Overall macro mood is risk-off (-0.29). US Dow -1.6% overnight. Crude +0.7%. USD/INR -0.1%. Notable: US Fed rate hike / ",
     "Net institutional outflow (\u20b9-1,408 Cr)"
   ],
   "leading_sectors": [
@@ -73,14 +73,14 @@
     "IT",
     "Infra"
   ],
-  "intraday_regime": "mixed",
+  "intraday_regime": "unknown",
   "macro": {
     "date": "2026-12-16",
     "session": "preopen",
-    "generated_at": "2026-12-16T03:05:40.576015",
-    "global_score": -0.045,
+    "generated_at": "2026-12-16T03:54:43.936463",
+    "global_score": -0.038,
     "india_score": -0.6,
-    "overall_score": -0.295,
+    "overall_score": -0.291,
     "mood": "risk_off",
     "drivers": [
       "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
@@ -106,23 +106,23 @@
         "chg_pct": -1.3
       },
       "nikkei": {
-        "last": 57484.78,
-        "chg_pct": -2.04
+        "last": 58258.51,
+        "chg_pct": -0.72
       },
       "crude": {
-        "last": 76.69,
-        "chg_pct": 0.8
+        "last": 76.64,
+        "chg_pct": 0.74
       },
       "usdinr": {
-        "last": 91.98,
-        "chg_pct": -0.22
+        "last": 92.07,
+        "chg_pct": -0.12
       },
       "gold": {
-        "last": 3705.0,
-        "chg_pct": -0.89
+        "last": 3704.5,
+        "chg_pct": -0.9
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.29). US Dow -1.6% overnight. Crude +0.8%. USD/INR -0.2%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war.",
+    "summary": "Overall macro mood is risk-off (-0.29). US Dow -1.6% overnight. Crude +0.7%. USD/INR -0.1%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war.",
     "playbook": [
       "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
@@ -324,15 +324,16 @@
   },
   "pcr": {
     "date": "2026-12-16",
-    "pcr": 0.807,
+    "pcr": 0.814,
     "reading": "neutral",
-    "total_pe_oi": 2890012,
-    "total_ce_oi": 3583170,
-    "spot": 25900.6,
+    "total_pe_oi": 1417329,
+    "total_ce_oi": 1740587,
+    "spot": 25838.9,
     "max_pain": 25900.0,
-    "max_pain_dist_pct": 0.0,
-    "oi_bias": "balanced",
+    "max_pain_dist_pct": -0.24,
+    "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""
-  }
+  },
+  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
 }

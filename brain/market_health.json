@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "session": "midday",
+  "session": "afternoon",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25931.5,
@@ -40,12 +40,27 @@
       "trend_5d": "up",
       "trend_20d": "strong_up",
       "ath_pct_60d": -2.42
+    },
+    "Bank": {
+      "symbol": "BANKBEES.NS",
+      "value": 664.83,
+      "day_change_pct": -0.55,
+      "trend_5d": "sideways",
+      "trend_20d": "strong_up",
+      "ath_pct_60d": -1.75
+    },
+    "Infra": {
+      "symbol": "INFRABEES.NS",
+      "value": 967.64,
+      "day_change_pct": -0.18,
+      "trend_5d": "down",
+      "trend_20d": "down",
+      "ath_pct_60d": -4.03
     }
   },
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Nifty choppy intraday \u2014 wait for cleaner setups",
     "Global macro risk-off (-0.25) \u2014 Overall macro mood is risk-off (-0.25). US Dow -1.0% overnight. Crude -1.9%. USD/INR -0.3%. Notable: US Fed rate hike / ",
     "Net institutional outflow (\u20b9-1,408 Cr)"
   ],
@@ -53,11 +68,12 @@
     "Pharma"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.5,
+  "sector_breadth": 0.25,
   "lagging_sectors": [
-    "IT"
+    "IT",
+    "Infra"
   ],
-  "intraday_regime": "choppy",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-16",
     "session": "midday",

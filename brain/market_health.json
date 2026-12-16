@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
@@ -35,11 +35,11 @@
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 31.85,
-      "day_change_pct": 1.34,
+      "value": 31.71,
+      "day_change_pct": -0.44,
       "trend_5d": "up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -2.42
+      "ath_pct_60d": -3.53
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
@@ -131,7 +131,7 @@
   },
   "macro_risk_factor": 0.7,
   "fii_dii": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "fii_net_cr": 1984.41,
     "dii_net_cr": -426.36,
     "combined_net_cr": 1558.05,
@@ -139,12 +139,6 @@
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-11-10",
-        "fii": 7212.22,
-        "dii": -7172.53,
-        "combined": 39.69
-      },
       {
         "date": "2026-11-11",
         "fii": 7212.22,
@@ -318,11 +312,17 @@
         "fii": 1984.41,
         "dii": -426.36,
         "combined": 1558.05
+      },
+      {
+        "date": "2026-12-17",
+        "fii": 1984.41,
+        "dii": -426.36,
+        "combined": 1558.05
       }
     ]
   },
   "pcr": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "pcr": 0.596,
     "reading": "complacent_caution",
     "total_pe_oi": 1599931,

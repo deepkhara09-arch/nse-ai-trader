@@ -3,25 +3,25 @@
   "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
-    "value": 25931.5,
-    "day_change_pct": 0.04,
+    "value": 25900.6,
+    "day_change_pct": -0.12,
     "trend_5d": "sideways",
     "trend_20d": "up",
-    "ath_pct_60d": -0.84
+    "ath_pct_60d": -0.96
   },
   "vix": {
-    "value": 14.97,
+    "value": 14.25,
     "level": "normal",
-    "percentile_30d": 17.0,
-    "avg_30d": 15.93
+    "percentile_30d": 0.0,
+    "avg_30d": 15.88
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
-    "value": 64391.65,
-    "day_change_pct": -0.25,
+    "value": 64081.75,
+    "day_change_pct": -0.48,
     "trend_5d": "sideways",
-    "trend_20d": "strong_up",
-    "ath_pct_60d": -1.23,
+    "trend_20d": "up",
+    "ath_pct_60d": -1.71,
     "diverging": false
   },
   "sectors": {
@@ -62,7 +62,6 @@
   "trade_allowed": true,
   "warnings": [
     "Global macro risk-off (-0.25) \u2014 Overall macro mood is risk-off (-0.25). US Dow -1.0% overnight. Crude -1.9%. USD/INR -0.3%. Notable: US Fed rate hike / ",
-    "Net institutional outflow (\u20b9-1,408 Cr)",
     "PCR low (0.60) \u2014 market complacent, caution"
   ],
   "leading_sectors": [
@@ -133,10 +132,10 @@
   "macro_risk_factor": 0.7,
   "fii_dii": {
     "date": "2026-12-16",
-    "fii_net_cr": 1068.2,
-    "dii_net_cr": -2475.95,
-    "combined_net_cr": -1407.75,
-    "signal": "outflow",
+    "fii_net_cr": 1984.41,
+    "dii_net_cr": -426.36,
+    "combined_net_cr": 1558.05,
+    "signal": "inflow",
     "ok": true,
     "error": "",
     "history": [
@@ -316,9 +315,9 @@
       },
       {
         "date": "2026-12-16",
-        "fii": 1068.2,
-        "dii": -2475.95,
-        "combined": -1407.75
+        "fii": 1984.41,
+        "dii": -426.36,
+        "combined": 1558.05
       }
     ]
   },
@@ -326,8 +325,8 @@
     "date": "2026-12-16",
     "pcr": 0.596,
     "reading": "complacent_caution",
-    "total_pe_oi": 1622807,
-    "total_ce_oi": 2723796,
+    "total_pe_oi": 1599931,
+    "total_ce_oi": 2683852,
     "spot": 25666.7,
     "max_pain": 25800.0,
     "max_pain_dist_pct": -0.52,

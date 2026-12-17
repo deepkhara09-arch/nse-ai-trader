@@ -1,61 +1,23 @@
 {
   "date": "2026-12-17",
-  "session": "intraday_close",
-  "nifty": {
-    "symbol": "^NSEI",
-    "value": 25666.7,
-    "day_change_pct": -0.9,
-    "trend_5d": "sideways",
-    "trend_20d": "up",
-    "ath_pct_60d": -1.85
-  },
+  "session": "preclose",
+  "nifty": {},
   "vix": {
-    "value": 14.58,
+    "value": 15.0,
     "level": "normal",
-    "percentile_30d": 13.0,
-    "avg_30d": 15.85
+    "percentile_30d": 50
   },
   "bank_nifty": {
-    "symbol": "^NSEBANK",
-    "value": 63250.95,
-    "day_change_pct": -1.3,
-    "trend_5d": "down",
-    "trend_20d": "up",
-    "ath_pct_60d": -2.98,
     "diverging": false
   },
-  "sectors": {
-    "IT": {
-      "symbol": "ITBEES.NS",
-      "value": 36.65,
-      "day_change_pct": -3.35,
-      "trend_5d": "strong_down",
-      "trend_20d": "strong_up",
-      "ath_pct_60d": -6.86
-    },
-    "Pharma": {
-      "symbol": "PHARMABEES.NS",
-      "value": 31.71,
-      "day_change_pct": -0.44,
-      "trend_5d": "up",
-      "trend_20d": "strong_up",
-      "ath_pct_60d": -3.53
-    }
-  },
+  "sectors": {},
   "market_mood": "neutral",
   "trade_allowed": true,
-  "warnings": [
-    "PCR low (0.60) \u2014 market complacent, caution"
-  ],
-  "leading_sectors": [
-    "Pharma"
-  ],
+  "warnings": [],
+  "leading_sectors": [],
   "market_regime": "normal",
-  "sector_breadth": 0.5,
-  "lagging_sectors": [
-    "IT"
-  ],
-  "intraday_regime": "mixed",
+  "sector_breadth": 0.0,
+  "lagging_sectors": [],
   "macro": {
     "date": "2026-12-17",
     "session": "midday",
@@ -306,13 +268,13 @@
   },
   "pcr": {
     "date": "2026-12-17",
-    "pcr": 0.596,
-    "reading": "complacent_caution",
-    "total_pe_oi": 1599931,
-    "total_ce_oi": 2683852,
-    "spot": 25666.7,
-    "max_pain": 25800.0,
-    "max_pain_dist_pct": -0.52,
+    "pcr": 0.676,
+    "reading": "bearish_bias",
+    "total_pe_oi": 2142105,
+    "total_ce_oi": 3169746,
+    "spot": 25660.25,
+    "max_pain": 25700.0,
+    "max_pain_dist_pct": -0.15,
     "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""

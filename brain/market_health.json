@@ -40,22 +40,6 @@
       "trend_5d": "strong_up",
       "trend_20d": "strong_up",
       "ath_pct_60d": -1.98
-    },
-    "Bank": {
-      "symbol": "BANKBEES.NS",
-      "value": 657.52,
-      "day_change_pct": 0.39,
-      "trend_5d": "down",
-      "trend_20d": "sideways",
-      "ath_pct_60d": -2.83
-    },
-    "Infra": {
-      "symbol": "INFRABEES.NS",
-      "value": 965.26,
-      "day_change_pct": -0.02,
-      "trend_5d": "sideways",
-      "trend_20d": "down",
-      "ath_pct_60d": -4.26
     }
   },
   "market_mood": "neutral",
@@ -67,10 +51,9 @@
     "Pharma"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.25,
+  "sector_breadth": 0.5,
   "lagging_sectors": [
-    "IT",
-    "Bank"
+    "IT"
   ],
   "intraday_regime": "mixed",
   "macro": {
@@ -132,9 +115,9 @@
   "macro_risk_factor": 1.0,
   "fii_dii": {
     "date": "2026-12-18",
-    "fii_net_cr": 1472.66,
-    "dii_net_cr": 1350.49,
-    "combined_net_cr": 2823.15,
+    "fii_net_cr": 4126.17,
+    "dii_net_cr": -150.79,
+    "combined_net_cr": 3975.38,
     "signal": "strong_inflow",
     "ok": true,
     "error": "",
@@ -315,19 +298,19 @@
       },
       {
         "date": "2026-12-18",
-        "fii": 1472.66,
-        "dii": 1350.49,
-        "combined": 2823.15
+        "fii": 4126.17,
+        "dii": -150.79,
+        "combined": 3975.38
       }
     ]
   },
   "flow_tailwind": true,
   "pcr": {
     "date": "2026-12-18",
-    "pcr": 0.927,
+    "pcr": 0.923,
     "reading": "neutral",
-    "total_pe_oi": 2578621,
-    "total_ce_oi": 2780482,
+    "total_pe_oi": 2534728,
+    "total_ce_oi": 2747196,
     "spot": 25728.55,
     "max_pain": 25750.0,
     "max_pain_dist_pct": -0.08,

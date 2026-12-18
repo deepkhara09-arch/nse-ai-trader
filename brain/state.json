@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 72,
-  "session": "intraday_close",
+  "session": "preopen",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-17",
   "last_counted_date": "2026-12-17",
   "cohort_last_tick_date": "2026-12-17",
-  "last_updated": "2026-12-17T09:49:54.358312",
+  "last_updated": "2026-12-18T03:05:52.077769",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 89.22
   },
   "brain_notes": [
-    "[2026-09-03] Pre-open macro: risk_on (+0.64)",
     "[2026-09-03] Focus refresh \u2014 promoted: ['UNIONBANK', 'BHEL'] | demoted: ['LT', 'ASIANPAINT']",
     "[2026-09-04] Pre-open macro: neutral (+0.16)",
     "[2026-09-04] Cohort batch #34 complete \u2014 30 candidates ready",
@@ -167,7 +166,8 @@
     "[2026-12-16] Cohort batch #46 complete \u2014 30 candidates ready",
     "[2026-12-16] Pre-open macro: risk_off (-0.28)",
     "[2026-12-17] Cohort batch #47 complete \u2014 30 candidates ready",
-    "[2026-12-17] Pre-open macro: neutral (+0.04)"
+    "[2026-12-17] Pre-open macro: neutral (+0.04)",
+    "[2026-12-18] Pre-open macro: neutral (+0.18)"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -397,11 +397,6 @@
     "scored_date": "2026-12-17"
   },
   "sessions_done": {
-    "preclose": "2026-12-17",
-    "preopen": "2026-12-17",
-    "morning": "2026-12-17",
-    "midday": "2026-12-17",
-    "afternoon": "2026-12-17",
-    "intraday_close": "2026-12-17"
+    "preopen": "2026-12-18"
   }
 }

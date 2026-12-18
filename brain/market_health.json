@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25660.25,
@@ -58,11 +58,10 @@
       "ath_pct_60d": -4.25
     }
   },
-  "market_mood": "bearish",
+  "market_mood": "neutral",
   "trade_allowed": true,
   "warnings": [
-    "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
-    "Nifty choppy intraday \u2014 wait for cleaner setups"
+    "Nifty in downtrend (down) \u2014 only high-confidence BUY signals"
   ],
   "leading_sectors": [
     "Pharma"
@@ -73,14 +72,14 @@
     "IT",
     "Bank"
   ],
-  "intraday_regime": "choppy",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-18",
-    "session": "preopen",
-    "generated_at": "2026-12-18T03:05:50.879834",
-    "global_score": 0.317,
+    "session": "midday",
+    "generated_at": "2026-12-18T06:15:58.091261",
+    "global_score": 0.24,
     "india_score": 0.022,
-    "overall_score": 0.184,
+    "overall_score": 0.142,
     "mood": "neutral",
     "drivers": [
       "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
@@ -106,23 +105,23 @@
         "chg_pct": 3.19
       },
       "nikkei": {
-        "last": 60352.19,
+        "last": 60349.66,
         "chg_pct": 0.98
       },
       "crude": {
-        "last": 80.7,
-        "chg_pct": -0.99
+        "last": 81.51,
+        "chg_pct": 4.05
       },
       "usdinr": {
-        "last": 92.19,
-        "chg_pct": 0.1
+        "last": 92.37,
+        "chg_pct": 0.3
       },
       "gold": {
-        "last": 3699.0,
-        "chg_pct": -0.95
+        "last": 3734.6,
+        "chg_pct": 2.63
       }
     },
-    "summary": "Overall macro mood is neutral (+0.18). US Dow +2.2% overnight. Crude -1.0%. USD/INR +0.1%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is neutral (+0.14). US Dow +2.2% overnight. Crude +4.0%. USD/INR +0.3%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
     "playbook": [
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
       "Trade-war headlines spook global markets; IT & export names react most."

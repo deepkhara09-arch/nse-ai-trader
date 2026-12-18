@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25660.25,
@@ -58,7 +58,7 @@
       "ath_pct_60d": -4.26
     }
   },
-  "market_mood": "bullish",
+  "market_mood": "neutral",
   "trade_allowed": true,
   "warnings": [
     "Nifty in downtrend (down) \u2014 only high-confidence BUY signals"
@@ -72,7 +72,7 @@
     "IT",
     "Bank"
   ],
-  "intraday_regime": "trending_up",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-18",
     "session": "midday",
@@ -324,16 +324,15 @@
   "flow_tailwind": true,
   "pcr": {
     "date": "2026-12-18",
-    "pcr": 0.685,
-    "reading": "bearish_bias",
-    "total_pe_oi": 2142864,
-    "total_ce_oi": 3130431,
-    "spot": 25660.25,
-    "max_pain": 25700.0,
-    "max_pain_dist_pct": -0.15,
-    "oi_bias": "call_heavy_resistance",
+    "pcr": 0.953,
+    "reading": "neutral",
+    "total_pe_oi": 2669320,
+    "total_ce_oi": 2799946,
+    "spot": 25728.55,
+    "max_pain": 25750.0,
+    "max_pain_dist_pct": -0.08,
+    "oi_bias": "balanced",
     "ok": true,
     "error": ""
-  },
-  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
+  }
 }

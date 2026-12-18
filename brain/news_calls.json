@@ -1,15 +1,6 @@
 {
   "calls": [
     {
-      "date": "2026-07-07",
-      "ticker": "AXISBANK.NS",
-      "direction": 1,
-      "score": 0.307,
-      "price_at_call": 1338.0,
-      "evaluated": true,
-      "outcome": "wrong"
-    },
-    {
       "date": "2026-07-08",
       "ticker": "MARICO.NS",
       "direction": 1,
@@ -4497,6 +4488,15 @@
       "direction": 1,
       "score": 0.384,
       "price_at_call": 341.8,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "SIEMENS.NS",
+      "direction": 1,
+      "score": 0.275,
+      "price_at_call": 3757.3,
       "evaluated": false,
       "outcome": ""
     }

@@ -9,6 +9,20 @@
       "target": 176.97,
       "confidence": 68.5,
       "horizon_days": 10,
+      "evaluated": true,
+      "outcome": "miss",
+      "resolved_date": "2026-12-22",
+      "move_pct": -0.15
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "HOMEFIRST.NS",
+      "direction": 1,
+      "entry": 904.0,
+      "stop": 872.96,
+      "target": 962.03,
+      "confidence": 69.8,
+      "horizon_days": 10,
       "evaluated": false,
       "outcome": ""
     }
@@ -16,10 +30,17 @@
   "record": {
     "overall": {
       "hit": 0,
-      "miss": 0,
+      "miss": 1,
       "open": 0,
       "flat": 0
     },
-    "by_conf": {}
+    "by_conf": {
+      "<70": {
+        "hit": 0,
+        "miss": 1,
+        "open": 0,
+        "flat": 0
+      }
+    }
   }
 }

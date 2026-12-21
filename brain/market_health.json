@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
@@ -13,7 +13,7 @@
     "value": 13.39,
     "level": "normal",
     "percentile_30d": 0.0,
-    "avg_30d": 15.74
+    "avg_30d": 15.68
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
@@ -35,11 +35,11 @@
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 32.64,
-      "day_change_pct": 1.3,
-      "trend_5d": "strong_up",
+      "value": 32.07,
+      "day_change_pct": -1.75,
+      "trend_5d": "sideways",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -1.15
+      "ath_pct_60d": -2.88
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
@@ -65,11 +65,9 @@
     "Heavy FII/DII outflow (\u20b9-1,775 Cr) \u2014 institutions selling",
     "PCR low (0.56) \u2014 market complacent, caution"
   ],
-  "leading_sectors": [
-    "Pharma"
-  ],
+  "leading_sectors": [],
   "market_regime": "normal",
-  "sector_breadth": 0.25,
+  "sector_breadth": 0.0,
   "lagging_sectors": [
     "IT",
     "Bank"
@@ -132,7 +130,7 @@
   },
   "macro_risk_factor": 0.75,
   "fii_dii": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "fii_net_cr": -9429.67,
     "dii_net_cr": 7654.64,
     "combined_net_cr": -1775.03,
@@ -140,12 +138,6 @@
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-11-13",
-        "fii": 7830.6,
-        "dii": -6331.17,
-        "combined": 1499.43
-      },
       {
         "date": "2026-11-16",
         "fii": 5736.55,
@@ -319,11 +311,17 @@
         "fii": -9429.67,
         "dii": 7654.64,
         "combined": -1775.03
+      },
+      {
+        "date": "2026-12-22",
+        "fii": -9429.67,
+        "dii": 7654.64,
+        "combined": -1775.03
       }
     ]
   },
   "pcr": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "pcr": 0.559,
     "reading": "complacent_caution",
     "total_pe_oi": 2085706,

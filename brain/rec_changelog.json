@@ -1,16 +1,6 @@
 [
   {
     "type": "new",
-    "ticker": "ICICIBANK.NS",
-    "nse_code": "ICICIBANK",
-    "signal": "BUY",
-    "date": "2026-07-28",
-    "ts": "2026-07-28T10:12:26.687563",
-    "detail": "New BUY recommendation \u2014 confidence 70/100",
-    "confidence": 69.9
-  },
-  {
-    "type": "new",
     "ticker": "LICI.NS",
     "nse_code": "LICI",
     "signal": "BUY",
@@ -5998,5 +5988,15 @@
     "ts": "2026-10-29T04:17:12.238758",
     "detail": "Dropped \u2014 no longer meets threshold (was 66/100)",
     "confidence": 0
+  },
+  {
+    "type": "new",
+    "ticker": "UNIONBANK.NS",
+    "nse_code": "UNIONBANK",
+    "signal": "SELL",
+    "date": "2026-12-21",
+    "ts": "2026-12-21T10:20:20.699796",
+    "detail": "New SELL recommendation \u2014 confidence 68/100",
+    "confidence": 68.5
   }
 ]

@@ -1,15 +1,6 @@
 {
   "calls": [
     {
-      "date": "2026-07-08",
-      "ticker": "AXISBANK.NS",
-      "direction": 1,
-      "score": 0.321,
-      "price_at_call": 1309.5,
-      "evaluated": true,
-      "outcome": "flat"
-    },
-    {
       "date": "2026-07-09",
       "ticker": "MARICO.NS",
       "direction": 1,
@@ -4497,6 +4488,15 @@
       "direction": 1,
       "score": 0.284,
       "price_at_call": 336.2,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "UNIONBANK.NS",
+      "direction": -1,
+      "score": -0.381,
+      "price_at_call": 195.11,
       "evaluated": false,
       "outcome": ""
     }

@@ -1,65 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of near_52w_low, bearish_harami, ema_death_cross mean for a swing trade on ONGC? Current RSI=43, MACD hist=-0.3298, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ONGC.NS",
-      "signal": "SELL",
-      "patterns": "near_52w_low, bearish_harami, ema_death_cross",
-      "rsi": 42.6
-    },
-    "queued_at": "2026-12-07T04:05:48.215063"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_point_test, spinning_top, stoch_rsi_overbought_reversal mean for a swing trade on COALINDIA? Current RSI=49, MACD hist=+0.2884, Vol=0.8x average. Signal is SELL.",
-    "context": {
-      "ticker": "COALINDIA.NS",
-      "signal": "SELL",
-      "patterns": "pivot_point_test, spinning_top, stoch_rsi_overbought_reversal",
-      "rsi": 49.4
-    },
-    "queued_at": "2026-12-09T07:45:53.028891"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_point_test, spinning_top, stoch_rsi_overbought_reversal mean for a swing trade on COALINDIA? Current RSI=49, MACD hist=+0.2884, Vol=0.8x average. Signal is SELL.",
-    "context": {
-      "ticker": "COALINDIA.NS",
-      "signal": "SELL",
-      "patterns": "pivot_point_test, spinning_top, stoch_rsi_overbought_reversal",
-      "rsi": 49.4
-    },
-    "queued_at": "2026-12-09T07:45:53.061119"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_point_test, spinning_top, stoch_rsi_overbought_reversal mean for a swing trade on COALINDIA? Current RSI=49, MACD hist=+0.2884, Vol=0.8x average. Signal is SELL.",
-    "context": {
-      "ticker": "COALINDIA.NS",
-      "signal": "SELL",
-      "patterns": "pivot_point_test, spinning_top, stoch_rsi_overbought_reversal",
-      "rsi": 49.4
-    },
-    "queued_at": "2026-12-09T07:45:53.192496"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of tweezer_top, pivot_point_test, spinning_top mean for a swing trade on COALINDIA? Current RSI=49, MACD hist=+0.2884, Vol=0.8x average. Signal is SELL.",
-    "context": {
-      "ticker": "COALINDIA.NS",
-      "signal": "SELL",
-      "patterns": "tweezer_top, pivot_point_test, spinning_top",
-      "rsi": 49.4
-    },
-    "queued_at": "2026-12-10T00:34:24.486518"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of three_black_crows, near_52w_low mean for a swing trade on HOMEFIRST? Current RSI=5, MACD hist=-7.5100, Vol=1.0x average. Signal is BUY.",
-    "context": {
-      "ticker": "HOMEFIRST.NS",
-      "signal": "BUY",
-      "patterns": "three_black_crows, near_52w_low",
-      "rsi": 5.5
-    },
-    "queued_at": "2026-12-10T18:45:56.250871"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of tweezer_top, engulfing_bearish, stoch_rsi_overbought_reversal mean for a swing trade on COALINDIA? Current RSI=52, MACD hist=+0.2416, Vol=0.9x average. Signal is SELL.",
     "context": {
       "ticker": "COALINDIA.NS",
@@ -98,5 +38,65 @@
       "rsi": 51.6
     },
     "queued_at": "2026-12-11T00:00:35.866992"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, pivot_s1_breakdown, gap_up_reversal mean for a swing trade on UNIONBANK? Current RSI=43, MACD hist=-2.1839, Vol=1.1x average. Signal is SELL.",
+    "context": {
+      "ticker": "UNIONBANK.NS",
+      "signal": "SELL",
+      "patterns": "engulfing_bearish, pivot_s1_breakdown, gap_up_reversal",
+      "rsi": 43.3
+    },
+    "queued_at": "2026-12-21T10:11:19.042251"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, pivot_s1_breakdown, stoch_rsi_overbought_reversal mean for a swing trade on ADANIGREEN? Current RSI=15, MACD hist=-10.9010, Vol=0.7x average. Signal is SELL.",
+    "context": {
+      "ticker": "ADANIGREEN.NS",
+      "signal": "SELL",
+      "patterns": "rsi_bullish_divergence, pivot_s1_breakdown, stoch_rsi_overbought_reversal",
+      "rsi": 14.7
+    },
+    "queued_at": "2026-12-21T10:11:19.096735"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of outside_bar, full_bearish_alignment, pivot_s1_breakdown mean for a swing trade on ANANTRAJ? Current RSI=29, MACD hist=-2.1655, Vol=1.6x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "outside_bar, full_bearish_alignment, pivot_s1_breakdown",
+      "rsi": 28.7
+    },
+    "queued_at": "2026-12-21T10:11:19.116263"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, pivot_s1_breakdown, gap_up_reversal mean for a swing trade on UNIONBANK? Current RSI=43, MACD hist=-2.1839, Vol=1.1x average. Signal is SELL.",
+    "context": {
+      "ticker": "UNIONBANK.NS",
+      "signal": "SELL",
+      "patterns": "engulfing_bearish, pivot_s1_breakdown, gap_up_reversal",
+      "rsi": 43.3
+    },
+    "queued_at": "2026-12-21T10:20:17.171341"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, pivot_s1_breakdown, stoch_rsi_overbought_reversal mean for a swing trade on ADANIGREEN? Current RSI=15, MACD hist=-10.9010, Vol=0.7x average. Signal is SELL.",
+    "context": {
+      "ticker": "ADANIGREEN.NS",
+      "signal": "SELL",
+      "patterns": "rsi_bullish_divergence, pivot_s1_breakdown, stoch_rsi_overbought_reversal",
+      "rsi": 14.7
+    },
+    "queued_at": "2026-12-21T10:20:17.229120"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of outside_bar, full_bearish_alignment, pivot_s1_breakdown mean for a swing trade on ANANTRAJ? Current RSI=29, MACD hist=-2.1655, Vol=1.6x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "outside_bar, full_bearish_alignment, pivot_s1_breakdown",
+      "rsi": 28.7
+    },
+    "queued_at": "2026-12-21T10:20:17.248361"
   }
 ]

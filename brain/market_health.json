@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25728.55,
@@ -58,9 +58,12 @@
       "ath_pct_60d": -4.26
     }
   },
-  "market_mood": "neutral",
+  "market_mood": "bearish",
   "trade_allowed": true,
-  "warnings": [],
+  "warnings": [
+    "Nifty choppy intraday \u2014 wait for cleaner setups",
+    "PCR low (0.56) \u2014 market complacent, caution"
+  ],
   "leading_sectors": [
     "Pharma"
   ],
@@ -70,7 +73,7 @@
     "IT",
     "Bank"
   ],
-  "intraday_regime": "mixed",
+  "intraday_regime": "choppy",
   "macro": {
     "date": "2026-12-21",
     "session": "midday",
@@ -321,15 +324,16 @@
   "flow_tailwind": true,
   "pcr": {
     "date": "2026-12-21",
-    "pcr": 0.923,
-    "reading": "neutral",
-    "total_pe_oi": 2534728,
-    "total_ce_oi": 2747196,
-    "spot": 25728.55,
-    "max_pain": 25750.0,
-    "max_pain_dist_pct": -0.08,
-    "oi_bias": "balanced",
+    "pcr": 0.565,
+    "reading": "complacent_caution",
+    "total_pe_oi": 2201658,
+    "total_ce_oi": 3895764,
+    "spot": 25562.55,
+    "max_pain": 25600.0,
+    "max_pain_dist_pct": -0.15,
+    "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""
-  }
+  },
+  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
 }

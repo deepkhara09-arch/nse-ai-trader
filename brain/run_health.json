@@ -1,38 +1,10 @@
 {
-  "issues": [
-    {
-      "ts": "2026-12-17 15:42 IST",
-      "session": "preclose",
-      "component": "market_index",
-      "detail": "Nifty 50",
-      "message": "index data unavailable \u2014 using neutral"
-    },
-    {
-      "ts": "2026-12-17 15:42 IST",
-      "session": "preclose",
-      "component": "market_index",
-      "detail": "Bank Nifty",
-      "message": "index data unavailable"
-    },
-    {
-      "ts": "2026-12-17 15:42 IST",
-      "session": "preclose",
-      "component": "market_index",
-      "detail": "sectors",
-      "message": "sector ETF data unavailable"
-    }
-  ],
-  "counts": {
-    "market_index": {
-      "total": 3,
-      "last_seen": "2026-12-17 15:42 IST",
-      "last_session": "preclose"
-    }
-  },
+  "issues": [],
+  "counts": {},
   "last_run": {
-    "date": "2026-12-18",
-    "session": "preclose",
-    "finished_at": "2026-12-18 21:58 IST",
+    "date": "2026-12-21",
+    "session": "preopen",
+    "finished_at": "2026-12-21 08:37 IST",
     "ok": true,
     "issue_count": 0
   }

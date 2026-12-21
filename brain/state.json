@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 73,
-  "session": "morning",
+  "session": "preopen",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-18",
   "last_counted_date": "2026-12-18",
   "cohort_last_tick_date": "2026-12-18",
-  "last_updated": "2026-12-18T10:11:20.908179",
+  "last_updated": "2026-12-21T03:07:38.094826",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 89.22
   },
   "brain_notes": [
-    "[2026-09-04] Pre-open macro: neutral (+0.16)",
     "[2026-09-04] Cohort batch #34 complete \u2014 30 candidates ready",
     "[2026-09-07] Pre-open macro: neutral (+0.14)",
     "[2026-09-07] Focus refresh \u2014 promoted: ['POWERGRID'] | demoted: ['SBIN']",
@@ -167,7 +166,8 @@
     "[2026-12-17] Cohort batch #47 complete \u2014 30 candidates ready",
     "[2026-12-17] Pre-open macro: neutral (+0.04)",
     "[2026-12-18] Pre-open macro: neutral (+0.18)",
-    "[2026-12-18] Cohort batch #48 complete \u2014 30 candidates ready"
+    "[2026-12-18] Cohort batch #48 complete \u2014 30 candidates ready",
+    "[2026-12-21] Pre-open macro: neutral (-0.11)"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -397,11 +397,6 @@
     "scored_date": "2026-12-18"
   },
   "sessions_done": {
-    "preopen": "2026-12-18",
-    "morning": "2026-12-18",
-    "midday": "2026-12-18",
-    "afternoon": "2026-12-18",
-    "intraday_close": "2026-12-18",
-    "preclose": "2026-12-18"
+    "preopen": "2026-12-21"
   }
 }

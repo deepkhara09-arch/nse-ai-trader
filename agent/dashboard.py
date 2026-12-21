@@ -175,6 +175,7 @@ def _build_html(
   <!-- ── LEARN tab ── -->
   <section class="tab-panel" id="tab-learn" hidden>
     {_section_walk_forward()}
+    {_section_rule_decay()}
     {_section_learning_progress(decisions)}
     {_section_loss_lessons(patterns)}
     {_section_coach(coach_memory)}
@@ -2865,6 +2866,57 @@ def _section_walk_forward() -> str:
     <div class="muted" style="font-size:.66rem;margin-top:9px">
       The out-of-sample number is the HONEST expectation — expect performance near it,
       not the tuned in-sample figure. A gap between the two is normal (optimism decay).</div>
+  </div>
+</div>"""
+
+
+def _section_rule_decay() -> str:
+    """Show whether each rule the tool relies on is ACTUALLY adding edge, measured
+    from the real closed trades (idea adapted from tredye-noti). Honest 'not enough
+    data yet' until the sample is big enough — which, early on, is the true answer."""
+    try:
+        from agent.rule_decay import analyse
+        r = analyse()
+    except Exception:
+        return ""
+    rules = r.get("rules", {})
+    if not rules:
+        return ""
+    rows = ""
+    vcol = {"strong edge": "var(--green)", "likely helps": "var(--green)",
+            "no measurable edge": "var(--muted)", "likely hurts": "#e6a93a",
+            "HURTING — drop it": "var(--red)", "n/a": "var(--muted)"}
+    measured_any = False
+    for name, info in rules.items():
+        label = name.replace("_", " ")
+        if info.get("status") != "measured":
+            rows += (f'<tr><td style="color:var(--fg)">{label}</td>'
+                     f'<td colspan="3" class="muted" style="font-size:.72rem">'
+                     f'gathering data ({info.get("n_true",0)} yes / {info.get("n_false",0)} no)</td></tr>')
+            continue
+        measured_any = True
+        col = vcol.get(info["verdict"], "var(--muted)")
+        rows += (f'<tr><td style="color:var(--fg)">{label}</td>'
+                 f'<td style="text-align:center">{info["win_true"]:.0f}% vs {info["win_false"]:.0f}%</td>'
+                 f'<td style="text-align:center;color:{col}">{info["edge_pp"]:+.1f}pp</td>'
+                 f'<td style="color:{col};font-weight:600">{info["verdict"]}</td></tr>')
+    note = ("" if measured_any else
+            '<div class="muted" style="font-size:.7rem;margin-top:8px">Every rule needs ~5+ '
+            'trades on each side before its edge can be judged — honestly, too early to tell yet. '
+            'This sharpens automatically as trades accumulate.</div>')
+    return f"""<div class="section" id="ruledecay">
+  <h2>Rule Health <span>is each rule actually adding edge? (measured from real trades)</span></h2>
+  <div class="card">
+    <div class="muted" style="font-size:.72rem;margin-bottom:8px">
+      For each rule, trades where it was TRUE vs FALSE at entry, compared by win-rate and
+      average return. A rule that doesn't beat its own absence is a candidate to drop.</div>
+    <table style="width:100%;border-collapse:collapse;font-size:.78rem">
+      <thead><tr style="color:var(--muted);font-size:.68rem;text-transform:uppercase">
+        <th style="text-align:left;padding:4px 0">Rule</th><th>Win (yes/no)</th>
+        <th>Edge</th><th style="text-align:left">Verdict</th></tr></thead>
+      <tbody>{rows}</tbody>
+    </table>
+    {note}
   </div>
 </div>"""
 

@@ -442,15 +442,25 @@ def _run_phase(state, phase, session, market_health, day, focus):
         book      = load_book()
         fund      = load_fundamentals()
 
-        # Build analyst opinions for ALL 15 focus stocks (paper trade all of them)
+        # Build analyst opinions for the focus stocks PLUS any universe deep-dip
+        # candidate — the strategy's edge is rare and often lives OUTSIDE focus, so
+        # trading focus-only starved the paper book (2 open of 6, few trades). The
+        # dip/quality/intact gates in analyse_stock still filter these; non-dip
+        # universe names just come back WATCH and open nothing.
+        paper_set, _ps_seen = list(focus), set(focus)
+        for tk in _deep_dip_candidates():
+            if tk not in _ps_seen and merged.get(tk, {}).get("latest"):
+                paper_set.append(tk); _ps_seen.add(tk)
         opinions = []
-        for ticker in focus:
+        for ticker in paper_set:
             sent = nd.get(ticker, {}).get("latest", {})
             op   = analyse_stock(ticker, merged.get(ticker, {}), patterns, sent, session)
             opinions.append(op)
             if op["signal"] != "WATCH":
                 decisions = record_decision(decisions, op, op["signal"], f"paper {session}")
-        print(f"[paper] Analysed {len(opinions)} focus stocks this {session} session")
+        n_extra = len(paper_set) - len(focus)
+        print(f"[paper] Analysed {len(opinions)} stocks this {session} session "
+              f"({len(focus)} focus + {n_extra} universe dips)")
 
         # Gate trading on market health
         if not market_health.get("trade_allowed", True):
@@ -840,11 +850,34 @@ def _tickers_to_fetch(focus: list) -> list:
         tickers += [p.get("ticker") for p in load_my_positions().get("open", [])]
     except Exception:
         pass
+    # Universe deep-dip candidates: the strategy's edge is rare and often NONE of the
+    # 15 focus stocks qualify — while a handful of universe stocks are dipping. Those
+    # must also get fresh prices AND be analysed for paper trading, or the tool trades
+    # almost nothing (the drought). Detected from last-known data (refreshed by the
+    # background universe scan); the dip/quality/intact gates still filter them.
+    tickers += _deep_dip_candidates()
     seen, out = set(), []
     for t in tickers:
         if t and t not in seen:
             seen.add(t); out.append(t)
     return out
+
+
+def _deep_dip_candidates(min_dip: float = 0.08, cap: int = 20) -> list:
+    """Universe tickers trading >= min_dip below their ~50d average, from last-known
+    data. Cheap pre-filter; the real gates (quality, intact structure) run later in
+    analyse_stock. Capped so a bad data day can't balloon the fetch list."""
+    out = []
+    try:
+        from agent.data_fetcher import load_stock_data
+        for tk, ent in load_stock_data().items():
+            lat = (ent or {}).get("latest", {}) or {}
+            ema = lat.get("ema_trend", 0); c = lat.get("close", 0)
+            if ema and c and (ema - c) / ema >= min_dip:
+                out.append(tk)
+    except Exception:
+        pass
+    return out[:cap]
 
 
 def _inject_fund_context(stock_data: dict, fund: dict) -> dict:

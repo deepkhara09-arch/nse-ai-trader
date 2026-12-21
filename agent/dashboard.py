@@ -2215,8 +2215,14 @@ def _section_recommendations(recs, validated: bool = False, stats: dict = None,
     # RECOMMEND decisions are snapshotted daily at preclose and scored days later:
     # win = target level reached first, loss = stop level breached first (or the
     # move went against the call). Flat drifts are excluded — they prove nothing.
+    # HONESTY: only count recommendations from the CURRENT strategy. The deep-dip
+    # rebuild shipped 2026-10, so older RECOMMEND rows are from the abandoned
+    # momentum/shallow-dip strategy — showing their 9% as "the recommender's record"
+    # is false. Count only post-rebuild calls; older ones are a different tool.
+    STRATEGY_START = "2026-10-01"
     rec_hist = [d for d in (decisions or [])
-                if d.get("action") == "RECOMMEND" and d.get("dry_outcome") in ("win", "loss")]
+                if d.get("action") == "RECOMMEND" and d.get("dry_outcome") in ("win", "loss")
+                and d.get("date", "") >= STRATEGY_START]
     rr_wins  = sum(1 for d in rec_hist if d["dry_outcome"] == "win")
     rr_total = len(rec_hist)
     if rr_total >= 3:
@@ -2224,12 +2230,19 @@ def _section_recommendations(recs, validated: bool = False, stats: dict = None,
         rr_col = "var(--green)" if rr_pct >= 55 else ("var(--amber,#e6a93a)" if rr_pct >= 45 else "var(--red)")
         track_html = (
             '<div style="font-size:.7rem;color:var(--muted);margin-bottom:10px">'
-            f'Past recommendations, forward-tested against the real price: '
+            f'Past recommendations (current strategy), forward-tested vs real price: '
             f'<b style="color:{rr_col}">{rr_wins}/{rr_total} worked ({rr_pct:.0f}%)</b>'
             ' &middot; win = target hit first, loss = stop hit first</div>'
         )
     else:
-        track_html = ""
+        # Honest: the current (deep-dip) strategy hasn't produced enough resolved
+        # recommendations yet to show a track record. Say so plainly rather than
+        # showing the old abandoned strategy's misleading numbers.
+        track_html = (
+            '<div style="font-size:.7rem;color:var(--muted);margin-bottom:10px">'
+            'Current-strategy track record: not enough resolved recommendations yet '
+            '&mdash; building honestly from here.</div>'
+        )
 
     # ── Dedicated recommendation hit-rate, broken down by CONFIDENCE band ───────
     # This is the number to trust when deciding which calls to replicate: at higher

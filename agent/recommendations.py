@@ -338,14 +338,31 @@ def generate_recommendations(
         _save([])
         return []
 
-    # Build rank table for all focus stocks (used for rank/probability fields below)
+    # ── Candidate set: focus stocks PLUS any deep-dip anywhere in the universe ──
+    # The deep-dip edge is RARE (often 0 of the 15 focus stocks qualify for weeks),
+    # but ~7 of 104 universe stocks may be dipping at any time — and a dip-buy doesn't
+    # need the stock to be "in focus", just to pass the dip + quality + intact gates
+    # (which analyse_stock already enforces). Scanning only focus caused a 2-month
+    # recommendation drought. So add universe stocks showing an 8%+ dip below their
+    # ~50d average as extra candidates — the gates still filter out the unworthy ones.
+    candidates = list(focus)
+    _seen = set(focus)
+    for tk, ent in stock_data.items():
+        if tk in _seen or not isinstance(ent, dict):
+            continue
+        lat = ent.get("latest", {}) or {}
+        ema = lat.get("ema_trend", 0); c = lat.get("close", 0)
+        if ema and c and (ema - c) / ema >= 0.08:     # a real deep dip
+            candidates.append(tk); _seen.add(tk)
+
+    # Build rank table for the candidate set (used for rank/probability fields below)
     rank_table = {
         r["ticker"]: r
-        for r in rank_focus_stocks(focus, stock_data, patterns, news_data,
+        for r in rank_focus_stocks(candidates, stock_data, patterns, news_data,
                                    fundamentals, book, market_health)
     }
 
-    for ticker in focus:
+    for ticker in candidates:
         entry_data = stock_data.get(ticker)
         if not entry_data or "latest" not in entry_data:
             continue

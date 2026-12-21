@@ -851,6 +851,23 @@ def _mark_to_market(book: dict, stock_data: Dict) -> dict:
         pos["unrealized_pnl"] = round(
             (current - pos["entry"]) * pos["qty"] * (1 if pos["action"] == "BUY" else -1), 2
         )
+        # ── MFE / MAE watermarks (how far the trade ran FOR and AGAINST us) ──────
+        # Track the best (favourable) and worst (adverse) % the position reaches while
+        # open, using the session high/low so intra-day extremes count. On close these
+        # reveal whether stops are too tight (big MAE then recovery) or targets too
+        # close (big MFE left on the table). Pure bookkeeping — affects no decision.
+        entry_p = pos.get("entry", 0)
+        if entry_p > 0:
+            hi = data.get("session_high") or data.get("day_high") or data.get("high") or current
+            lo = data.get("session_low")  or data.get("day_low")  or data.get("low")  or current
+            if pos["action"] == "BUY":
+                fav = (hi - entry_p) / entry_p * 100     # best move up
+                adv = (lo - entry_p) / entry_p * 100     # worst move down (negative)
+            else:
+                fav = (entry_p - lo) / entry_p * 100     # short: best is price falling
+                adv = (entry_p - hi) / entry_p * 100
+            pos["mfe_pct"] = round(max(pos.get("mfe_pct", -9e9), fav), 2)
+            pos["mae_pct"] = round(min(pos.get("mae_pct",  9e9), adv), 2)
     return book
 
 

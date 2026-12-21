@@ -125,8 +125,41 @@ def analyse(closed_trades: Optional[List[dict]] = None) -> dict:
     return out
 
 
+def excursion_summary(closed_trades: Optional[List[dict]] = None) -> dict:
+    """MFE/MAE insight: how far trades ran FOR us (max favourable) vs AGAINST us (max
+    adverse) before closing. Reveals whether stops are too tight or targets too close.
+      • winners with large MAE  → stops nearly shook us out of winners (give more room)
+      • winners with MFE >> exit → left profit on the table (targets too close / extend)
+      • losers with small MFE    → thesis was wrong fast (entries, not exits, to fix)
+    Only trades that recorded watermarks (mfe_pct/mae_pct) count."""
+    if closed_trades is None:
+        try:
+            closed_trades = json.load(open(PAPER_FILE, encoding="utf-8")).get("closed_trades", [])
+        except Exception:
+            closed_trades = []
+    tr = [t for t in closed_trades if t.get("mfe_pct") is not None and t.get("mae_pct") is not None]
+    if len(tr) < 3:
+        return {"status": "not enough data", "n": len(tr)}
+    wins = [t for t in tr if _won(t)]
+    losses = [t for t in tr if not _won(t)]
+    def avg(xs, k):
+        vals = [t.get(k, 0) for t in xs]
+        return round(statistics.mean(vals), 2) if vals else None
+    return {
+        "status": "measured", "n": len(tr),
+        "win_avg_mfe": avg(wins, "mfe_pct"),   "win_avg_mae": avg(wins, "mae_pct"),
+        "loss_avg_mfe": avg(losses, "mfe_pct"), "loss_avg_mae": avg(losses, "mae_pct"),
+        "win_avg_exit": avg(wins, "pnl_pct"),
+        # how much of the favourable move winners actually captured (exit / MFE)
+        "capture_ratio": (round(avg(wins, "pnl_pct") / avg(wins, "mfe_pct"), 2)
+                          if wins and avg(wins, "mfe_pct") else None),
+    }
+
+
 if __name__ == "__main__":
     import pprint
+    print("--- excursion (MFE/MAE) ---")
+    pprint.pprint(excursion_summary())
     r = analyse()
     print("=" * 64)
     print(f"RULE-DECAY MONITOR — {r['total_trades']} closed trades")

@@ -2875,13 +2875,32 @@ def _section_rule_decay() -> str:
     from the real closed trades (idea adapted from tredye-noti). Honest 'not enough
     data yet' until the sample is big enough — which, early on, is the true answer."""
     try:
-        from agent.rule_decay import analyse
+        from agent.rule_decay import analyse, excursion_summary
         r = analyse()
+        exc = excursion_summary()
     except Exception:
         return ""
     rules = r.get("rules", {})
     if not rules:
         return ""
+    # MFE/MAE excursion insight (how far trades ran for/against us before closing)
+    exc_html = ""
+    if exc.get("status") == "measured":
+        cap = exc.get("capture_ratio")
+        cap_txt = f"{cap*100:.0f}% of the up-move captured" if cap else "—"
+        exc_html = (
+            '<div style="margin-top:12px;padding-top:10px;border-top:0.5px solid var(--border)">'
+            '<div class="muted" style="font-size:.68rem;text-transform:uppercase;margin-bottom:6px">'
+            'How far trades ran before closing (MFE / MAE)</div>'
+            f'<div style="font-size:.76rem;line-height:1.6">'
+            f'Winners: best +{exc.get("win_avg_mfe","—")}% up, dipped {exc.get("win_avg_mae","—")}% '
+            f'first, exited +{exc.get("win_avg_exit","—")}% &middot; <b>{cap_txt}</b><br>'
+            f'Losers: best +{exc.get("loss_avg_mfe","—")}% up, worst {exc.get("loss_avg_mae","—")}%'
+            f'</div>'
+            '<div class="muted" style="font-size:.66rem;margin-top:5px">'
+            'Big winner-MAE ⇒ stops nearly shook winners out (give room). High capture% is good; '
+            'low capture% ⇒ targets too close. Small loser-MFE ⇒ bad entries, not bad exits.</div>'
+            '</div>')
     rows = ""
     vcol = {"strong edge": "var(--green)", "likely helps": "var(--green)",
             "no measurable edge": "var(--muted)", "likely hurts": "#e6a93a",
@@ -2917,6 +2936,7 @@ def _section_rule_decay() -> str:
       <tbody>{rows}</tbody>
     </table>
     {note}
+    {exc_html}
   </div>
 </div>"""
 

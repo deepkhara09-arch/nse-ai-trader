@@ -2377,6 +2377,20 @@ def _section_recommendations(recs, validated: bool = False, stats: dict = None,
 
         reasons_html = "".join(f"<li>{r}</li>" for r in rec.get("reasons", [])[:6])
 
+        # ── Plain-English AI explanation (advisory only — summarises the reasons) ──
+        ai_exp = rec.get("ai_explanation", "")
+        ai_html = ""
+        if ai_exp:
+            import html as _html
+            ai_html = (
+                '<div style="margin:8px 0;padding:9px 11px;border-radius:8px;'
+                'background:color-mix(in srgb, var(--blue) 8%, var(--card2));'
+                'border:0.5px solid color-mix(in srgb, var(--blue) 25%, transparent)">'
+                '<div class="muted" style="font-size:.6rem;text-transform:uppercase;'
+                'letter-spacing:.05em;margin-bottom:3px">&#129504; In plain English</div>'
+                f'<div style="font-size:.76rem;line-height:1.5;color:var(--fg)">'
+                f'{_html.escape(ai_exp)}</div></div>')
+
         # ── Monte Carlo odds block: the distribution of simulated outcomes ──────
         mc = rec.get("mc_sim", {}) or {}
         mc_html = ""
@@ -2644,6 +2658,8 @@ def _section_recommendations(recs, validated: bool = False, stats: dict = None,
   </div>
 
   {f'<div style="margin-top:7px">{pat_badges}</div>' if pat_badges else ""}
+
+  {ai_html}
 
   {mc_html}
 

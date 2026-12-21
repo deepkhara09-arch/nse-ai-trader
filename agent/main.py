@@ -945,6 +945,22 @@ def _refresh_outputs(state: dict, market_health: dict, session: str, read_only: 
         elif focus or not os.path.exists("brain/recommendations.json"):
             prev_recs = load_recommendations()
             recs = generate_recommendations(state, sd, pats, nd, book, market_health, fund, session=session)
+            # ── Free LLM plain-English "why this trade" (ADVISORY ONLY) ──────────
+            # Attach a human-readable explanation to the top few recs so the user can
+            # understand each call. It only SUMMARISES the tool's own reasons — it does
+            # NOT change any decision. Budget-capped + non-fatal; skipped if no key /
+            # quota. Only the top 2 (by confidence) to stay well inside the free tier.
+            try:
+                from agent.llm_coach import explain_recommendation
+                for rec in sorted(recs, key=lambda x: x.get("confidence", 0), reverse=True)[:2]:
+                    exp = explain_recommendation(rec)
+                    if exp:
+                        rec["ai_explanation"] = exp.strip()
+                if any(r.get("ai_explanation") for r in recs):
+                    from agent.recommendations import _save as _save_recs
+                    _save_recs(recs)   # persist the explanations onto the saved recs
+            except Exception as e:
+                print(f"[explain] non-fatal: {e}")
             # Compute and persist what changed vs previous recommendations
             changes = compute_changes(prev_recs, recs)
             if changes:

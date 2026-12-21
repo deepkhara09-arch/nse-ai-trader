@@ -27,9 +27,14 @@ from agent.trading_calendar import ist_today
 COACH_MEMORY_FILE  = "brain/coach_memory.json"
 COACH_QUESTIONS_FILE = "brain/coach_questions.json"   # questions queued during the day
 
+# Model is configurable via the GEMINI_MODEL env var so a future deprecation is a
+# one-line change, not a silent failure. gemini-2.0-flash was deprecated (Google's own
+# error said "use gemini-3.8-flash"), which had silently broken the LLM enrichment —
+# the tool kept working only because it falls back to the free deterministic coach.
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 GEMINI_API_URL = (
     "https://generativelanguage.googleapis.com/v1beta/models/"
-    "gemini-2.0-flash:generateContent"
+    f"{GEMINI_MODEL}:generateContent"
 )
 
 # How many lessons to keep per (stock, setup) key before rotating oldest
@@ -39,6 +44,39 @@ MAX_TRADES_PER_CALL = 6
 
 
 # ── Public API ─────────────────────────────────────────────────────────────────
+
+def explain_recommendation(rec: dict) -> Optional[str]:
+    """Free, ADVISORY-ONLY plain-English 'why this trade' for a recommendation, for
+    the USER to read. It strictly SUMMARISES the tool's own reasons/numbers — it is
+    told NOT to invent analysis or change anything — so it adds clarity without
+    hallucination risk and with ZERO effect on the trading decision. Returns None if
+    no key / quota hit / failure (the dashboard then just shows the raw reasons).
+
+    Reuses the per-run Gemini budget, so it never blows the free tier."""
+    api_key = os.environ.get("GEMINI_API_KEY", "")
+    if not api_key or not rec:
+        return None
+    sig   = rec.get("signal", "?")
+    tk    = (rec.get("ticker", "") or "").replace(".NS", "")
+    reasons = rec.get("reasons", []) or []
+    mc    = rec.get("mc_sim", {}) or {}
+    prompt = (
+        "You are explaining a stock recommendation to a retail trader in plain, honest "
+        "English. Summarise ONLY the facts given below — do NOT add new analysis, "
+        "price predictions, or opinions, and do NOT hype it. 2-3 short sentences.\n\n"
+        f"Stock: {tk}\nCall: {sig}\n"
+        f"Entry ~{rec.get('cmp','?')}, stop {rec.get('stop_loss','?')}, target {rec.get('target1','?')}, "
+        f"confidence {rec.get('confidence','?')}/100.\n"
+        f"Tool's reasons: {'; '.join(str(r) for r in reasons[:6])}\n"
+        + (f"Simulation: {mc.get('win_if_decided')}% win when it resolves, "
+           f"expected {mc.get('expected_ret_pct')}%.\n" if mc.get('ok') else "")
+        + "End with one honest caveat about the risk."
+    )
+    try:
+        return _call_gemini(prompt, api_key, use_search=False)
+    except Exception:
+        return None
+
 
 def run_coach(closed_trades: List[dict], patterns: dict, market_health: dict) -> dict:
     """

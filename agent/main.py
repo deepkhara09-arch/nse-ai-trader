@@ -564,6 +564,19 @@ def _run_phase(state, phase, session, market_health, day, focus):
                     save_fundamentals(fund_data)
                 save_history_context(fetch_history_context(focus))
 
+            # ── Universe data BACKFILL (fills the new Nifty-200 stocks) ──────────
+            # When the universe is expanded, the new stocks have NO 2yr history and NO
+            # fundamentals — so they can never pass the quality / intact-structure
+            # gates and are effectively dead weight. This backfills them EVERY preclose,
+            # a capped batch at a time (protects the time budget; refresh_universe_
+            # history self-skips fresh entries, so it settles into a weekly top-up once
+            # all stocks are covered). This is what makes the expanded universe usable.
+            try:
+                refresh_universe_history(NSE_UNIVERSE)   # history: self-capped per run
+                _backfill_universe_fundamentals(max_per_run=15)
+            except Exception as e:
+                print(f"[backfill] universe data backfill non-fatal: {e}")
+
             # ── Parallel background cohort exploration ────────────────────────
             _tick_background_cohorts(state, session)
 
@@ -861,6 +874,29 @@ def _tickers_to_fetch(focus: list) -> list:
         if t and t not in seen:
             seen.add(t); out.append(t)
     return out
+
+
+def _backfill_universe_fundamentals(max_per_run: int = 15) -> None:
+    """Fetch fundamentals for universe stocks that are MISSING them, a capped batch
+    per run (protects the Actions time budget; settles into a no-op once all covered).
+    Without this, newly-added stocks never get ROCE/debt/growth and can never pass the
+    quality gate — so they'd never produce a valid recommendation."""
+    try:
+        existing = load_fundamentals()
+        missing = [t for t in NSE_UNIVERSE
+                   if not existing.get(t, {}).get("roce")
+                   and not existing.get(t, {}).get("pe_ratio")]
+        if not missing:
+            return
+        batch = missing[:max_per_run]
+        print(f"[backfill] fetching fundamentals for {len(batch)} of {len(missing)} "
+              f"stocks still missing them")
+        fresh = fetch_fundamentals(batch)
+        if fresh:
+            existing.update(fresh)
+            save_fundamentals(existing)
+    except Exception as e:
+        print(f"[backfill] fundamentals backfill error (non-fatal): {e}")
 
 
 def _deep_dip_candidates(min_dip: float = 0.08, cap: int = 20) -> list:

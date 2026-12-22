@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "session": "afternoon",
+  "session": "intraday_close",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25562.55,
@@ -63,6 +63,7 @@
   "warnings": [
     "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
     "Bank Nifty move (-1.6%) outpacing Nifty \u2014 high banking sector volatility",
+    "Nifty choppy intraday \u2014 wait for cleaner setups",
     "Heavy FII/DII outflow (\u20b9-1,775 Cr) \u2014 institutions selling",
     "PCR low (0.56) \u2014 market complacent, caution"
   ],
@@ -73,7 +74,7 @@
     "IT",
     "Bank"
   ],
-  "intraday_regime": "mixed",
+  "intraday_regime": "choppy",
   "macro": {
     "date": "2026-12-22",
     "session": "midday",

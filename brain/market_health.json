@@ -63,8 +63,7 @@
   "warnings": [
     "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
     "Bank Nifty move (-1.6%) outpacing Nifty \u2014 high banking sector volatility",
-    "Nifty choppy intraday \u2014 wait for cleaner setups",
-    "Heavy FII/DII outflow (\u20b9-1,775 Cr) \u2014 institutions selling"
+    "Nifty choppy intraday \u2014 wait for cleaner setups"
   ],
   "leading_sectors": [],
   "market_regime": "normal",
@@ -129,13 +128,13 @@
     "playbook_bias": "risk_off",
     "article_count": 60
   },
-  "macro_risk_factor": 0.75,
+  "macro_risk_factor": 1.0,
   "fii_dii": {
     "date": "2026-12-22",
-    "fii_net_cr": -9429.67,
-    "dii_net_cr": 7654.64,
-    "combined_net_cr": -1775.03,
-    "signal": "strong_outflow",
+    "fii_net_cr": -2534.31,
+    "dii_net_cr": 3331.44,
+    "combined_net_cr": 797.13,
+    "signal": "neutral",
     "ok": true,
     "error": "",
     "history": [
@@ -315,18 +314,18 @@
       },
       {
         "date": "2026-12-22",
-        "fii": -9429.67,
-        "dii": 7654.64,
-        "combined": -1775.03
+        "fii": -2534.31,
+        "dii": 3331.44,
+        "combined": 797.13
       }
     ]
   },
   "pcr": {
     "date": "2026-12-22",
-    "pcr": 0.684,
+    "pcr": 0.699,
     "reading": "bearish_bias",
-    "total_pe_oi": 2616483,
-    "total_ce_oi": 3825191,
+    "total_pe_oi": 2553929,
+    "total_ce_oi": 3651513,
     "spot": 25465.2,
     "max_pain": 25450.0,
     "max_pain_dist_pct": 0.06,

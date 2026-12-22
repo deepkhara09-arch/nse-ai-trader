@@ -1,72 +1,5 @@
 [
   {
-    "timestamp": "2026-08-24T04:05:45.147892",
-    "date": "2026-08-24",
-    "ticker": "SIEMENS.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 3990.3,
-    "stop_loss": 3845.96,
-    "target": 4278.99,
-    "reason": "paper morning",
-    "patterns": [
-      "tweezer_bottom",
-      "stoch_rsi_oversold_reversal",
-      "adx_strong_trend_up",
-      "outside_bar",
-      "supertrend_bullish",
-      "full_bullish_alignment",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
-    "timestamp": "2026-08-24T04:05:45.150276",
-    "date": "2026-08-24",
-    "ticker": "HINDALCO.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 1044.8,
-    "stop_loss": 1003.44,
-    "target": 1127.51,
-    "reason": "paper morning",
-    "patterns": [
-      "engulfing_bullish",
-      "stoch_rsi_oversold_reversal",
-      "adx_strong_trend_up",
-      "supertrend_bullish",
-      "macd_bearish_crossover",
-      "full_bullish_alignment",
-      "inside_bar"
-    ]
-  },
-  {
-    "timestamp": "2026-08-24T04:05:45.151305",
-    "date": "2026-08-24",
-    "ticker": "GRASIM.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 3281.5,
-    "stop_loss": 3148.27,
-    "target": 3547.97,
-    "reason": "paper morning",
-    "patterns": [
-      "pivot_point_test",
-      "pivot_s1_bounce",
-      "adx_strong_trend_up",
-      "stoch_rsi_oversold_reversal",
-      "momentum_continuation",
-      "supertrend_bullish",
-      "full_bullish_alignment",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
     "timestamp": "2026-08-24T06:16:00.824435",
     "date": "2026-08-24",
     "ticker": "ABCAPITAL.NS",
@@ -21319,6 +21252,75 @@
       "full_bearish_alignment",
       "shooting_star",
       "pivot_s1_breakdown"
+    ]
+  },
+  {
+    "timestamp": "2026-12-22T06:16:23.352032",
+    "date": "2026-12-22",
+    "ticker": "ADANIENT.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 66.5,
+    "entry": 2271.3,
+    "stop_loss": 2443.57,
+    "target": 2030.13,
+    "reason": "paper midday",
+    "patterns": [
+      "bb_lower_bounce",
+      "volume_breakdown_bearish",
+      "gap_down_continuation",
+      "pivot_s1_breakdown",
+      "three_black_crows",
+      "full_bearish_alignment",
+      "volume_climax_bottom"
+    ]
+  },
+  {
+    "timestamp": "2026-12-22T06:16:23.365261",
+    "date": "2026-12-22",
+    "ticker": "ADANIGREEN.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 73.0,
+    "entry": 1064.8,
+    "stop_loss": 1128.11,
+    "target": 954.0,
+    "reason": "paper midday",
+    "patterns": [
+      "rsi_bullish_divergence",
+      "stoch_rsi_overbought_reversal",
+      "engulfing_bearish",
+      "pivot_s1_breakdown",
+      "full_bearish_alignment",
+      "low_volume_drift",
+      "adx_strong_trend_down",
+      "strong_bearish_marubozu"
+    ]
+  },
+  {
+    "timestamp": "2026-12-22T06:16:23.381421",
+    "date": "2026-12-22",
+    "ticker": "ANANTRAJ.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 59.5,
+    "entry": 389.75,
+    "stop_loss": 422.64,
+    "target": 343.7,
+    "reason": "paper midday",
+    "patterns": [
+      "bb_lower_bounce",
+      "pivot_s1_breakdown",
+      "shooting_star",
+      "three_black_crows",
+      "near_52w_low",
+      "outside_bar",
+      "full_bearish_alignment",
+      "adx_strong_trend_down",
+      "doji"
     ]
   }
 ]

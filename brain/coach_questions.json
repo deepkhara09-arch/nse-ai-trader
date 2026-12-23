@@ -1,35 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of low_volume_drift, stoch_rsi_overbought_reversal, strong_bearish_marubozu mean for a swing trade on ADANIGREEN? Current RSI=17, MACD hist=-10.3545, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIGREEN.NS",
-      "signal": "SELL",
-      "patterns": "low_volume_drift, stoch_rsi_overbought_reversal, strong_bearish_marubozu",
-      "rsi": 17.3
-    },
-    "queued_at": "2026-12-22T07:46:01.530678"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of near_52w_low, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=29, MACD hist=-2.1655, Vol=1.6x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "near_52w_low, full_bearish_alignment, adx_strong_trend_down",
-      "rsi": 28.7
-    },
-    "queued_at": "2026-12-22T07:46:01.556605"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of volume_climax_bottom, full_bearish_alignment, gap_down_continuation mean for a swing trade on ADANIENT? Current RSI=3, MACD hist=-24.8911, Vol=13.9x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIENT.NS",
-      "signal": "SELL",
-      "patterns": "volume_climax_bottom, full_bearish_alignment, gap_down_continuation",
-      "rsi": 3.4
-    },
-    "queued_at": "2026-12-22T09:45:51.270954"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of near_52w_low, engulfing_bearish mean for a swing trade on HOMEFIRST? Current RSI=23, MACD hist=-1.0088, Vol=0.9x average. Signal is SELL.",
     "context": {
       "ticker": "HOMEFIRST.NS",
@@ -98,5 +68,35 @@
       "rsi": 17.3
     },
     "queued_at": "2026-12-22T09:45:51.564889"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of volume_breakdown_bearish, bb_lower_bounce, pivot_s1_breakdown mean for a swing trade on ADANIENT? Current RSI=3, MACD hist=-24.8911, Vol=13.9x average. Signal is SELL.",
+    "context": {
+      "ticker": "ADANIENT.NS",
+      "signal": "SELL",
+      "patterns": "volume_breakdown_bearish, bb_lower_bounce, pivot_s1_breakdown",
+      "rsi": 3.4
+    },
+    "queued_at": "2026-12-23T03:05:57.882833"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, near_52w_low mean for a swing trade on HOMEFIRST? Current RSI=23, MACD hist=-1.0088, Vol=0.9x average. Signal is SELL.",
+    "context": {
+      "ticker": "HOMEFIRST.NS",
+      "signal": "SELL",
+      "patterns": "engulfing_bearish, near_52w_low",
+      "rsi": 22.7
+    },
+    "queued_at": "2026-12-23T03:05:57.914005"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of strong_bearish_marubozu, engulfing_bearish, pivot_s1_breakdown mean for a swing trade on ADANIGREEN? Current RSI=17, MACD hist=-10.3545, Vol=0.5x average. Signal is SELL.",
+    "context": {
+      "ticker": "ADANIGREEN.NS",
+      "signal": "SELL",
+      "patterns": "strong_bearish_marubozu, engulfing_bearish, pivot_s1_breakdown",
+      "rsi": 17.3
+    },
+    "queued_at": "2026-12-23T03:05:57.934255"
   }
 ]

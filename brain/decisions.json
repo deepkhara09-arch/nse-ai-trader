@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-08-24T09:27:10.491536",
-    "date": "2026-08-24",
-    "ticker": "PIDILITIND.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 1651.0,
-    "stop_loss": 1605.88,
-    "target": 1741.24,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "doji",
-      "supertrend_bullish",
-      "stoch_rsi_oversold_reversal",
-      "pivot_s1_bounce",
-      "pivot_point_test",
-      "full_bullish_alignment"
-    ]
-  },
-  {
     "timestamp": "2026-08-24T09:27:10.495080",
     "date": "2026-08-24",
     "ticker": "SIEMENS.NS",
@@ -21326,6 +21305,26 @@
       "full_bearish_alignment",
       "pivot_s1_breakdown",
       "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T10:11:41.208120",
+    "date": "2026-12-23",
+    "ticker": "APLAPOLLO.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 59.8,
+    "entry": 1619.0,
+    "stop_loss": 1727.39,
+    "target": 1467.25,
+    "reason": "paper preclose",
+    "patterns": [
+      "three_black_crows",
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "low_volume_drift",
+      "full_bearish_alignment"
     ]
   }
 ]

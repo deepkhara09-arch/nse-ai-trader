@@ -430,6 +430,50 @@ def _fetch_one(ticker: str, session: str) -> dict:
     prev_bar  = _bar_dict(df_daily, -2)
     prev2_bar = _bar_dict(df_daily, -3)
 
+    # Default provenance for the daily bar — upgraded to the official source below
+    # when the NSE bhavcopy is reachable and covers this stock.
+    latest["data_source"] = "stooq/yahoo"
+
+    # ── OFFICIAL EOD OVERLAY (NSE bhavcopy) ──────────────────────────────────────
+    # The scraped daily bar (Stooq/Yahoo) is a third-party mirror — convenient but
+    # not authoritative. NSE's own end-of-day bhavcopy is the source of truth for the
+    # completed-day OPEN/HIGH/LOW/CLOSE, volume, trade count AND delivery %. One
+    # no-auth request serves every stock, so we overlay the official numbers onto the
+    # last completed daily bar here. This corrects any scrape error at the point it
+    # matters most (the latest close everything keys off) and gives us delivery data
+    # for free from the same file. It is END-OF-DAY only: the live intraday block
+    # below still wins during market hours (bhavcopy must never pose as a live price).
+    # Entirely optional — if NSE is unreachable from the runner, official_bar returns
+    # None and we keep the scraped bar unchanged (graceful, never fatal).
+    try:
+        from agent import bhavcopy
+        ob = bhavcopy.official_bar(ticker)
+        if ob and ob.get("close", 0) > 0:
+            scraped_date  = daily_summary.get("date", "")
+            official_date = ob["date"]
+            # Only overlay OHLC when the official bar is for the SAME or a NEWER day
+            # than the scraped bar — never backfill an older official bar onto a
+            # fresher scrape (that would move the close backwards in time).
+            if official_date >= scraped_date:
+                latest["open"]            = ob["open"] or latest.get("open")
+                latest["high"]            = ob["high"] or latest.get("high")
+                latest["low"]             = ob["low"]  or latest.get("low")
+                latest["close"]           = ob["close"]
+                if ob.get("volume", 0) > 0:
+                    latest["volume"]      = ob["volume"]
+                latest["official_close"]  = ob["close"]
+                latest["official_date"]   = official_date
+                latest["data_source"]     = "nse_bhavcopy"
+            # Delivery % is authoritative regardless of date alignment — attach it so
+            # the delivery-signal logic can use the official figure (and the separate
+            # delivery scrape becomes a fallback, not the primary).
+            latest["delivery_pct"]        = ob["deliv_pct"]
+            latest["delivery_qty"]        = ob["deliv_qty"]
+            latest["delivery_source"]     = "nse_bhavcopy"
+    except Exception as _e:
+        # Never let the official-overlay path break a fetch — the scraped bar stands.
+        print(f"[bhavcopy] overlay skipped for {ticker}: {_e}")
+
     # ── Live intraday candles: today's 5-min bars from Yahoo Finance ─────────────
     # Stooq/YF daily bars only include completed days. During market hours,
     # latest.high/low = yesterday's values. We need today's actual candle data

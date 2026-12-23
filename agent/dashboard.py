@@ -188,7 +188,7 @@ def _build_html(
   <!-- ── LOG tab ── -->
   <section class="tab-panel" id="tab-log" hidden>
     {_section_runlog(state)}
-    {_section_health(run_health, coach_memory)}
+    {_section_health(run_health, coach_memory, stock_data)}
   </section>
 </div>
 
@@ -3211,11 +3211,47 @@ def _gemini_status_html(coach_memory: dict) -> str:
             f'<b>Gemini coach: ONLINE</b> — last verified {gs.get("last_ok","")}. Enriching lessons.</div>')
 
 
-def _section_health(run_health: dict, coach_memory: dict = None) -> str:
+def _data_source_badge(stock_data: dict) -> str:
+    """Show WHERE each stock's latest daily price came from, so the data's
+    provenance is visible and honest. Official = NSE's own end-of-day bhavcopy
+    (authoritative); mirror = a third-party scrape (Stooq/Yahoo) used as fallback
+    when the official file wasn't reachable this run."""
+    if not stock_data:
+        return ""
+    official = mirror = 0
+    deliv = 0
+    for entry in stock_data.values():
+        lat = (entry or {}).get("latest", {})
+        if lat.get("data_source") == "nse_bhavcopy":
+            official += 1
+        else:
+            mirror += 1
+        if lat.get("delivery_source") == "nse_bhavcopy" or lat.get("delivery_pct"):
+            deliv += 1
+    total = official + mirror
+    if total == 0:
+        return ""
+    pct = round(official / total * 100)
+    if official and not mirror:
+        col, msg = "#4ade80", "All prices anchored to NSE's official end-of-day bhavcopy"
+    elif official:
+        col, msg = "#fbbf24", f"{pct}% of prices on the official NSE bhavcopy; the rest on a mirror feed (fallback)"
+    else:
+        col, msg = "#fb923c", "Official NSE bhavcopy unreachable this run — running on mirror feeds (Stooq/Yahoo)"
+    return f"""<div class="card" style="padding:12px 14px;margin-bottom:12px">
+  <div style="font-weight:700;color:{col}">&#128225; Data source &mdash; {official}/{total} official</div>
+  <div style="font-size:.7rem;color:var(--muted);margin-top:4px">{msg}.
+  Delivery % available for {deliv}/{total} stocks. Intraday marks during market
+  hours use Yahoo's real-time NSE quote; the completed daily close is the official figure.</div>
+</div>"""
+
+
+def _section_health(run_health: dict, coach_memory: dict = None, stock_data: dict = None) -> str:
     last_run = run_health.get("last_run", {})
     issues   = run_health.get("issues", [])
     counts   = run_health.get("counts", {})
-    gemini_html = _gemini_status_html(coach_memory)
+    gemini_html  = _gemini_status_html(coach_memory)
+    source_html  = _data_source_badge(stock_data or {})
 
     last_ok      = last_run.get("ok", True)
     last_count   = last_run.get("issue_count", 0)
@@ -3233,6 +3269,7 @@ def _section_health(run_health: dict, coach_memory: dict = None) -> str:
 </div>"""
         return f"""<div class="section" id="health">
   <h2>System Health <span>tool self-diagnostics &mdash; failures are non-fatal</span></h2>
+  {source_html}
   {gemini_html}
   {status_html}
 </div>"""
@@ -3302,6 +3339,7 @@ def _section_health(run_health: dict, coach_memory: dict = None) -> str:
 
     return f"""<div class="section" id="health">
   <h2>System Health <span>{len(issues)} recorded issue(s) &mdash; all non-fatal</span></h2>
+  {source_html}
   {gemini_html}
   {banner}
   {summary_table}

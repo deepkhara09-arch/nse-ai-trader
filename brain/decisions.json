@@ -1,27 +1,5 @@
 [
   {
-    "timestamp": "2026-08-24T07:45:45.002952",
-    "date": "2026-08-24",
-    "ticker": "HINDALCO.NS",
-    "session": "afternoon",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 1049.5,
-    "stop_loss": 1008.14,
-    "target": 1132.21,
-    "reason": "paper afternoon",
-    "patterns": [
-      "stoch_rsi_oversold_reversal",
-      "full_bullish_alignment",
-      "adx_strong_trend_up",
-      "inside_bar",
-      "supertrend_bullish",
-      "macd_bearish_crossover",
-      "engulfing_bullish"
-    ]
-  },
-  {
     "timestamp": "2026-08-24T07:45:45.003960",
     "date": "2026-08-24",
     "ticker": "GRASIM.NS",
@@ -21328,6 +21306,27 @@
       "inside_bar",
       "pivot_s1_breakdown",
       "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T06:16:07.031100",
+    "date": "2026-12-23",
+    "ticker": "APLAPOLLO.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 64.6,
+    "entry": 1612.8,
+    "stop_loss": 1731.64,
+    "target": 1446.43,
+    "reason": "paper midday",
+    "patterns": [
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down",
+      "inside_bar",
+      "evening_star",
+      "low_volume_drift",
+      "full_bearish_alignment"
     ]
   }
 ]

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25562.55,
@@ -62,7 +62,8 @@
   "trade_allowed": true,
   "warnings": [
     "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
-    "Bank Nifty move (-1.6%) outpacing Nifty \u2014 high banking sector volatility"
+    "Bank Nifty move (-1.6%) outpacing Nifty \u2014 high banking sector volatility",
+    "Nifty choppy intraday \u2014 wait for cleaner setups"
   ],
   "leading_sectors": [
     "Pharma"
@@ -73,15 +74,15 @@
     "IT",
     "Bank"
   ],
-  "intraday_regime": "mixed",
+  "intraday_regime": "choppy",
   "macro": {
     "date": "2026-12-23",
-    "session": "preopen",
-    "generated_at": "2026-12-23T03:05:55.760722",
-    "global_score": 0.257,
-    "india_score": -0.6,
-    "overall_score": -0.129,
-    "mood": "neutral",
+    "session": "midday",
+    "generated_at": "2026-12-23T06:15:54.683459",
+    "global_score": 0.227,
+    "india_score": 0.2,
+    "overall_score": 0.215,
+    "mood": "risk_on",
     "drivers": [
       "Is it fair to ask a family member for a loan right before Christmas?",
       "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -94,35 +95,35 @@
     ],
     "global_cues": {
       "dow": {
-        "last": 49781.23,
-        "chg_pct": -0.04
+        "last": 49799.83,
+        "chg_pct": 0.45
       },
       "nasdaq": {
-        "last": 24745.98,
-        "chg_pct": -1.08
+        "last": 25017.28,
+        "chg_pct": 0.52
       },
       "sp500": {
-        "last": 7318.07,
-        "chg_pct": -0.42
+        "last": 7349.16,
+        "chg_pct": 0.66
       },
       "nikkei": {
-        "last": 60341.97,
-        "chg_pct": -1.79
+        "last": 60199.07,
+        "chg_pct": -2.02
       },
       "crude": {
-        "last": 84.11,
-        "chg_pct": -0.27
+        "last": 84.34,
+        "chg_pct": 2.93
       },
       "usdinr": {
-        "last": 92.78,
-        "chg_pct": 0.44
+        "last": 92.88,
+        "chg_pct": 0.55
       },
       "gold": {
-        "last": 3621.1,
-        "chg_pct": 0.38
+        "last": 3607.3,
+        "chg_pct": -0.79
       }
     },
-    "summary": "Overall macro mood is neutral (-0.13). US Dow -0.0% overnight. Crude -0.3%. USD/INR +0.4%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war.",
+    "summary": "Overall macro mood is risk-on (+0.21). US Dow +0.5% overnight. Crude +2.9%. USD/INR +0.6%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war.",
     "playbook": [
       "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially."

@@ -1,49 +1,5 @@
 [
   {
-    "timestamp": "2026-08-24T07:45:45.000169",
-    "date": "2026-08-24",
-    "ticker": "SIEMENS.NS",
-    "session": "afternoon",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 4078.2,
-    "stop_loss": 3933.86,
-    "target": 4366.89,
-    "reason": "paper afternoon",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "stoch_rsi_oversold_reversal",
-      "full_bullish_alignment",
-      "adx_strong_trend_up",
-      "tweezer_bottom",
-      "supertrend_bullish",
-      "outside_bar",
-      "near_52w_high"
-    ]
-  },
-  {
-    "timestamp": "2026-08-24T07:45:45.001166",
-    "date": "2026-08-24",
-    "ticker": "SHRIRAMFIN.NS",
-    "session": "afternoon",
-    "action": "SELL",
-    "signal": "SELL",
-    "confidence": 42.5,
-    "entry": 1117.9,
-    "stop_loss": 1153.79,
-    "target": 1046.11,
-    "reason": "paper afternoon",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "pivot_s1_breakdown",
-      "strong_bearish_marubozu",
-      "full_bullish_alignment",
-      "gap_up_reversal",
-      "engulfing_bearish"
-    ]
-  },
-  {
     "timestamp": "2026-08-24T07:45:45.002952",
     "date": "2026-08-24",
     "ticker": "HINDALCO.NS",
@@ -21330,6 +21286,48 @@
       "pivot_s1_breakdown",
       "stoch_rsi_overbought_reversal",
       "engulfing_bearish"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T04:05:52.389388",
+    "date": "2026-12-23",
+    "ticker": "ONGC.NS",
+    "session": "morning",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 76.0,
+    "entry": 215.78,
+    "stop_loss": 223.1,
+    "target": 205.53,
+    "reason": "paper morning",
+    "patterns": [
+      "evening_star",
+      "full_bearish_alignment",
+      "near_52w_low",
+      "stoch_rsi_overbought_reversal",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T04:05:52.418784",
+    "date": "2026-12-23",
+    "ticker": "APLAPOLLO.NS",
+    "session": "morning",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 64.6,
+    "entry": 1612.5,
+    "stop_loss": 1731.34,
+    "target": 1446.13,
+    "reason": "paper morning",
+    "patterns": [
+      "evening_star",
+      "full_bearish_alignment",
+      "low_volume_drift",
+      "inside_bar",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down"
     ]
   }
 ]

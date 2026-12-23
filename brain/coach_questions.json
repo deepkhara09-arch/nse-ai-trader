@@ -1,45 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of near_52w_low, engulfing_bearish mean for a swing trade on HOMEFIRST? Current RSI=23, MACD hist=-1.0088, Vol=0.9x average. Signal is SELL.",
-    "context": {
-      "ticker": "HOMEFIRST.NS",
-      "signal": "SELL",
-      "patterns": "near_52w_low, engulfing_bearish",
-      "rsi": 22.7
-    },
-    "queued_at": "2026-12-22T09:45:51.294294"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of strong_bearish_marubozu, low_volume_drift, rsi_bullish_divergence mean for a swing trade on ADANIGREEN? Current RSI=17, MACD hist=-10.3545, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIGREEN.NS",
-      "signal": "SELL",
-      "patterns": "strong_bearish_marubozu, low_volume_drift, rsi_bullish_divergence",
-      "rsi": 17.3
-    },
-    "queued_at": "2026-12-22T09:45:51.309651"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of volume_climax_bottom, full_bearish_alignment, gap_down_continuation mean for a swing trade on ADANIENT? Current RSI=3, MACD hist=-24.8911, Vol=13.9x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIENT.NS",
-      "signal": "SELL",
-      "patterns": "volume_climax_bottom, full_bearish_alignment, gap_down_continuation",
-      "rsi": 3.4
-    },
-    "queued_at": "2026-12-22T09:45:51.336864"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of near_52w_low, engulfing_bearish mean for a swing trade on HOMEFIRST? Current RSI=23, MACD hist=-1.0088, Vol=0.9x average. Signal is SELL.",
-    "context": {
-      "ticker": "HOMEFIRST.NS",
-      "signal": "SELL",
-      "patterns": "near_52w_low, engulfing_bearish",
-      "rsi": 22.7
-    },
-    "queued_at": "2026-12-22T09:45:51.359380"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of volume_climax_bottom, full_bearish_alignment, gap_down_continuation mean for a swing trade on ADANIENT? Current RSI=3, MACD hist=-24.8911, Vol=13.9x average. Signal is SELL.",
     "context": {
       "ticker": "ADANIENT.NS",
@@ -98,5 +58,45 @@
       "rsi": 17.3
     },
     "queued_at": "2026-12-23T03:05:57.934255"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of evening_star, stoch_rsi_overbought_reversal, pivot_s1_breakdown mean for a swing trade on ONGC? Current RSI=41, MACD hist=-0.6222, Vol=0.5x average. Signal is SELL.",
+    "context": {
+      "ticker": "ONGC.NS",
+      "signal": "SELL",
+      "patterns": "evening_star, stoch_rsi_overbought_reversal, pivot_s1_breakdown",
+      "rsi": 41.5
+    },
+    "queued_at": "2026-12-23T04:05:52.389158"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of evening_star, full_bearish_alignment, low_volume_drift mean for a swing trade on APLAPOLLO? Current RSI=58, MACD hist=+25.6082, Vol=0.2x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "evening_star, full_bearish_alignment, low_volume_drift",
+      "rsi": 58.0
+    },
+    "queued_at": "2026-12-23T04:05:52.418361"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of evening_star, stoch_rsi_overbought_reversal, pivot_s1_breakdown mean for a swing trade on ONGC? Current RSI=41, MACD hist=-0.6222, Vol=0.5x average. Signal is SELL.",
+    "context": {
+      "ticker": "ONGC.NS",
+      "signal": "SELL",
+      "patterns": "evening_star, stoch_rsi_overbought_reversal, pivot_s1_breakdown",
+      "rsi": 41.5
+    },
+    "queued_at": "2026-12-23T04:05:52.553105"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of evening_star, full_bearish_alignment, low_volume_drift mean for a swing trade on APLAPOLLO? Current RSI=58, MACD hist=+25.6082, Vol=0.2x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "evening_star, full_bearish_alignment, low_volume_drift",
+      "rsi": 58.0
+    },
+    "queued_at": "2026-12-23T04:05:52.581413"
   }
 ]

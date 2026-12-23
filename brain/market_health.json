@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "session": "preopen",
+  "session": "morning",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25562.55,
@@ -62,8 +62,7 @@
   "trade_allowed": true,
   "warnings": [
     "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
-    "Bank Nifty move (-1.6%) outpacing Nifty \u2014 high banking sector volatility",
-    "Nifty choppy intraday \u2014 wait for cleaner setups"
+    "Bank Nifty move (-1.6%) outpacing Nifty \u2014 high banking sector volatility"
   ],
   "leading_sectors": [
     "Pharma"
@@ -74,7 +73,7 @@
     "IT",
     "Bank"
   ],
-  "intraday_regime": "choppy",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-23",
     "session": "preopen",

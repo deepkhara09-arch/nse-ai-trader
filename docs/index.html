@@ -735,7 +735,7 @@ tbody tr:hover { box-shadow: inset 2px 0 0 var(--green) }
     </div>
   </div>
   <div style="margin-top:7px;font-size:.68rem;color:var(--text)"><span style="margin-right:10px">DOW <b style="color:var(--green)">+0.5%</b></span><span style="margin-right:10px">NASDAQ <b style="color:var(--green)">+0.5%</b></span><span style="margin-right:10px">NIKKEI <b style="color:var(--red)">-2.0%</b></span><span style="margin-right:10px">CRUDE <b style="color:var(--green)">+2.9%</b></span><span style="margin-right:10px">USDINR <b style="color:var(--green)">+0.6%</b></span></div>
-  <div style="margin-top:7px;font-size:.68rem;color:var(--text)">FII <b style="color:var(--red)">&#8377;-2,534 Cr</b> &nbsp;·&nbsp; DII <b style="color:var(--green)">&#8377;+3,331 Cr</b> &nbsp;·&nbsp; PCR <b>0.835</b></div>
+  <div style="margin-top:7px;font-size:.68rem;color:var(--text)">FII <b style="color:var(--green)">&#8377;+14 Cr</b> &nbsp;·&nbsp; DII <b style="color:var(--green)">&#8377;+160 Cr</b> &nbsp;·&nbsp; PCR <b>0.833</b></div>
   <div style="margin-top:7px;font-size:.74rem;line-height:1.5;color:var(--text)">Overall macro mood is risk-on (+0.21). US Dow +0.5% overnight. Crude +2.9%. USD/INR +0.6%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war.</div>
   <div style="margin-top:6px;font-size:.66rem;color:var(--muted)">&#9656; Hawkish Fed pressures Nifty via FII outflows and stronger USD.<br>&#9656; Geopolitical shocks trigger global risk-off; gold up, equities down initially.</div>
 </div>
@@ -1166,6 +1166,12 @@ tbody tr:hover { box-shadow: inset 2px 0 0 var(--green) }
 </div>
     <div class="section" id="health">
   <h2>System Health <span>tool self-diagnostics &mdash; failures are non-fatal</span></h2>
+  <div class="card" style="padding:12px 14px;margin-bottom:12px">
+  <div style="font-weight:700;color:#fb923c">&#128225; Data source &mdash; 0/104 official</div>
+  <div style="font-size:.7rem;color:var(--muted);margin-top:4px">Official NSE bhavcopy unreachable this run — running on mirror feeds (Stooq/Yahoo).
+  Delivery % available for 18/104 stocks. Intraday marks during market
+  hours use Yahoo's real-time NSE quote; the completed daily close is the official figure.</div>
+</div>
   <div class="card" style="padding:10px 13px;margin-bottom:12px;font-size:.72rem;border:1px solid #dc262655;color:#f87171"><b>Gemini coach: ERROR</b> — The read operation timed out (checked 2026-12-23). Key present but not working — check quota / model access.</div>
   <div class="card" style="padding:16px;text-align:center">
   <div style="font-size:1.4rem;margin-bottom:6px">&#9989;</div>

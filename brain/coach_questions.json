@@ -1,25 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, near_52w_low mean for a swing trade on HOMEFIRST? Current RSI=23, MACD hist=-1.0088, Vol=0.9x average. Signal is SELL.",
-    "context": {
-      "ticker": "HOMEFIRST.NS",
-      "signal": "SELL",
-      "patterns": "engulfing_bearish, near_52w_low",
-      "rsi": 22.7
-    },
-    "queued_at": "2026-12-23T03:05:57.914005"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of strong_bearish_marubozu, engulfing_bearish, pivot_s1_breakdown mean for a swing trade on ADANIGREEN? Current RSI=17, MACD hist=-10.3545, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIGREEN.NS",
-      "signal": "SELL",
-      "patterns": "strong_bearish_marubozu, engulfing_bearish, pivot_s1_breakdown",
-      "rsi": 17.3
-    },
-    "queued_at": "2026-12-23T03:05:57.934255"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of evening_star, stoch_rsi_overbought_reversal, pivot_s1_breakdown mean for a swing trade on ONGC? Current RSI=41, MACD hist=-0.6222, Vol=0.5x average. Signal is SELL.",
     "context": {
       "ticker": "ONGC.NS",
@@ -98,5 +78,25 @@
       "rsi": 58.0
     },
     "queued_at": "2026-12-23T07:46:12.616863"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of low_volume_drift, three_black_crows, full_bearish_alignment mean for a swing trade on APLAPOLLO? Current RSI=49, MACD hist=+24.5715, Vol=0.2x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "low_volume_drift, three_black_crows, full_bearish_alignment",
+      "rsi": 49.4
+    },
+    "queued_at": "2026-12-23T09:45:52.541335"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of low_volume_drift, three_black_crows, full_bearish_alignment mean for a swing trade on APLAPOLLO? Current RSI=49, MACD hist=+24.5715, Vol=0.2x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "low_volume_drift, three_black_crows, full_bearish_alignment",
+      "rsi": 49.4
+    },
+    "queued_at": "2026-12-23T09:53:00.036654"
   }
 ]

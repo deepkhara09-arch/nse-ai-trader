@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 381.0,
-      "unrealized_pnl": 97.2,
+      "current_price": 380.85,
+      "unrealized_pnl": 99.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -96,8 +96,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 18% vs stop 33% \u2192 35% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 216.75,
-      "unrealized_pnl": 77.16,
+      "current_price": 216.66,
+      "unrealized_pnl": 78.24,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -162,8 +162,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 32% vs stop 47% \u2192 40% win when it resolves, expected -0.1% [unfavourable]"
       ],
-      "current_price": 2254.0,
-      "unrealized_pnl": 23.0,
+      "current_price": 2250.9,
+      "unrealized_pnl": 29.2,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -181,7 +181,7 @@
       "mfe_pct": 1.11,
       "mae_pct": -0.95,
       "view_hist": [
-        1,
+        0,
         0,
         0,
         0
@@ -226,8 +226,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 29% vs stop 45% \u2192 39% win when it resolves, expected -0.1% [unfavourable]"
       ],
-      "current_price": 901.1,
-      "unrealized_pnl": -29.5,
+      "current_price": 906.0,
+      "unrealized_pnl": -54.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -243,7 +243,7 @@
         "hist_long_trend": "strong_downtrend"
       },
       "mfe_pct": 0.3,
-      "mae_pct": -1.01,
+      "mae_pct": -1.21,
       "view_hist": [
         0,
         0,
@@ -291,8 +291,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 31% vs stop 49% \u2192 39% win when it resolves, expected -0.5% [unfavourable]"
       ],
-      "current_price": 418.8,
-      "unrealized_pnl": -201.3,
+      "current_price": 419.7,
+      "unrealized_pnl": -211.2,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -1142,16 +1142,23 @@
       "capital": 93061.36,
       "open_positions": 2,
       "daily_pnl": 0.0
+    },
+    {
+      "date": "2026-12-23",
+      "portfolio_value": 100349.96,
+      "capital": 79648.86,
+      "open_positions": 5,
+      "daily_pnl": 0.0
     }
   ],
   "daily_pnl_today": 0.0,
-  "last_snapshot_date": "2026-12-22",
+  "last_snapshot_date": "2026-12-23",
   "lifetime_wins": 8,
   "lifetime_losses": 2,
   "lifetime_pnl": 892.24,
   "last_pnl_reset_date": "2026-12-23",
-  "max_drawdown_pct": 0.36,
-  "current_drawdown_pct": 0.24,
+  "max_drawdown_pct": 0.4,
+  "current_drawdown_pct": 0.4,
   "portfolio_peak": 100753.1,
-  "sessions_since_peak": 15
+  "sessions_since_peak": 16
 }

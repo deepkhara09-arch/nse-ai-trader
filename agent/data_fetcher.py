@@ -352,6 +352,12 @@ def _summarise_intraday_candles(candles: list) -> dict:
         "day_low":         min(c["low"]  for c in candles),
         "candle_sequence": [(c["high"], c["low"]) for c in candles],
         "candle_count":    len(candles),
+        # Timestamp of the LAST available 5-min bar. Free feeds (Yahoo) lag early in
+        # the session, so right after the 9:15 open the only bar available is the
+        # opening bar — its close ≈ the opening price. Expose the last-bar time so
+        # the merge layer can tell whether "current_price" is genuinely fresh or is
+        # really just the stale opening print (which must NOT be traded as live).
+        "last_bar_time":   candles[-1]["time"],
     }
 
 
@@ -452,10 +458,51 @@ def _fetch_one(ticker: str, session: str) -> dict:
         # whole system (scoring, recs, dashboard) is in sync with reality.
         latest["daily_bar_close"]  = latest.get("close", 0)
         latest["close"]            = intraday["current_price"]
-        latest["price_is_live"]    = True
+
+        # ── Freshness honesty: don't treat a STALE opening print as a live price ──
+        # Yahoo's 5-min bars lag. Early in the session (e.g. a 9:35 run) the only bar
+        # available is often just the 9:15 OPENING bar, so current_price is really
+        # the opening price — not a price the tool could realistically have traded
+        # at 9:35. Opening a position on it books an unrealistic "bought at the open"
+        # fill (exactly the dishonesty we must avoid). We cross-check against NSE's
+        # live last-traded price: NSE's quote is always current, never a lagging
+        # candle. If NSE gives a fresher last price, use THAT as current_price. If
+        # neither source is demonstrably fresh (only the opening bar, and NSE quote
+        # unavailable), we keep the price for mark-to-market but mark it NOT live, so
+        # _try_open_positions refuses to OPEN on it (see paper_trader stale-price
+        # guard). Exits/marks still use it — they only read, they don't manufacture
+        # an entry at the open.
+        import time as _time
+        STALE_SECONDS = 12 * 60   # last bar older than ~12 min ⇒ likely only the open
+        last_bar_age  = _time.time() - intraday.get("last_bar_time", _time.time())
+        candle_count  = intraday.get("candle_count", 0)
+        looks_stale   = candle_count <= 1 or last_bar_age > STALE_SECONDS
+
+        fresh_last = None
+        if looks_stale:
+            # Pull NSE's live last-traded price to supersede a stale opening candle.
+            q = _fetch_intraday_quote(ticker.replace(".NS", ""))
+            if q and q.get("current_price", 0) > 0:
+                fresh_last = q["current_price"]
+                latest["current_price"] = fresh_last
+                latest["close"]         = fresh_last
+                # Widen today's H/L with the live quote's range if richer.
+                if q.get("day_high", 0) > 0:
+                    latest["session_high"] = latest["day_high"] = max(latest["day_high"], q["day_high"])
+                if q.get("day_low", 0) > 0:
+                    latest["session_low"] = latest["day_low"] = min(latest["day_low"], q["day_low"])
+
+        # Live only if we have a genuinely fresh print: either enough candles have
+        # formed, or NSE handed us a current last price.
+        latest["price_is_live"] = (not looks_stale) or (fresh_last is not None)
+        if looks_stale and fresh_last is None:
+            print(f"[intraday] {ticker}: only opening/stale bar available "
+                  f"(count={candle_count}, age={last_bar_age/60:.0f}m) and NSE quote "
+                  f"unavailable — price marked NOT live, won't open on the open price")
         print(f"[intraday] {ticker}: {intraday['candle_count']} candles "
-              f"| H={intraday['day_high']} L={intraday['day_low']} "
-              f"last={intraday['current_price']} (daily_bar={latest['daily_bar_close']})")
+              f"| H={latest['day_high']} L={latest['day_low']} "
+              f"last={latest['current_price']} live={latest['price_is_live']} "
+              f"(daily_bar={latest['daily_bar_close']})")
     else:
         # Market closed or candles unavailable — fall back to NSE quote for
         # at least current price + day H/L, with no sequence info

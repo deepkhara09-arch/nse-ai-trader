@@ -362,8 +362,9 @@ def _update_trailing_stops(book: dict, stock_data: Dict) -> dict:
                 if new_sl > pos["stop_loss"]:
                     pos["stop_loss"] = new_sl
                     pos["trailing_active"] = True
-            elif profit_pct >= 4.0:
-                # Move stop to breakeven
+            elif profit_pct >= 3.0:
+                # Move stop to breakeven sooner (+3%, was +4%) — locks in "no loss"
+                # earlier so a winner that reverses can't round-trip back to a loss.
                 new_sl = _clamp_buy(round(entry * 1.001, 2))
                 if pos["stop_loss"] < entry and new_sl > pos["stop_loss"]:
                     pos["stop_loss"] = new_sl
@@ -378,7 +379,7 @@ def _update_trailing_stops(book: dict, stock_data: Dict) -> dict:
                 if new_sl < pos["stop_loss"]:
                     pos["stop_loss"] = new_sl
                     pos["trailing_active"] = True
-            elif profit_pct >= 4.0:
+            elif profit_pct >= 3.0:
                 new_sl = _clamp_sell(round(entry * 0.999, 2))
                 if pos["stop_loss"] > entry and new_sl < pos["stop_loss"]:
                     pos["stop_loss"] = new_sl
@@ -693,6 +694,30 @@ def _check_exits(book: dict, stock_data: Dict, session: str, patterns_db: Dict):
             except Exception:
                 pass
 
+        # ── Hard loss-cut: a simple floor on give-back (minimise losses) ───────────
+        # The trend-based cut above needs a sustained adverse 5-day trend, which a
+        # choppy loser can dodge while still bleeding. This is the backstop: once a
+        # position is down >= HARD_LOSS_CUT_PCT from entry AND past the grace days,
+        # cut it near -6% rather than letting it grind the remaining ~4% to the full
+        # -10% stop. Gated on held-days so a dip that's still in its early recovery
+        # window is never strangled; applies to BUY and SELL alike.
+        if (not hit_target and not hit_stop and not reversed_out
+                and not pos.get("t1_booked")):
+            try:
+                from agent.config import HARD_LOSS_CUT_PCT, HARD_LOSS_CUT_MIN_DAYS
+                entry_p = pos["entry"]
+                if entry_p > 0:
+                    loss_pct = ((entry_p - current) / entry_p) if pos["action"] == "BUY" \
+                               else ((current - entry_p) / entry_p)
+                    if open_days >= HARD_LOSS_CUT_MIN_DAYS and loss_pct >= HARD_LOSS_CUT_PCT:
+                        reversed_out = True
+                        pos["_hard_loss_cut"] = True
+                        print(f"[paper] {ticker}: HARD LOSS-CUT — down {loss_pct*100:.1f}% on day "
+                              f"{open_days} (>= {HARD_LOSS_CUT_PCT*100:.0f}% floor) — cutting before "
+                              f"the full stop to limit give-back")
+            except Exception:
+                pass
+
         # ── Time-exit grace: don't dump a winner that's about to reach target ──
         # A blunt day-N force-close can exit a position at, say, +2.5% when it's
         # 90% of the way to its target and still climbing. If it's expiring but
@@ -726,7 +751,12 @@ def _check_exits(book: dict, stock_data: Dict, session: str, patterns_db: Dict):
                 exit_reason = "stop_hit"
             elif reversed_out:
                 exit_price = current
-                exit_reason = "price_cut" if pos.get("_price_cut") else "reversal_exit"
+                if pos.get("_hard_loss_cut"):
+                    exit_reason = "hard_loss_cut"
+                elif pos.get("_price_cut"):
+                    exit_reason = "price_cut"
+                else:
+                    exit_reason = "reversal_exit"
             else:
                 exit_price = current
                 exit_reason = "time_exit"
@@ -747,6 +777,30 @@ def _check_exits(book: dict, stock_data: Dict, session: str, patterns_db: Dict):
                         (buy and day_open > exit_price) or (not buy and day_open < exit_price)):
                     exit_price = day_open
                     exit_reason = "target_hit_gap"
+
+            # ── Anti-look-ahead fill clamp (the honesty fix) ──────────────────────
+            # The tool only acts WHEN IT RUNS. If a stop/target was breached intraday
+            # and we're only detecting it now, we cannot claim a fill BETTER than the
+            # price available at run time — a 9:35 run can't book the 9:15 level it
+            # never acted on. So a TARGET exit can never fill above the current price
+            # (BUY) / below it (SELL), and a STOP exit on a stock now trading past the
+            # stop fills at the (worse) current price, not the stop level we missed.
+            # This removes the "sold/bought at an impossible earlier price" bias in
+            # both directions. (Exception: an overnight-gap fill at day_open stays —
+            # a resting stop/target order genuinely WOULD have triggered at the open,
+            # so that fill is real, not look-ahead.)
+            if current and current > 0 and exit_reason not in ("stop_hit_gap", "target_hit_gap"):
+                buy = pos["action"] == "BUY"
+                if exit_reason == "target_hit":
+                    # can't book a better-than-now exit on a target we only see now
+                    if (buy and exit_price > current) or (not buy and exit_price < current):
+                        exit_price = current
+                        exit_reason = "target_hit_live"
+                elif exit_reason == "stop_hit":
+                    # if price has already run PAST the stop, the real fill is now (worse)
+                    if (buy and current < exit_price) or (not buy and current > exit_price):
+                        exit_price = current
+                        exit_reason = "stop_hit_live"
 
             pnl_gross = (exit_price - pos["entry"]) * pos["qty"] * (1 if pos["action"] == "BUY" else -1)
             costs     = _trade_costs(pos, exit_price)
@@ -779,7 +833,7 @@ def _check_exits(book: dict, stock_data: Dict, session: str, patterns_db: Dict):
             # ATR auto-tuner's stop_hit/target_hit matching still works.
             patterns_db = learn_from_trade(
                 ticker, pos.get("patterns", []), won, pos.get("style", "swing"),
-                patterns_db, exit_reason=exit_reason.replace("_gap", "")
+                patterns_db, exit_reason=exit_reason.replace("_gap", "").replace("_live", "")
             )
         else:
             pos["current_price"] = round(current, 2)

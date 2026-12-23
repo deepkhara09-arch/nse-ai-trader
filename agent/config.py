@@ -294,13 +294,24 @@ REVERSAL_MIN_HELD_DAYS  = 2    # never reverse-exit in the first N days (entry r
 # cut must NOT strangle a developing dip-recovery like the old stale-stop did. It
 # only fires when the loss is both DEEP (most of the way to the stop) AND still
 # trending against us — i.e. the thesis is genuinely failing, not just maturing.
-PRICE_CUT_MIN_HELD_DAYS   = 4     # give a dip real time to start recovering first
+PRICE_CUT_MIN_HELD_DAYS   = 3     # give a dip real time to start recovering first
 PRICE_CUT_STOP_FRACTION   = 0.70  # only cut once price has given back >=70% of the way to the stop
 PRICE_CUT_ADVERSE_TREND   = 1.5   # AND price still trending this % against us over the window…
 PRICE_CUT_TREND_DAYS      = 5     # …measured over this many recent sessions
 # Shorts (SELL) have no recovery edge and fight the market's up-drift, so cut them a
 # touch sooner — a smaller give-back toward the stop is enough.
 PRICE_CUT_STOP_FRACTION_SELL = 0.55
+
+# ── Hard loss-cut (minimise losses) ─────────────────────────────────────────────
+# A SECOND, simpler safety net alongside the trend-based price-cut above. The
+# deep-dip stop is a WIDE 10% (so noise can't clip a maturing recovery), but a trade
+# that is already down this much AND past the grace days is very unlikely to be the
+# edge working — it's a loser bleeding toward the full stop. Cut it here near -6%
+# instead of giving back the remaining ~4% to the 10% stop. Deliberately set BELOW
+# the 10% stop but ABOVE the typical dip (~8%), and gated on held-days, so it trims
+# give-back on genuine failures without strangling a dip that's still recovering.
+HARD_LOSS_CUT_PCT       = 0.06   # cut a BUY once down ~6% from entry (past grace days)
+HARD_LOSS_CUT_MIN_DAYS  = 3      # …but never in the first N days (dip needs room)
 
 # ── Target extension (let strong winners run past the fixed target) ─────────────
 # A fixed target leaves money on the table when a winner is still trending hard.

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "session": "midday",
+  "session": "afternoon",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25526.0,
@@ -10,10 +10,10 @@
     "ath_pct_60d": -2.39
   },
   "vix": {
-    "value": 13.38,
+    "value": 13.07,
     "level": "normal",
     "percentile_30d": 0.0,
-    "avg_30d": 15.53
+    "avg_30d": 15.39
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
@@ -40,6 +40,22 @@
       "trend_5d": "up",
       "trend_20d": "strong_up",
       "ath_pct_60d": -1.61
+    },
+    "Bank": {
+      "symbol": "BANKBEES.NS",
+      "value": 650.04,
+      "day_change_pct": -1.14,
+      "trend_5d": "down",
+      "trend_20d": "down",
+      "ath_pct_60d": -3.93
+    },
+    "Infra": {
+      "symbol": "INFRABEES.NS",
+      "value": 948.33,
+      "day_change_pct": -1.75,
+      "trend_5d": "down",
+      "trend_20d": "strong_down",
+      "ath_pct_60d": -5.94
     }
   },
   "market_mood": "neutral",
@@ -49,9 +65,11 @@
     "Pharma"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.5,
+  "sector_breadth": 0.25,
   "lagging_sectors": [
-    "IT"
+    "IT",
+    "Bank",
+    "Infra"
   ],
   "intraday_regime": "mixed",
   "macro": {

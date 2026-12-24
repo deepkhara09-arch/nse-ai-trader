@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 76,
-  "session": "morning",
+  "session": "preopen",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-23",
   "last_counted_date": "2026-12-23",
   "cohort_last_tick_date": "2026-12-23",
-  "last_updated": "2026-12-23T10:20:46.709681",
+  "last_updated": "2026-12-24T03:06:20.700649",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 89.22
   },
   "brain_notes": [
-    "[2026-09-08] Pre-open macro: risk_on (+0.45)",
     "[2026-09-08] Focus refresh \u2014 promoted: ['IDFCFIRSTB'] | demoted: ['BHEL']",
     "[2026-09-08] Cohort batch #36 complete \u2014 30 candidates ready",
     "[2026-09-09] Pre-open macro: risk_off (-0.35)",
@@ -167,7 +166,8 @@
     "[2026-12-22] Pre-open macro: neutral (-0.09)",
     "[2026-12-23] Pre-open macro: neutral (-0.13)",
     "[2026-12-23] Cohort batch #49 complete \u2014 30 candidates ready",
-    "[2026-12-23] Focus refresh \u2014 promoted: ['BEL'] | demoted: ['ADANIPORTS']"
+    "[2026-12-23] Focus refresh \u2014 promoted: ['BEL'] | demoted: ['ADANIPORTS']",
+    "[2026-12-24] Pre-open macro: neutral (+0.04)"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -397,11 +397,6 @@
     "scored_date": "2026-12-23"
   },
   "sessions_done": {
-    "preopen": "2026-12-23",
-    "morning": "2026-12-23",
-    "midday": "2026-12-23",
-    "afternoon": "2026-12-23",
-    "intraday_close": "2026-12-23",
-    "preclose": "2026-12-23"
+    "preopen": "2026-12-24"
   }
 }

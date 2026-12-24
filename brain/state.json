@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 76,
-  "session": "morning",
+  "session": "midday",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-23",
   "last_counted_date": "2026-12-23",
   "cohort_last_tick_date": "2026-12-23",
-  "last_updated": "2026-12-24T04:05:52.562658",
+  "last_updated": "2026-12-24T06:22:20.431019",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -58,14 +58,14 @@
     "VBL.NS"
   ],
   "paper_trade_stats": {
-    "total": 10,
+    "total": 11,
     "wins": 8,
-    "losses": 2,
-    "win_rate": 0.8,
-    "total_pnl": 892.24,
+    "losses": 3,
+    "win_rate": 0.727,
+    "total_pnl": 582.72,
     "avg_win": 167.9,
-    "avg_loss": -225.47,
-    "expectancy": 89.22
+    "avg_loss": -253.49,
+    "expectancy": 52.97
   },
   "brain_notes": [
     "[2026-09-08] Focus refresh \u2014 promoted: ['IDFCFIRSTB'] | demoted: ['BHEL']",
@@ -398,6 +398,7 @@
   },
   "sessions_done": {
     "preopen": "2026-12-24",
-    "morning": "2026-12-24"
+    "morning": "2026-12-24",
+    "midday": "2026-12-24"
   }
 }

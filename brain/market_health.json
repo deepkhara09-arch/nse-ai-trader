@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "session": "afternoon",
+  "session": "intraday_close",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25526.0,
@@ -27,11 +27,11 @@
   "sectors": {
     "IT": {
       "symbol": "ITBEES.NS",
-      "value": 36.29,
-      "day_change_pct": 0.61,
+      "value": 35.94,
+      "day_change_pct": -0.96,
       "trend_5d": "strong_down",
-      "trend_20d": "strong_up",
-      "ath_pct_60d": -7.78
+      "trend_20d": "up",
+      "ath_pct_60d": -8.67
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
@@ -43,24 +43,26 @@
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
-      "value": 650.04,
-      "day_change_pct": -1.14,
+      "value": 651.33,
+      "day_change_pct": 0.2,
       "trend_5d": "down",
-      "trend_20d": "down",
-      "ath_pct_60d": -3.93
+      "trend_20d": "sideways",
+      "ath_pct_60d": -3.74
     },
     "Infra": {
       "symbol": "INFRABEES.NS",
-      "value": 948.33,
-      "day_change_pct": -1.75,
+      "value": 949.54,
+      "day_change_pct": 0.13,
       "trend_5d": "down",
       "trend_20d": "strong_down",
-      "ath_pct_60d": -5.94
+      "ath_pct_60d": -5.82
     }
   },
   "market_mood": "neutral",
   "trade_allowed": true,
-  "warnings": [],
+  "warnings": [
+    "Nifty in intraday downtrend \u2014 avoid new longs this session"
+  ],
   "leading_sectors": [
     "Pharma"
   ],
@@ -71,7 +73,7 @@
     "Bank",
     "Infra"
   ],
-  "intraday_regime": "mixed",
+  "intraday_regime": "trending_down",
   "macro": {
     "date": "2026-12-24",
     "session": "midday",

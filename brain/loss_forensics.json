@@ -25,18 +25,18 @@
       "avg_loss_pct": 2.42
     },
     "weak_pattern:pivot_point_test": {
-      "count": 6,
-      "sum_loss_pct": 9.059999999999999,
-      "last": "2026-08-31",
+      "count": 7,
+      "sum_loss_pct": 15.979999999999999,
+      "last": "2026-12-24",
       "examples": [
-        "NESTLEIND",
         "ICICIBANK",
         "CHOLAFIN",
         "UNIONBANK",
         "NTPC",
-        "SHRIRAMFIN"
+        "SHRIRAMFIN",
+        "HOMEFIRST"
       ],
-      "avg_loss_pct": 1.51
+      "avg_loss_pct": 2.28
     },
     "weak_pattern:adx_ranging_market": {
       "count": 10,
@@ -161,10 +161,10 @@
     },
     "pivot_point_test": {
       "wins": 16,
-      "losses": 11,
+      "losses": 12,
       "sum_win_pct": 38.65,
-      "sum_loss_pct": 19.43,
-      "edge": 0.237
+      "sum_loss_pct": 26.35,
+      "edge": 0.146
     },
     "adx_strong_trend_up": {
       "wins": 9,
@@ -259,17 +259,17 @@
     },
     "pivot_s1_breakdown": {
       "wins": 14,
-      "losses": 13,
+      "losses": 14,
       "sum_win_pct": 90.3,
-      "sum_loss_pct": 37.59,
-      "edge": 0.651
+      "sum_loss_pct": 44.510000000000005,
+      "edge": 0.545
     },
     "stoch_rsi_overbought_reversal": {
       "wins": 7,
-      "losses": 3,
+      "losses": 4,
       "sum_win_pct": 48.61,
-      "sum_loss_pct": 11.57,
-      "edge": 1.0
+      "sum_loss_pct": 18.490000000000002,
+      "edge": 0.913
     },
     "bb_upper_rejection": {
       "wins": 2,
@@ -406,17 +406,17 @@
     },
     "full_bearish_alignment": {
       "wins": 13,
-      "losses": 7,
+      "losses": 8,
       "sum_win_pct": 80.14,
-      "sum_loss_pct": 27.95,
-      "edge": 0.87
+      "sum_loss_pct": 34.87,
+      "edge": 0.719
     },
     "three_black_crows": {
       "wins": 4,
-      "losses": 3,
+      "losses": 4,
       "sum_win_pct": 32.83,
-      "sum_loss_pct": 6.71,
-      "edge": 1.0
+      "sum_loss_pct": 13.629999999999999,
+      "edge": 0.8
     },
     "strong_bearish_marubozu": {
       "wins": 6,
@@ -448,10 +448,10 @@
     },
     "adx_strong_trend_down": {
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "sum_win_pct": 45.16,
-      "sum_loss_pct": 16.21,
-      "edge": 0.804
+      "sum_loss_pct": 23.130000000000003,
+      "edge": 0.565
     },
     "oversold_macd_reversal": {
       "wins": 0,
@@ -490,10 +490,10 @@
     },
     "near_52w_low": {
       "wins": 1,
-      "losses": 2,
+      "losses": 3,
       "sum_win_pct": 2.15,
-      "sum_loss_pct": 10.4,
-      "edge": 0.0
+      "sum_loss_pct": 17.32,
+      "edge": -1.0
     },
     "bearish_harami": {
       "wins": 1,
@@ -839,6 +839,14 @@
       "loss_pct": 3.41,
       "causes": [
         "weak_pattern:doji"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "HOMEFIRST",
+      "loss_pct": 6.92,
+      "causes": [
+        "weak_pattern:pivot_point_test"
       ]
     }
   ]

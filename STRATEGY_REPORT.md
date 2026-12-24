@@ -1,5 +1,5 @@
 # NSE AI Trader — Strategy Report
-> Updated: 2026-12-23 &nbsp;|&nbsp; Day 76 &nbsp;|&nbsp; Phase: paper_trading
+> Updated: 2026-12-24 &nbsp;|&nbsp; Day 76 &nbsp;|&nbsp; Phase: paper_trading
 
 ---
 
@@ -7,12 +7,12 @@
 
 | Metric | Value |
 |--------|-------|
-| Trades | 10 (8 wins / 2 losses) |
-| Win Rate | 80.0% |
-| Total P&L | ₹+892 |
+| Trades | 11 (8 wins / 3 losses) |
+| Win Rate | 72.7% |
+| Total P&L | ₹+583 |
 | Avg Win | ₹+168 |
-| Avg Loss | ₹-225 |
-| Expectancy / trade | ₹+89 |
+| Avg Loss | ₹-253 |
+| Expectancy / trade | ₹+53 |
 
 ---
 

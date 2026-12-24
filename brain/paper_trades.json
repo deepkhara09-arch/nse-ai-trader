@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 382.05,
-      "unrealized_pnl": 84.6,
+      "current_price": 381.6,
+      "unrealized_pnl": 90.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -96,8 +96,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 18% vs stop 33% \u2192 35% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 215.14,
-      "unrealized_pnl": 96.48,
+      "current_price": 215.66,
+      "unrealized_pnl": 90.24,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -162,8 +162,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 32% vs stop 47% \u2192 40% win when it resolves, expected -0.1% [unfavourable]"
       ],
-      "current_price": 2285.2,
-      "unrealized_pnl": -39.4,
+      "current_price": 2291.0,
+      "unrealized_pnl": -51.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -227,8 +227,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 31% vs stop 49% \u2192 39% win when it resolves, expected -0.5% [unfavourable]"
       ],
-      "current_price": 414.6,
-      "unrealized_pnl": -155.1,
+      "current_price": 413.0,
+      "unrealized_pnl": -137.5,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -1030,7 +1030,8 @@
       "costs": 13.87,
       "pnl_pct": -6.92,
       "won": false,
-      "open_days": 2
+      "open_days": 2,
+      "forensic_done": true
     }
   ],
   "daily_snapshots": [
@@ -1159,16 +1160,23 @@
       "capital": 79648.86,
       "open_positions": 5,
       "daily_pnl": 0.0
+    },
+    {
+      "date": "2026-12-24",
+      "portfolio_value": 100090.94,
+      "capital": 83815.34,
+      "open_positions": 4,
+      "daily_pnl": -309.52
     }
   ],
   "daily_pnl_today": -309.52147499999995,
-  "last_snapshot_date": "2026-12-23",
+  "last_snapshot_date": "2026-12-24",
   "lifetime_wins": 8,
   "lifetime_losses": 3,
   "lifetime_pnl": 582.72,
   "last_pnl_reset_date": "2026-12-24",
-  "max_drawdown_pct": 0.4,
-  "current_drawdown_pct": 0.4,
+  "max_drawdown_pct": 0.66,
+  "current_drawdown_pct": 0.66,
   "portfolio_peak": 100753.1,
-  "sessions_since_peak": 16
+  "sessions_since_peak": 17
 }

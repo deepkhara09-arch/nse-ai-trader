@@ -133,9 +133,9 @@
   "macro_risk_factor": 1.0,
   "fii_dii": {
     "date": "2026-12-24",
-    "fii_net_cr": 14.33,
-    "dii_net_cr": 160.5,
-    "combined_net_cr": 174.83,
+    "fii_net_cr": -1855.15,
+    "dii_net_cr": 2211.2,
+    "combined_net_cr": 356.05,
     "signal": "neutral",
     "ok": true,
     "error": "",
@@ -316,18 +316,18 @@
       },
       {
         "date": "2026-12-24",
-        "fii": 14.33,
-        "dii": 160.5,
-        "combined": 174.83
+        "fii": -1855.15,
+        "dii": 2211.2,
+        "combined": 356.05
       }
     ]
   },
   "pcr": {
     "date": "2026-12-24",
-    "pcr": 0.648,
+    "pcr": 0.643,
     "reading": "bearish_bias",
-    "total_pe_oi": 2549241,
-    "total_ce_oi": 3934367,
+    "total_pe_oi": 2500655,
+    "total_ce_oi": 3888438,
     "spot": 25280.4,
     "max_pain": 25400.0,
     "max_pain_dist_pct": -0.47,

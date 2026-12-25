@@ -1,26 +1,6 @@
 [
   {
     "date": "2026-06-22",
-    "triggered_at": "2026-06-22 19:08 IST",
-    "session": "test",
-    "phase": "exploration",
-    "day": 1,
-    "stats": {
-      "total": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0,
-      "total_pnl": 0.0,
-      "avg_win": 0.0,
-      "avg_loss": 0.0,
-      "expectancy": 0.0
-    },
-    "open": 0,
-    "recs": 0,
-    "summary": "Test dry-run \u2014 dashboard rebuilt, no trading, day unchanged."
-  },
-  {
-    "date": "2026-06-22",
     "triggered_at": "2026-06-22 20:40 IST",
     "session": "preclose",
     "phase": "exploration",
@@ -14998,5 +14978,25 @@
     "open": 4,
     "recs": 0,
     "summary": "Morning \u2014 NSE closed (NSE holiday); dashboard refreshed, no trading, day unchanged."
+  },
+  {
+    "date": "2026-12-25",
+    "triggered_at": "2026-12-25 11:46 IST",
+    "session": "midday",
+    "phase": "paper_trading",
+    "day": 77,
+    "stats": {
+      "total": 11,
+      "wins": 8,
+      "losses": 3,
+      "win_rate": 0.727,
+      "total_pnl": 582.72,
+      "avg_win": 167.9,
+      "avg_loss": -253.49,
+      "expectancy": 52.97
+    },
+    "open": 4,
+    "recs": 0,
+    "summary": "Midday \u2014 NSE closed (NSE holiday); dashboard refreshed, no trading, day unchanged."
   }
 ]

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25280.4,
@@ -40,6 +40,22 @@
       "trend_5d": "sideways",
       "trend_20d": "strong_up",
       "ath_pct_60d": -4.34
+    },
+    "Bank": {
+      "symbol": "BANKBEES.NS",
+      "value": 651.82,
+      "day_change_pct": 0.08,
+      "trend_5d": "sideways",
+      "trend_20d": "down",
+      "ath_pct_60d": -3.67
+    },
+    "Infra": {
+      "symbol": "INFRABEES.NS",
+      "value": 945.43,
+      "day_change_pct": -0.43,
+      "trend_5d": "down",
+      "trend_20d": "strong_down",
+      "ath_pct_60d": -6.23
     }
   },
   "market_mood": "neutral",
@@ -51,9 +67,9 @@
   "market_regime": "normal",
   "sector_breadth": 0.0,
   "lagging_sectors": [
-    "IT"
+    "IT",
+    "Infra"
   ],
-  "intraday_regime": "mixed",
   "macro": {
     "date": "2026-12-25",
     "session": "midday",
@@ -112,7 +128,7 @@
   },
   "macro_risk_factor": 1.0,
   "fii_dii": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "fii_net_cr": -1855.15,
     "dii_net_cr": 2211.2,
     "combined_net_cr": 356.05,
@@ -120,12 +136,6 @@
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-11-18",
-        "fii": 4195.38,
-        "dii": 196.93,
-        "combined": 4392.31
-      },
       {
         "date": "2026-11-19",
         "fii": 5866.78,
@@ -299,11 +309,17 @@
         "fii": -1855.15,
         "dii": 2211.2,
         "combined": 356.05
+      },
+      {
+        "date": "2026-12-25",
+        "fii": -1855.15,
+        "dii": 2211.2,
+        "combined": 356.05
       }
     ]
   },
   "pcr": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "pcr": 0.643,
     "reading": "bearish_bias",
     "total_pe_oi": 2500655,

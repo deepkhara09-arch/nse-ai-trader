@@ -1,26 +1,6 @@
 [
   {
     "date": "2026-06-23",
-    "triggered_at": "2026-06-23 09:36 IST",
-    "session": "morning",
-    "phase": "exploration",
-    "day": 2,
-    "stats": {
-      "total": 0,
-      "wins": 0,
-      "losses": 0,
-      "win_rate": 0.0,
-      "total_pnl": 0.0,
-      "avg_win": 0.0,
-      "avg_loss": 0.0,
-      "expectancy": 0.0
-    },
-    "open": 0,
-    "recs": 0,
-    "summary": "Morning run \u2014 exploration day 2; 0 open position(s), 0 closed trades (0% WR); 0 live recommendation(s)."
-  },
-  {
-    "date": "2026-06-23",
     "triggered_at": "2026-06-23 12:13 IST",
     "session": "midday",
     "phase": "exploration",
@@ -14998,5 +14978,25 @@
     "open": 4,
     "recs": 0,
     "summary": "Intraday_Close \u2014 NSE closed (NSE holiday); dashboard refreshed, no trading, day unchanged."
+  },
+  {
+    "date": "2026-12-25",
+    "triggered_at": "2026-12-25 15:40 IST",
+    "session": "preclose",
+    "phase": "paper_trading",
+    "day": 77,
+    "stats": {
+      "total": 11,
+      "wins": 8,
+      "losses": 3,
+      "win_rate": 0.727,
+      "total_pnl": 582.72,
+      "avg_win": 167.9,
+      "avg_loss": -253.49,
+      "expectancy": 52.97
+    },
+    "open": 4,
+    "recs": 0,
+    "summary": "Preclose \u2014 NSE closed (NSE holiday); dashboard refreshed, no trading, day unchanged."
   }
 ]

@@ -7,16 +7,6 @@
       "patterns": "full_bearish_alignment, evening_star, inside_bar",
       "rsi": 58.0
     },
-    "queued_at": "2026-12-23T07:46:12.497124"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of full_bearish_alignment, evening_star, inside_bar mean for a swing trade on APLAPOLLO? Current RSI=58, MACD hist=+25.6082, Vol=0.2x average. Signal is SELL.",
-    "context": {
-      "ticker": "APLAPOLLO.NS",
-      "signal": "SELL",
-      "patterns": "full_bearish_alignment, evening_star, inside_bar",
-      "rsi": 58.0
-    },
     "queued_at": "2026-12-23T07:46:12.616863"
   },
   {
@@ -98,5 +88,15 @@
       "rsi": 32.7
     },
     "queued_at": "2026-12-25T07:45:44.037579"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, adx_strong_trend_down, pivot_point_test mean for a swing trade on NIACL? Current RSI=33, MACD hist=-0.0673, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "rsi_bullish_divergence, adx_strong_trend_down, pivot_point_test",
+      "rsi": 32.7
+    },
+    "queued_at": "2026-12-25T09:46:50.904096"
   }
 ]

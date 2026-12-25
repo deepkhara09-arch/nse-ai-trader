@@ -40,22 +40,6 @@
       "trend_5d": "sideways",
       "trend_20d": "strong_up",
       "ath_pct_60d": -4.34
-    },
-    "Bank": {
-      "symbol": "BANKBEES.NS",
-      "value": 651.82,
-      "day_change_pct": 0.08,
-      "trend_5d": "sideways",
-      "trend_20d": "down",
-      "ath_pct_60d": -3.67
-    },
-    "Infra": {
-      "symbol": "INFRABEES.NS",
-      "value": 945.43,
-      "day_change_pct": -0.43,
-      "trend_5d": "down",
-      "trend_20d": "strong_down",
-      "ath_pct_60d": -6.23
     }
   },
   "market_mood": "neutral",
@@ -67,8 +51,7 @@
   "market_regime": "normal",
   "sector_breadth": 0.0,
   "lagging_sectors": [
-    "IT",
-    "Infra"
+    "IT"
   ],
   "macro": {
     "date": "2026-12-25",

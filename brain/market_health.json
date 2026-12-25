@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "session": "preopen",
+  "session": "morning",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25280.4,
@@ -118,8 +118,8 @@
     "dii_net_cr": 2211.2,
     "combined_net_cr": 356.05,
     "signal": "neutral",
-    "ok": false,
-    "error": "HTTP 403",
+    "ok": true,
+    "error": "",
     "history": [
       {
         "date": "2026-11-18",
@@ -313,8 +313,8 @@
     "max_pain": 25400.0,
     "max_pain_dist_pct": -0.47,
     "oi_bias": "call_heavy_resistance",
-    "ok": false,
-    "error": "contract-info HTTP 403"
+    "ok": true,
+    "error": ""
   },
   "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
 }

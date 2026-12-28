@@ -1,45 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "rsi_bullish_divergence, full_bearish_alignment, adx_strong_trend_down",
-      "rsi": 32.2
-    },
-    "queued_at": "2026-12-28T07:46:01.592867"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on ONGC? Current RSI=37, MACD hist=-0.3846, Vol=0.6x average. Signal is SELL.",
-    "context": {
-      "ticker": "ONGC.NS",
-      "signal": "SELL",
-      "patterns": "pivot_s1_breakdown, adx_strong_trend_down",
-      "rsi": 37.1
-    },
-    "queued_at": "2026-12-28T09:45:51.731748"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_point_test, low_volume_drift, pivot_s1_breakdown mean for a swing trade on ADANIENT? Current RSI=8, MACD hist=-22.6510, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIENT.NS",
-      "signal": "SELL",
-      "patterns": "pivot_point_test, low_volume_drift, pivot_s1_breakdown",
-      "rsi": 7.8
-    },
-    "queued_at": "2026-12-28T09:45:51.773393"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, low_volume_drift, strong_bearish_marubozu mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "engulfing_bearish, low_volume_drift, strong_bearish_marubozu",
-      "rsi": 32.2
-    },
-    "queued_at": "2026-12-28T09:45:51.794778"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of pivot_point_test, low_volume_drift, pivot_s1_breakdown mean for a swing trade on ADANIENT? Current RSI=8, MACD hist=-22.6510, Vol=0.5x average. Signal is SELL.",
     "context": {
       "ticker": "ADANIENT.NS",
@@ -98,5 +58,45 @@
       "rsi": 32.2
     },
     "queued_at": "2026-12-28T10:25:41.306299"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal mean for a swing trade on ADANIGREEN? Current RSI=19, MACD hist=-8.9907, Vol=1.2x average. Signal is SELL.",
+    "context": {
+      "ticker": "ADANIGREEN.NS",
+      "signal": "SELL",
+      "patterns": "tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal",
+      "rsi": 19.4
+    },
+    "queued_at": "2026-12-28T19:24:06.033463"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of gap_down_continuation, stoch_rsi_overbought_reversal, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=31, MACD hist=-0.7165, Vol=0.5x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "gap_down_continuation, stoch_rsi_overbought_reversal, adx_strong_trend_down",
+      "rsi": 31.5
+    },
+    "queued_at": "2026-12-28T19:24:06.056205"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal mean for a swing trade on ADANIGREEN? Current RSI=19, MACD hist=-8.9907, Vol=1.2x average. Signal is SELL.",
+    "context": {
+      "ticker": "ADANIGREEN.NS",
+      "signal": "SELL",
+      "patterns": "tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal",
+      "rsi": 19.4
+    },
+    "queued_at": "2026-12-28T19:37:47.260688"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of gap_down_continuation, stoch_rsi_overbought_reversal, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=31, MACD hist=-0.7165, Vol=0.5x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "gap_down_continuation, stoch_rsi_overbought_reversal, adx_strong_trend_down",
+      "rsi": 31.5
+    },
+    "queued_at": "2026-12-28T19:37:47.283582"
   }
 ]

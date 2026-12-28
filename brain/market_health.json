@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
@@ -13,7 +13,7 @@
     "value": 12.66,
     "level": "normal",
     "percentile_30d": 0.0,
-    "avg_30d": 15.18
+    "avg_30d": 15.17
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
@@ -27,35 +27,35 @@
   "sectors": {
     "IT": {
       "symbol": "ITBEES.NS",
-      "value": 35.15,
-      "day_change_pct": -2.2,
+      "value": 35.36,
+      "day_change_pct": 0.6,
       "trend_5d": "down",
       "trend_20d": "strong_down",
-      "ath_pct_60d": -10.67
+      "ath_pct_60d": -10.14
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 32.42,
-      "day_change_pct": -0.22,
-      "trend_5d": "sideways",
+      "value": 32.38,
+      "day_change_pct": -0.12,
+      "trend_5d": "up",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -4.34
+      "ath_pct_60d": -4.46
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
-      "value": 651.82,
-      "day_change_pct": 0.08,
-      "trend_5d": "down",
-      "trend_20d": "down",
-      "ath_pct_60d": -3.67
+      "value": 655.55,
+      "day_change_pct": 0.57,
+      "trend_5d": "sideways",
+      "trend_20d": "sideways",
+      "ath_pct_60d": -3.12
     },
     "Infra": {
       "symbol": "INFRABEES.NS",
-      "value": 945.43,
-      "day_change_pct": -0.43,
+      "value": 947.4,
+      "day_change_pct": 0.21,
       "trend_5d": "down",
       "trend_20d": "strong_down",
-      "ath_pct_60d": -6.23
+      "ath_pct_60d": -6.03
     }
   },
   "market_mood": "neutral",
@@ -63,12 +63,13 @@
   "warnings": [
     "Nifty in downtrend (down) \u2014 only high-confidence BUY signals"
   ],
-  "leading_sectors": [],
+  "leading_sectors": [
+    "Pharma"
+  ],
   "market_regime": "normal",
-  "sector_breadth": 0.0,
+  "sector_breadth": 0.25,
   "lagging_sectors": [
     "IT",
-    "Bank",
     "Infra"
   ],
   "intraday_regime": "mixed",
@@ -130,7 +131,7 @@
   },
   "macro_risk_factor": 1.0,
   "fii_dii": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "fii_net_cr": 1297.94,
     "dii_net_cr": -441.85,
     "combined_net_cr": 856.09,
@@ -138,12 +139,6 @@
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-11-20",
-        "fii": 7411.41,
-        "dii": -1356.57,
-        "combined": 6054.84
-      },
       {
         "date": "2026-11-21",
         "fii": 10308.42,
@@ -317,11 +312,17 @@
         "fii": 1297.94,
         "dii": -441.85,
         "combined": 856.09
+      },
+      {
+        "date": "2026-12-29",
+        "fii": 1297.94,
+        "dii": -441.85,
+        "combined": 856.09
       }
     ]
   },
   "pcr": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "pcr": 0.931,
     "reading": "neutral",
     "total_pe_oi": 3038667,

@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 381.95,
-      "unrealized_pnl": 85.8,
+      "current_price": 381.0,
+      "unrealized_pnl": 97.2,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -96,8 +96,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 18% vs stop 33% \u2192 35% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 215.88,
-      "unrealized_pnl": 87.6,
+      "current_price": 213.35,
+      "unrealized_pnl": 117.96,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -121,7 +121,7 @@
       "t1_booked": true,
       "trailing_active": true,
       "target_extends": 1,
-      "mfe_pct": 3.84,
+      "mfe_pct": 4.56,
       "mae_pct": 2.37
     },
     {
@@ -162,8 +162,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 32% vs stop 47% \u2192 40% win when it resolves, expected -0.1% [unfavourable]"
       ],
-      "current_price": 2254.9,
-      "unrealized_pnl": 21.2,
+      "current_price": 2270.0,
+      "unrealized_pnl": -9.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -183,8 +183,8 @@
       "view_hist": [
         0,
         0,
-        0,
-        1
+        1,
+        0
       ]
     },
     {
@@ -227,8 +227,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 31% vs stop 49% \u2192 39% win when it resolves, expected -0.5% [unfavourable]"
       ],
-      "current_price": 406.35,
-      "unrealized_pnl": -64.35,
+      "current_price": 410.55,
+      "unrealized_pnl": -110.55,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -288,8 +288,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 40% vs stop 48% \u2192 46% win when it resolves, expected -0.8% [coin-flip]"
       ],
-      "current_price": 135.03,
-      "unrealized_pnl": 0.0,
+      "current_price": 135.16,
+      "unrealized_pnl": -5.2,
       "max_held_days": 40,
       "vol_regime_pct": 0.12,
       "entry_market": {
@@ -303,7 +303,12 @@
         "mtf_alignment": "aligned",
         "opposing_ratio": 0.3,
         "hist_long_trend": "strong_downtrend"
-      }
+      },
+      "mfe_pct": 0.42,
+      "mae_pct": -1.46,
+      "view_hist": [
+        1
+      ]
     }
   ],
   "closed_trades": [

@@ -1,65 +1,5 @@
 [
   {
-    "timestamp": "2026-08-24T10:11:10.030340",
-    "date": "2026-08-24",
-    "ticker": "UNIONBANK.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 49.3,
-    "entry": 182.63,
-    "stop_loss": 175.82,
-    "target": 196.25,
-    "reason": "paper preclose",
-    "patterns": [
-      "macd_bearish_crossover",
-      "pivot_s1_breakdown",
-      "adx_strong_trend_up",
-      "full_bullish_alignment"
-    ]
-  },
-  {
-    "timestamp": "2026-08-24T10:11:10.031090",
-    "date": "2026-08-24",
-    "ticker": "ABCAPITAL.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 70.2,
-    "entry": 413.0,
-    "stop_loss": 399.22,
-    "target": 440.56,
-    "reason": "paper preclose",
-    "patterns": [
-      "supertrend_bullish",
-      "rsi_bearish_divergence",
-      "full_bullish_alignment",
-      "stoch_rsi_oversold_reversal",
-      "adx_ranging_market"
-    ]
-  },
-  {
-    "timestamp": "2026-08-24T10:11:10.031832",
-    "date": "2026-08-24",
-    "ticker": "PIDILITIND.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 1652.1,
-    "stop_loss": 1606.98,
-    "target": 1742.34,
-    "reason": "paper preclose",
-    "patterns": [
-      "supertrend_bullish",
-      "pivot_point_test",
-      "doji",
-      "pivot_s1_bounce",
-      "full_bullish_alignment",
-      "stoch_rsi_oversold_reversal"
-    ]
-  },
-  {
     "timestamp": "2026-08-24T10:11:10.032808",
     "date": "2026-08-24",
     "ticker": "CIPLA.NS",
@@ -21326,6 +21266,69 @@
       "adx_strong_trend_down",
       "spinning_top",
       "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T06:16:35.781838",
+    "date": "2026-12-28",
+    "ticker": "ONGC.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 64.1,
+    "entry": 213.35,
+    "stop_loss": 220.74,
+    "target": 203.01,
+    "reason": "paper midday",
+    "patterns": [
+      "tweezer_top",
+      "pivot_s1_breakdown",
+      "full_bearish_alignment",
+      "near_52w_low",
+      "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T06:16:35.816344",
+    "date": "2026-12-28",
+    "ticker": "NIACL.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 79.7,
+    "entry": 135.16,
+    "stop_loss": 145.49,
+    "target": 120.7,
+    "reason": "paper midday",
+    "patterns": [
+      "engulfing_bearish",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down",
+      "full_bearish_alignment",
+      "rsi_bullish_divergence",
+      "low_volume_drift",
+      "strong_bearish_marubozu"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T06:16:35.842622",
+    "date": "2026-12-28",
+    "ticker": "ANANTRAJ.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 60.8,
+    "entry": 410.55,
+    "stop_loss": 451.18,
+    "target": 353.68,
+    "reason": "paper midday",
+    "patterns": [
+      "pivot_point_test",
+      "inside_bar",
+      "stoch_rsi_overbought_reversal",
+      "bearish_harami",
+      "full_bearish_alignment",
+      "adx_strong_trend_down"
     ]
   }
 ]

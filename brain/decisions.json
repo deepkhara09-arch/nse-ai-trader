@@ -1,47 +1,5 @@
 [
   {
-    "timestamp": "2026-08-24T10:11:10.037559",
-    "date": "2026-08-24",
-    "ticker": "SHRIRAMFIN.NS",
-    "session": "preclose",
-    "action": "SELL",
-    "signal": "SELL",
-    "confidence": 38.8,
-    "entry": 1115.2,
-    "stop_loss": 1151.09,
-    "target": 1043.41,
-    "reason": "paper preclose",
-    "patterns": [
-      "strong_bearish_marubozu",
-      "engulfing_bearish",
-      "rsi_bearish_divergence",
-      "pivot_s1_breakdown",
-      "gap_up_reversal",
-      "full_bullish_alignment"
-    ]
-  },
-  {
-    "timestamp": "2026-08-24T10:11:10.038553",
-    "date": "2026-08-24",
-    "ticker": "ASIANPAINT.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 50.6,
-    "entry": 2629.0,
-    "stop_loss": 2559.05,
-    "target": 2768.91,
-    "reason": "paper preclose",
-    "patterns": [
-      "supertrend_bullish",
-      "pivot_point_test",
-      "rsi_bearish_divergence",
-      "stoch_rsi_oversold_reversal",
-      "adx_ranging_market",
-      "low_volume_drift"
-    ]
-  },
-  {
     "timestamp": "2026-08-24T10:11:10.039552",
     "date": "2026-08-24",
     "ticker": "HINDALCO.NS",
@@ -21330,6 +21288,49 @@
       "full_bearish_alignment",
       "adx_strong_trend_down",
       "rsi_bullish_divergence"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T10:16:24.929973",
+    "date": "2026-12-28",
+    "ticker": "ONGC.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 64.6,
+    "entry": 217.0,
+    "stop_loss": 224.39,
+    "target": 206.66,
+    "reason": "paper preclose",
+    "patterns": [
+      "tweezer_top",
+      "pivot_point_test",
+      "near_52w_low",
+      "adx_strong_trend_down",
+      "bearish_harami",
+      "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T10:16:24.970523",
+    "date": "2026-12-28",
+    "ticker": "NIACL.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 79.7,
+    "entry": 134.89,
+    "stop_loss": 145.22,
+    "target": 120.43,
+    "reason": "paper preclose",
+    "patterns": [
+      "engulfing_bearish",
+      "rsi_bullish_divergence",
+      "adx_strong_trend_down",
+      "strong_bearish_marubozu",
+      "full_bearish_alignment",
+      "pivot_s1_breakdown",
+      "low_volume_drift"
     ]
   }
 ]

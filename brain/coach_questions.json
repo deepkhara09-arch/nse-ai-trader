@@ -1,25 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of pivot_point_test, inside_bar, stoch_rsi_overbought_reversal mean for a swing trade on ANANTRAJ? Current RSI=31, MACD hist=-0.7165, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "pivot_point_test, inside_bar, stoch_rsi_overbought_reversal",
-      "rsi": 31.5
-    },
-    "queued_at": "2026-12-28T06:16:36.085671"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "rsi_bullish_divergence, full_bearish_alignment, adx_strong_trend_down",
-      "rsi": 32.2
-    },
-    "queued_at": "2026-12-28T07:46:01.421832"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
     "context": {
       "ticker": "NIACL.NS",
@@ -98,5 +78,25 @@
       "rsi": 32.2
     },
     "queued_at": "2026-12-28T09:53:05.326192"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, rsi_bullish_divergence, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "engulfing_bearish, rsi_bullish_divergence, adx_strong_trend_down",
+      "rsi": 32.2
+    },
+    "queued_at": "2026-12-28T10:16:24.970073"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, rsi_bullish_divergence, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "engulfing_bearish, rsi_bullish_divergence, adx_strong_trend_down",
+      "rsi": 32.2
+    },
+    "queued_at": "2026-12-28T10:25:41.306299"
   }
 ]

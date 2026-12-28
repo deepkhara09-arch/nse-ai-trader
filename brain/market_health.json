@@ -29,8 +29,8 @@
       "symbol": "ITBEES.NS",
       "value": 35.15,
       "day_change_pct": -2.2,
-      "trend_5d": "strong_down",
-      "trend_20d": "down",
+      "trend_5d": "down",
+      "trend_20d": "strong_down",
       "ath_pct_60d": -10.67
     },
     "Pharma": {
@@ -45,7 +45,7 @@
       "symbol": "BANKBEES.NS",
       "value": 651.82,
       "day_change_pct": 0.08,
-      "trend_5d": "sideways",
+      "trend_5d": "down",
       "trend_20d": "down",
       "ath_pct_60d": -3.67
     },
@@ -68,6 +68,7 @@
   "sector_breadth": 0.0,
   "lagging_sectors": [
     "IT",
+    "Bank",
     "Infra"
   ],
   "intraday_regime": "mixed",
@@ -321,10 +322,10 @@
   },
   "pcr": {
     "date": "2026-12-28",
-    "pcr": 0.934,
+    "pcr": 0.931,
     "reading": "neutral",
-    "total_pe_oi": 3099027,
-    "total_ce_oi": 3318899,
+    "total_pe_oi": 3038667,
+    "total_ce_oi": 3262567,
     "spot": 25390.65,
     "max_pain": 25350.0,
     "max_pain_dist_pct": 0.16,

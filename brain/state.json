@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 77,
-  "session": "afternoon",
+  "session": "intraday_close",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-24",
   "last_counted_date": "2026-12-24",
-  "cohort_last_tick_date": "2026-12-24",
-  "last_updated": "2026-12-28T07:46:01.452433",
+  "cohort_last_tick_date": "2026-12-28",
+  "last_updated": "2026-12-28T09:53:05.143123",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 52.97
   },
   "brain_notes": [
-    "[2026-09-09] Pre-open macro: risk_off (-0.35)",
     "[2026-09-09] Cohort batch #37 complete \u2014 30 candidates ready",
     "[2026-09-10] Pre-open macro: neutral (+0.12)",
     "[2026-09-10] Focus refresh \u2014 promoted: ['TITAN', 'NIACL'] | demoted: ['VBL', 'COALINDIA']",
@@ -167,50 +166,12 @@
     "[2026-12-23] Focus refresh \u2014 promoted: ['BEL'] | demoted: ['ADANIPORTS']",
     "[2026-12-24] Pre-open macro: neutral (+0.04)",
     "[2026-12-24] Cohort batch #50 complete \u2014 30 candidates ready",
-    "[2026-12-28] Pre-open macro: neutral (+0.09)"
+    "[2026-12-28] Pre-open macro: neutral (+0.09)",
+    "[2026-12-28] Cohort batch #51 complete \u2014 30 candidates ready"
   ],
   "alert_sent": false,
   "schema_version": 11,
   "background_batches": [
-    {
-      "id": 47,
-      "day": 7,
-      "start_date": "2026-11-04",
-      "ready": true,
-      "candidates": [
-        "PIDILITIND.NS",
-        "LICI.NS",
-        "TITAN.NS",
-        "GAIL.NS",
-        "ICICIBANK.NS",
-        "TECHM.NS",
-        "ABCAPITAL.NS",
-        "ASIANPAINT.NS",
-        "INDUSINDBK.NS",
-        "MARICO.NS",
-        "CHOLAFIN.NS",
-        "NYKAA.NS",
-        "AXISBANK.NS",
-        "SUNPHARMA.NS",
-        "TCS.NS",
-        "SIEMENS.NS",
-        "DABUR.NS",
-        "UNIONBANK.NS",
-        "ICICIGI.NS",
-        "HDFCAMC.NS",
-        "BHEL.NS",
-        "HINDALCO.NS",
-        "PAYTM.NS",
-        "DMART.NS",
-        "COALINDIA.NS",
-        "LT.NS",
-        "FEDERALBNK.NS",
-        "HCLTECH.NS",
-        "BAJAJFINSV.NS",
-        "GICRE.NS"
-      ],
-      "scored_date": "2026-12-17"
-    },
     {
       "id": 48,
       "day": 7,
@@ -330,37 +291,76 @@
     },
     {
       "id": 51,
-      "day": 6,
+      "day": 7,
       "start_date": "2026-12-17",
-      "ready": false,
-      "candidates": []
+      "ready": true,
+      "candidates": [
+        "HDFCAMC.NS",
+        "DABUR.NS",
+        "ICICIGI.NS",
+        "ABCAPITAL.NS",
+        "CHOLAFIN.NS",
+        "BEL.NS",
+        "CIPLA.NS",
+        "GODREJCP.NS",
+        "CANBK.NS",
+        "NYKAA.NS",
+        "ETERNAL.NS",
+        "SIEMENS.NS",
+        "HAVELLS.NS",
+        "COLPAL.NS",
+        "TITAN.NS",
+        "MARICO.NS",
+        "DMART.NS",
+        "EMAMILTD.NS",
+        "INDUSINDBK.NS",
+        "BHEL.NS",
+        "HINDALCO.NS",
+        "BANKBARODA.NS",
+        "GICRE.NS",
+        "PAYTM.NS",
+        "RECLTD.NS",
+        "HINDPETRO.NS",
+        "HDFCLIFE.NS",
+        "PIDILITIND.NS",
+        "PFC.NS",
+        "TRENT.NS"
+      ],
+      "scored_date": "2026-12-28"
     },
     {
       "id": 52,
-      "day": 5,
+      "day": 6,
       "start_date": "2026-12-18",
       "ready": false,
       "candidates": []
     },
     {
       "id": 53,
-      "day": 4,
+      "day": 5,
       "start_date": "2026-12-21",
       "ready": false,
       "candidates": []
     },
     {
       "id": 54,
-      "day": 1,
+      "day": 2,
       "start_date": "2026-12-24",
+      "ready": false,
+      "candidates": []
+    },
+    {
+      "id": 55,
+      "day": 1,
+      "start_date": "2026-12-28",
       "ready": false,
       "candidates": []
     }
   ],
   "background_cohort": {
-    "id": 50,
+    "id": 51,
     "day": 7,
-    "start_date": "2026-12-16",
+    "start_date": "2026-12-17",
     "ready": true,
     "candidates": [
       "HDFCAMC.NS",
@@ -368,21 +368,20 @@
       "ICICIGI.NS",
       "ABCAPITAL.NS",
       "CHOLAFIN.NS",
+      "BEL.NS",
+      "CIPLA.NS",
       "GODREJCP.NS",
       "CANBK.NS",
       "NYKAA.NS",
-      "ASIANPAINT.NS",
+      "ETERNAL.NS",
       "SIEMENS.NS",
-      "CIPLA.NS",
-      "PIDILITIND.NS",
       "HAVELLS.NS",
       "COLPAL.NS",
-      "ETERNAL.NS",
       "TITAN.NS",
-      "BEL.NS",
+      "MARICO.NS",
       "DMART.NS",
       "EMAMILTD.NS",
-      "MARICO.NS",
+      "INDUSINDBK.NS",
       "BHEL.NS",
       "HINDALCO.NS",
       "BANKBARODA.NS",
@@ -391,15 +390,17 @@
       "RECLTD.NS",
       "HINDPETRO.NS",
       "HDFCLIFE.NS",
+      "PIDILITIND.NS",
       "PFC.NS",
-      "ICICIBANK.NS"
+      "TRENT.NS"
     ],
-    "scored_date": "2026-12-24"
+    "scored_date": "2026-12-28"
   },
   "sessions_done": {
     "preopen": "2026-12-28",
     "morning": "2026-12-28",
     "midday": "2026-12-28",
-    "afternoon": "2026-12-28"
+    "afternoon": "2026-12-28",
+    "intraday_close": "2026-12-28"
   }
 }

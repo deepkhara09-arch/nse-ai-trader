@@ -1,69 +1,5 @@
 [
   {
-    "timestamp": "2026-08-24T10:11:10.033854",
-    "date": "2026-08-24",
-    "ticker": "NTPC.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 43.4,
-    "entry": 340.0,
-    "stop_loss": 331.01,
-    "target": 357.99,
-    "reason": "paper preclose",
-    "patterns": [
-      "supertrend_bullish",
-      "early_recovery",
-      "rsi_bearish_divergence",
-      "three_white_soldiers",
-      "stoch_rsi_oversold_reversal",
-      "full_bearish_alignment",
-      "macd_bullish_crossover"
-    ]
-  },
-  {
-    "timestamp": "2026-08-24T10:11:10.034856",
-    "date": "2026-08-24",
-    "ticker": "GAIL.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 76.5,
-    "entry": 173.05,
-    "stop_loss": 168.2,
-    "target": 182.76,
-    "reason": "paper preclose",
-    "patterns": [
-      "morning_star",
-      "supertrend_bullish",
-      "pivot_point_test",
-      "adx_ranging_market"
-    ]
-  },
-  {
-    "timestamp": "2026-08-24T10:11:10.036572",
-    "date": "2026-08-24",
-    "ticker": "SIEMENS.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 4092.0,
-    "stop_loss": 3947.66,
-    "target": 4380.69,
-    "reason": "paper preclose",
-    "patterns": [
-      "outside_bar",
-      "supertrend_bullish",
-      "adx_strong_trend_up",
-      "rsi_bearish_divergence",
-      "tweezer_bottom",
-      "full_bullish_alignment",
-      "near_52w_high",
-      "stoch_rsi_oversold_reversal"
-    ]
-  },
-  {
     "timestamp": "2026-08-24T10:11:10.037559",
     "date": "2026-08-24",
     "ticker": "SHRIRAMFIN.NS",
@@ -21330,6 +21266,70 @@
       "low_volume_drift",
       "pivot_s1_breakdown",
       "strong_bearish_marubozu"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T09:45:51.732020",
+    "date": "2026-12-28",
+    "ticker": "ONGC.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 64.1,
+    "entry": 215.78,
+    "stop_loss": 223.17,
+    "target": 205.44,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "near_52w_low",
+      "pivot_s1_breakdown",
+      "tweezer_top",
+      "full_bearish_alignment",
+      "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T09:45:51.773743",
+    "date": "2026-12-28",
+    "ticker": "ADANIENT.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 72.2,
+    "entry": 2258.4,
+    "stop_loss": 2426.85,
+    "target": 2022.58,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "pivot_point_test",
+      "low_volume_drift",
+      "pivot_s1_breakdown",
+      "three_black_crows",
+      "stoch_rsi_overbought_reversal",
+      "full_bearish_alignment",
+      "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T09:45:51.795106",
+    "date": "2026-12-28",
+    "ticker": "NIACL.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 79.7,
+    "entry": 135.12,
+    "stop_loss": 145.45,
+    "target": 120.66,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "engulfing_bearish",
+      "low_volume_drift",
+      "strong_bearish_marubozu",
+      "pivot_s1_breakdown",
+      "full_bearish_alignment",
+      "adx_strong_trend_down",
+      "rsi_bullish_divergence"
     ]
   }
 ]

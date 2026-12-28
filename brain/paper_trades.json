@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 381.4,
-      "unrealized_pnl": 92.4,
+      "current_price": 382.4,
+      "unrealized_pnl": 80.4,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -96,8 +96,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 18% vs stop 33% \u2192 35% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 214.25,
-      "unrealized_pnl": 107.16,
+      "current_price": 215.78,
+      "unrealized_pnl": 88.8,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -162,8 +162,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 32% vs stop 47% \u2192 40% win when it resolves, expected -0.1% [unfavourable]"
       ],
-      "current_price": 2269.7,
-      "unrealized_pnl": -8.4,
+      "current_price": 2258.4,
+      "unrealized_pnl": 14.2,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -181,10 +181,10 @@
       "mfe_pct": 1.11,
       "mae_pct": -2.49,
       "view_hist": [
-        0,
         1,
         0,
-        0
+        0,
+        1
       ]
     },
     {
@@ -227,8 +227,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 31% vs stop 49% \u2192 39% win when it resolves, expected -0.5% [unfavourable]"
       ],
-      "current_price": 409.5,
-      "unrealized_pnl": -99.0,
+      "current_price": 408.55,
+      "unrealized_pnl": -88.55,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -288,8 +288,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 40% vs stop 48% \u2192 46% win when it resolves, expected -0.8% [coin-flip]"
       ],
-      "current_price": 135.2,
-      "unrealized_pnl": -6.8,
+      "current_price": 135.12,
+      "unrealized_pnl": -3.6,
       "max_held_days": 40,
       "vol_regime_pct": 0.12,
       "entry_market": {
@@ -308,7 +308,8 @@
       "mae_pct": -1.46,
       "view_hist": [
         1,
-        0
+        0,
+        1
       ]
     }
   ],
@@ -1226,16 +1227,23 @@
       "capital": 83815.34,
       "open_positions": 4,
       "daily_pnl": -309.52
+    },
+    {
+      "date": "2026-12-28",
+      "portfolio_value": 100190.45,
+      "capital": 78414.14,
+      "open_positions": 5,
+      "daily_pnl": 0.0
     }
   ],
   "daily_pnl_today": 0.0,
-  "last_snapshot_date": "2026-12-24",
+  "last_snapshot_date": "2026-12-28",
   "lifetime_wins": 8,
   "lifetime_losses": 3,
   "lifetime_pnl": 582.72,
   "last_pnl_reset_date": "2026-12-28",
   "max_drawdown_pct": 0.66,
-  "current_drawdown_pct": 0.66,
+  "current_drawdown_pct": 0.56,
   "portfolio_peak": 100753.1,
-  "sessions_since_peak": 17
+  "sessions_since_peak": 18
 }

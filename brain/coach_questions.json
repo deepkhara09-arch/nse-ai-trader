@@ -7,16 +7,6 @@
       "patterns": "low_volume_drift, three_black_crows, full_bearish_alignment",
       "rsi": 49.4
     },
-    "queued_at": "2026-12-23T09:45:52.541335"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of low_volume_drift, three_black_crows, full_bearish_alignment mean for a swing trade on APLAPOLLO? Current RSI=49, MACD hist=+24.5715, Vol=0.2x average. Signal is SELL.",
-    "context": {
-      "ticker": "APLAPOLLO.NS",
-      "signal": "SELL",
-      "patterns": "low_volume_drift, three_black_crows, full_bearish_alignment",
-      "rsi": 49.4
-    },
     "queued_at": "2026-12-23T09:53:00.036654"
   },
   {
@@ -98,5 +88,15 @@
       "rsi": 32.7
     },
     "queued_at": "2026-12-25T10:10:49.224231"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, inside_bar, pivot_point_test mean for a swing trade on NIACL? Current RSI=33, MACD hist=-0.0673, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "rsi_bullish_divergence, inside_bar, pivot_point_test",
+      "rsi": 32.7
+    },
+    "queued_at": "2026-12-28T03:06:24.576035"
   }
 ]

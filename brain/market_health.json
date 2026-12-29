@@ -1,23 +1,78 @@
 {
   "date": "2026-12-29",
-  "session": "intraday_close",
-  "nifty": {},
+  "session": "preclose",
+  "nifty": {
+    "symbol": "^NSEI",
+    "value": 25390.65,
+    "day_change_pct": 0.44,
+    "trend_5d": "sideways",
+    "trend_20d": "down",
+    "ath_pct_60d": -2.91
+  },
   "vix": {
-    "value": 15.0,
+    "value": 12.95,
     "level": "normal",
-    "percentile_30d": 50
+    "percentile_30d": 3.0,
+    "avg_30d": 15.09
   },
   "bank_nifty": {
+    "symbol": "^NSEBANK",
+    "value": 63391.75,
+    "day_change_pct": 0.66,
+    "trend_5d": "sideways",
+    "trend_20d": "down",
+    "ath_pct_60d": -2.76,
     "diverging": false
   },
-  "sectors": {},
+  "sectors": {
+    "IT": {
+      "symbol": "ITBEES.NS",
+      "value": 35.36,
+      "day_change_pct": 0.6,
+      "trend_5d": "down",
+      "trend_20d": "strong_down",
+      "ath_pct_60d": -10.14
+    },
+    "Pharma": {
+      "symbol": "PHARMABEES.NS",
+      "value": 32.38,
+      "day_change_pct": -0.12,
+      "trend_5d": "up",
+      "trend_20d": "strong_up",
+      "ath_pct_60d": -4.46
+    },
+    "Bank": {
+      "symbol": "BANKBEES.NS",
+      "value": 655.55,
+      "day_change_pct": 0.57,
+      "trend_5d": "sideways",
+      "trend_20d": "sideways",
+      "ath_pct_60d": -3.12
+    },
+    "Infra": {
+      "symbol": "INFRABEES.NS",
+      "value": 947.4,
+      "day_change_pct": 0.21,
+      "trend_5d": "down",
+      "trend_20d": "strong_down",
+      "ath_pct_60d": -6.03
+    }
+  },
   "market_mood": "neutral",
   "trade_allowed": true,
-  "warnings": [],
-  "leading_sectors": [],
+  "warnings": [
+    "Nifty choppy intraday \u2014 wait for cleaner setups"
+  ],
+  "leading_sectors": [
+    "Pharma"
+  ],
   "market_regime": "normal",
-  "sector_breadth": 0.0,
-  "lagging_sectors": [],
+  "sector_breadth": 0.25,
+  "lagging_sectors": [
+    "IT",
+    "Infra"
+  ],
+  "intraday_regime": "choppy",
   "macro": {
     "date": "2026-12-29",
     "session": "midday",
@@ -269,13 +324,13 @@
   },
   "pcr": {
     "date": "2026-12-29",
-    "pcr": 0.931,
-    "reading": "neutral",
-    "total_pe_oi": 3038667,
-    "total_ce_oi": 3262567,
-    "spot": 25390.65,
-    "max_pain": 25350.0,
-    "max_pain_dist_pct": 0.16,
+    "pcr": 0.67,
+    "reading": "bearish_bias",
+    "total_pe_oi": 2553890,
+    "total_ce_oi": 3813766,
+    "spot": 25274.85,
+    "max_pain": 25200.0,
+    "max_pain_dist_pct": 0.3,
     "oi_bias": "balanced",
     "ok": true,
     "error": ""

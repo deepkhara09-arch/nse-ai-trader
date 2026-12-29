@@ -27,6 +27,27 @@
       "component": "data_fetch",
       "detail": "focus stocks",
       "message": "all price sources returned no data \u2014 using last-known"
+    },
+    {
+      "ts": "2026-12-29 18:27 IST",
+      "session": "preclose",
+      "component": "fii_dii",
+      "detail": "NSE FII/DII",
+      "message": "HTTP 403"
+    },
+    {
+      "ts": "2026-12-29 18:27 IST",
+      "session": "",
+      "component": "options_flow",
+      "detail": "NIFTY option chain",
+      "message": "contract-info HTTP 403"
+    },
+    {
+      "ts": "2026-12-29 18:27 IST",
+      "session": "preclose",
+      "component": "options_flow",
+      "detail": "NIFTY option chain",
+      "message": "contract-info HTTP 403"
     }
   ],
   "counts": {
@@ -39,13 +60,23 @@
       "total": 1,
       "last_seen": "2026-12-29 15:15 IST",
       "last_session": "intraday_close"
+    },
+    "fii_dii": {
+      "total": 1,
+      "last_seen": "2026-12-29 18:27 IST",
+      "last_session": "preclose"
+    },
+    "options_flow": {
+      "total": 2,
+      "last_seen": "2026-12-29 18:27 IST",
+      "last_session": "preclose"
     }
   },
   "last_run": {
     "date": "2026-12-29",
     "session": "preclose",
-    "finished_at": "2026-12-29 16:59 IST",
-    "ok": true,
-    "issue_count": 0
+    "finished_at": "2026-12-29 18:27 IST",
+    "ok": false,
+    "issue_count": 3
   }
 }

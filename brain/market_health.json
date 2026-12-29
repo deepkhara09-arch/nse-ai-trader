@@ -40,22 +40,6 @@
       "trend_5d": "up",
       "trend_20d": "strong_up",
       "ath_pct_60d": -4.46
-    },
-    "Bank": {
-      "symbol": "BANKBEES.NS",
-      "value": 655.55,
-      "day_change_pct": 0.57,
-      "trend_5d": "sideways",
-      "trend_20d": "sideways",
-      "ath_pct_60d": -3.12
-    },
-    "Infra": {
-      "symbol": "INFRABEES.NS",
-      "value": 947.4,
-      "day_change_pct": 0.21,
-      "trend_5d": "down",
-      "trend_20d": "strong_down",
-      "ath_pct_60d": -6.03
     }
   },
   "market_mood": "neutral",
@@ -67,10 +51,9 @@
     "Pharma"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.25,
+  "sector_breadth": 0.5,
   "lagging_sectors": [
-    "IT",
-    "Infra"
+    "IT"
   ],
   "intraday_regime": "choppy",
   "macro": {
@@ -137,8 +120,8 @@
     "dii_net_cr": -441.85,
     "combined_net_cr": 856.09,
     "signal": "inflow",
-    "ok": true,
-    "error": "",
+    "ok": false,
+    "error": "HTTP 403",
     "history": [
       {
         "date": "2026-11-21",
@@ -332,7 +315,7 @@
     "max_pain": 25200.0,
     "max_pain_dist_pct": 0.3,
     "oi_bias": "balanced",
-    "ok": true,
-    "error": ""
+    "ok": false,
+    "error": "contract-info HTTP 403"
   }
 }

@@ -116,12 +116,12 @@
   "macro_risk_factor": 1.0,
   "fii_dii": {
     "date": "2026-12-29",
-    "fii_net_cr": 1297.94,
-    "dii_net_cr": -441.85,
-    "combined_net_cr": 856.09,
-    "signal": "inflow",
-    "ok": false,
-    "error": "HTTP 403",
+    "fii_net_cr": 4731.02,
+    "dii_net_cr": -2094.09,
+    "combined_net_cr": 2636.93,
+    "signal": "strong_inflow",
+    "ok": true,
+    "error": "",
     "history": [
       {
         "date": "2026-11-21",
@@ -299,23 +299,24 @@
       },
       {
         "date": "2026-12-29",
-        "fii": 1297.94,
-        "dii": -441.85,
-        "combined": 856.09
+        "fii": 4731.02,
+        "dii": -2094.09,
+        "combined": 2636.93
       }
     ]
   },
+  "flow_tailwind": true,
   "pcr": {
     "date": "2026-12-29",
-    "pcr": 0.67,
+    "pcr": 0.682,
     "reading": "bearish_bias",
-    "total_pe_oi": 2553890,
-    "total_ce_oi": 3813766,
+    "total_pe_oi": 2480224,
+    "total_ce_oi": 3634226,
     "spot": 25274.85,
     "max_pain": 25200.0,
     "max_pain_dist_pct": 0.3,
     "oi_bias": "balanced",
-    "ok": false,
-    "error": "contract-info HTTP 403"
+    "ok": true,
+    "error": ""
   }
 }

@@ -1,49 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T04:05:51.670908",
-    "date": "2026-08-25",
-    "ticker": "PIDILITIND.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 72.4,
-    "entry": 1652.9,
-    "stop_loss": 1611.53,
-    "target": 1735.64,
-    "reason": "paper morning",
-    "patterns": [
-      "bb_midline_support",
-      "full_bullish_alignment",
-      "adx_ranging_market",
-      "pivot_point_test",
-      "supertrend_bullish"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T04:05:51.673378",
-    "date": "2026-08-25",
-    "ticker": "SIEMENS.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 76.4,
-    "entry": 4087.6,
-    "stop_loss": 3938.85,
-    "target": 4385.09,
-    "reason": "paper morning",
-    "patterns": [
-      "full_bullish_alignment",
-      "volume_breakout_bullish",
-      "adx_strong_trend_up",
-      "pivot_r2_breakout",
-      "near_52w_high",
-      "strong_bullish_marubozu",
-      "pivot_r1_breakout",
-      "supertrend_bullish",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T04:05:51.675820",
     "date": "2026-08-25",
     "ticker": "HINDALCO.NS",
@@ -20423,7 +20379,9 @@
       "supertrend_bullish",
       "full_bearish_alignment",
       "adx_strong_trend_down"
-    ]
+    ],
+    "dry_evaluated": true,
+    "dry_outcome": "win"
   },
   {
     "timestamp": "2026-12-22T04:05:56.100084",
@@ -21315,6 +21273,48 @@
       "near_52w_low",
       "low_volume_drift",
       "pivot_s1_breakdown"
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T09:45:43.350626",
+    "date": "2026-12-30",
+    "ticker": "NIACL.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 77.8,
+    "entry": 129.4,
+    "stop_loss": 138.67,
+    "target": 116.42,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "bb_lower_bounce",
+      "low_volume_drift",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down",
+      "three_black_crows",
+      "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T09:45:43.370127",
+    "date": "2026-12-30",
+    "ticker": "ANANTRAJ.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.6,
+    "entry": 387.05,
+    "stop_loss": 424.4,
+    "target": 334.76,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "near_52w_low",
+      "low_volume_drift",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down",
+      "three_black_crows",
+      "full_bearish_alignment"
     ]
   }
 ]

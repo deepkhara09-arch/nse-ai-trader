@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25274.85,
@@ -61,7 +61,8 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.28) \u2014 Overall macro mood is risk-off (-0.28). US Dow -0.1% overnight. Crude -1.2%. USD/INR +0.1%. Notable: Geopolitical confli"
+    "Global macro risk-off (-0.28) \u2014 Overall macro mood is risk-off (-0.28). US Dow -0.1% overnight. Crude -1.2%. USD/INR +0.1%. Notable: Geopolitical confli",
+    "PCR low (0.53) \u2014 market complacent, caution"
   ],
   "leading_sectors": [],
   "market_regime": "normal",
@@ -321,15 +322,16 @@
   "flow_tailwind": true,
   "pcr": {
     "date": "2026-12-30",
-    "pcr": 0.682,
-    "reading": "bearish_bias",
-    "total_pe_oi": 2480224,
-    "total_ce_oi": 3634226,
-    "spot": 25274.85,
-    "max_pain": 25200.0,
-    "max_pain_dist_pct": 0.3,
-    "oi_bias": "balanced",
+    "pcr": 0.528,
+    "reading": "complacent_caution",
+    "total_pe_oi": 1564857,
+    "total_ce_oi": 2962836,
+    "spot": 25078.65,
+    "max_pain": 25250.0,
+    "max_pain_dist_pct": -0.68,
+    "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""
-  }
+  },
+  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
 }

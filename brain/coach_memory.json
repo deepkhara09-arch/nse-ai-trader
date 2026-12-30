@@ -1,15 +1,65 @@
 {
-  "lessons": {},
+  "lessons": {
+    "ANANTRAJ.NS::oversold_low_volume_bearish_exhaustion": [
+      {
+        "date": "2026-12-30",
+        "ticker": "ANANTRAJ.NS",
+        "setup_key": "oversold_low_volume_bearish_exhaustion",
+        "what_happened": "This setup reflects a strong technical downtrend, but fresh swing shorting here carries an extreme risk of an exhaustion trap. The critical red flag is volume at just 0.3x average alongside an oversold RSI (25.2), indicating a lack of aggressive institutional (FII/DII) selling and fading momentum despite the textbook Three Black Crows. For midcap NSE real estate stocks like ANANTRAJ, shorting deeply oversold levels on thin liquidity exposes trades to violent mean-reversion squeezes or liquidity traps near NSE daily circuit limits. The tool should wait for a relief pullback toward moving averages with volume expansion before confirming fresh short entries.",
+        "what_to_watch": "Never initiate fresh swing shorts on three black crows when RSI is below 30 and volume is severely contracted (<0.5x).",
+        "confidence": "medium",
+        "applies_to": "ticker",
+        "source": "qa",
+        "original_question": "In Indian NSE markets, what does the combination of three_black_crows, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL."
+      }
+    ],
+    "NIACL.NS::oversold_low_vol_breakdown_exhaustion": [
+      {
+        "date": "2026-12-30",
+        "ticker": "NIACL.NS",
+        "setup_key": "oversold_low_vol_breakdown_exhaustion",
+        "what_happened": "This setup shows a low-conviction drift rather than an institutional dump; breaking S1 on 0.4x volume with an RSI of 21 suggests seller exhaustion, conflicting with the bb_lower_bounce trigger.\nIn Indian markets, a SELL signal into severe oversold territory without delivery volume expansion frequently triggers a sharp mean-reversion bear trap.\nNext time, require volume confirmation (>1.2x) on breakdown and filter out SELL signals when daily RSI is below 25.\nCaveat: NIACL is a PSU cash-market stock not in the F&O segment, meaning swing shorting is impossible (intraday MIS only), and its daily price bands (circuit limits) create high squeeze risks on sudden DII value buying.",
+        "what_to_watch": "Never short low-volume breakdowns when RSI is sub-25 on non-F&O cash stocks due to high mean-reversion and circuit squeeze risks.",
+        "confidence": "medium",
+        "applies_to": "ticker",
+        "source": "qa",
+        "original_question": "In Indian NSE markets, what does the combination of bb_lower_bounce, low_volume_drift, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL."
+      }
+    ]
+  },
   "structural_suggestions": [],
-  "session_count": 61,
-  "last_run": "2026-12-29",
+  "session_count": 62,
+  "last_run": "2026-12-30",
   "suggestions_date": "2026-07-22",
-  "recent_lessons": [],
+  "recent_lessons": [
+    {
+      "date": "2026-12-30",
+      "ticker": "ANANTRAJ.NS",
+      "setup_key": "oversold_low_volume_bearish_exhaustion",
+      "what_happened": "This setup reflects a strong technical downtrend, but fresh swing shorting here carries an extreme risk of an exhaustion trap. The critical red flag is volume at just 0.3x average alongside an oversold RSI (25.2), indicating a lack of aggressive institutional (FII/DII) selling and fading momentum despite the textbook Three Black Crows. For midcap NSE real estate stocks like ANANTRAJ, shorting deeply oversold levels on thin liquidity exposes trades to violent mean-reversion squeezes or liquidity traps near NSE daily circuit limits. The tool should wait for a relief pullback toward moving averages with volume expansion before confirming fresh short entries.",
+      "what_to_watch": "Never initiate fresh swing shorts on three black crows when RSI is below 30 and volume is severely contracted (<0.5x).",
+      "confidence": "medium",
+      "applies_to": "ticker",
+      "source": "qa",
+      "original_question": "In Indian NSE markets, what does the combination of three_black_crows, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL."
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "NIACL.NS",
+      "setup_key": "oversold_low_vol_breakdown_exhaustion",
+      "what_happened": "This setup shows a low-conviction drift rather than an institutional dump; breaking S1 on 0.4x volume with an RSI of 21 suggests seller exhaustion, conflicting with the bb_lower_bounce trigger.\nIn Indian markets, a SELL signal into severe oversold territory without delivery volume expansion frequently triggers a sharp mean-reversion bear trap.\nNext time, require volume confirmation (>1.2x) on breakdown and filter out SELL signals when daily RSI is below 25.\nCaveat: NIACL is a PSU cash-market stock not in the F&O segment, meaning swing shorting is impossible (intraday MIS only), and its daily price bands (circuit limits) create high squeeze risks on sudden DII value buying.",
+      "what_to_watch": "Never short low-volume breakdowns when RSI is sub-25 on non-F&O cash stocks due to high mean-reversion and circuit squeeze risks.",
+      "confidence": "medium",
+      "applies_to": "ticker",
+      "source": "qa",
+      "original_question": "In Indian NSE markets, what does the combination of bb_lower_bounce, low_volume_drift, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL."
+    }
+  ],
   "gemini_status": {
     "key_present": true,
     "quota_limited": false,
-    "last_ok": "2026-12-22",
-    "last_error": "The read operation timed out",
-    "checked": "2026-12-29"
+    "last_ok": "2026-12-30",
+    "last_error": "",
+    "checked": "2026-12-30"
   }
 }

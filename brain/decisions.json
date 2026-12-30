@@ -1,48 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T04:05:51.675820",
-    "date": "2026-08-25",
-    "ticker": "HINDALCO.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 1050.95,
-    "stop_loss": 1009.85,
-    "target": 1133.15,
-    "reason": "paper morning",
-    "patterns": [
-      "macd_bullish_crossover",
-      "full_bullish_alignment",
-      "morning_star",
-      "adx_strong_trend_up",
-      "supertrend_bullish",
-      "stoch_rsi_oversold_reversal",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T04:05:51.676793",
-    "date": "2026-08-25",
-    "ticker": "GRASIM.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 65.4,
-    "entry": 3273.7,
-    "stop_loss": 3140.47,
-    "target": 3540.17,
-    "reason": "paper morning",
-    "patterns": [
-      "momentum_continuation",
-      "full_bullish_alignment",
-      "adx_strong_trend_up",
-      "pivot_point_test",
-      "pivot_s1_breakdown",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T04:05:51.678470",
     "date": "2026-08-25",
     "ticker": "LT.NS",
@@ -21314,6 +21271,48 @@
       "pivot_s1_breakdown",
       "adx_strong_trend_down",
       "three_black_crows",
+      "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T10:11:20.847809",
+    "date": "2026-12-30",
+    "ticker": "NIACL.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 77.8,
+    "entry": 129.94,
+    "stop_loss": 139.21,
+    "target": 116.96,
+    "reason": "paper preclose",
+    "patterns": [
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "three_black_crows",
+      "low_volume_drift",
+      "full_bearish_alignment",
+      "bb_lower_bounce"
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T10:11:20.871105",
+    "date": "2026-12-30",
+    "ticker": "ANANTRAJ.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.6,
+    "entry": 389.3,
+    "stop_loss": 426.65,
+    "target": 337.01,
+    "reason": "paper preclose",
+    "patterns": [
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "three_black_crows",
+      "low_volume_drift",
+      "near_52w_low",
       "full_bearish_alignment"
     ]
   }

@@ -1,33 +1,6 @@
 {
   "calls": [
     {
-      "date": "2026-07-14",
-      "ticker": "AXISBANK.NS",
-      "direction": 1,
-      "score": 0.213,
-      "price_at_call": 1317.6,
-      "evaluated": true,
-      "outcome": "flat"
-    },
-    {
-      "date": "2026-07-15",
-      "ticker": "MARICO.NS",
-      "direction": 1,
-      "score": 0.346,
-      "price_at_call": 842.15,
-      "evaluated": true,
-      "outcome": "right"
-    },
-    {
-      "date": "2026-07-15",
-      "ticker": "RECLTD.NS",
-      "direction": -1,
-      "score": -0.352,
-      "price_at_call": 351.6,
-      "evaluated": true,
-      "outcome": "wrong"
-    },
-    {
       "date": "2026-07-15",
       "ticker": "FEDERALBNK.NS",
       "direction": 1,
@@ -4497,6 +4470,33 @@
       "direction": 1,
       "score": 0.257,
       "price_at_call": 338.45,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "PIDILITIND.NS",
+      "direction": 1,
+      "score": 0.265,
+      "price_at_call": 1577.0,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "BEL.NS",
+      "direction": 1,
+      "score": 0.34,
+      "price_at_call": 401.2,
+      "evaluated": false,
+      "outcome": ""
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "HDFCAMC.NS",
+      "direction": 1,
+      "score": 0.213,
+      "price_at_call": 2639.0,
       "evaluated": false,
       "outcome": ""
     }

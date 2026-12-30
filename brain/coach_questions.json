@@ -1,65 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on ONGC? Current RSI=37, MACD hist=-0.3846, Vol=0.6x average. Signal is SELL.",
-    "context": {
-      "ticker": "ONGC.NS",
-      "signal": "SELL",
-      "patterns": "pivot_s1_breakdown, adx_strong_trend_down",
-      "rsi": 37.1
-    },
-    "queued_at": "2026-12-28T09:53:05.279230"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, low_volume_drift, strong_bearish_marubozu mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "engulfing_bearish, low_volume_drift, strong_bearish_marubozu",
-      "rsi": 32.2
-    },
-    "queued_at": "2026-12-28T09:53:05.326192"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, rsi_bullish_divergence, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "engulfing_bearish, rsi_bullish_divergence, adx_strong_trend_down",
-      "rsi": 32.2
-    },
-    "queued_at": "2026-12-28T10:16:24.970073"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of engulfing_bearish, rsi_bullish_divergence, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=32, MACD hist=-0.0950, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "engulfing_bearish, rsi_bullish_divergence, adx_strong_trend_down",
-      "rsi": 32.2
-    },
-    "queued_at": "2026-12-28T10:25:41.306299"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal mean for a swing trade on ADANIGREEN? Current RSI=19, MACD hist=-8.9907, Vol=1.2x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIGREEN.NS",
-      "signal": "SELL",
-      "patterns": "tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal",
-      "rsi": 19.4
-    },
-    "queued_at": "2026-12-28T19:24:06.033463"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of gap_down_continuation, stoch_rsi_overbought_reversal, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=31, MACD hist=-0.7165, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "gap_down_continuation, stoch_rsi_overbought_reversal, adx_strong_trend_down",
-      "rsi": 31.5
-    },
-    "queued_at": "2026-12-28T19:24:06.056205"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal mean for a swing trade on ADANIGREEN? Current RSI=19, MACD hist=-8.9907, Vol=1.2x average. Signal is SELL.",
     "context": {
       "ticker": "ADANIGREEN.NS",
@@ -98,5 +38,65 @@
       "rsi": 7.2
     },
     "queued_at": "2026-12-30T03:06:03.215464"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T04:05:59.309542"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T04:05:59.340572"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T04:05:59.371125"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T04:05:59.391424"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T04:05:59.557575"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T04:05:59.589095"
   }
 ]

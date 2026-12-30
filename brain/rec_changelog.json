@@ -1,16 +1,6 @@
 [
   {
     "type": "updated",
-    "ticker": "MARICO.NS",
-    "nse_code": "MARICO",
-    "signal": "BUY",
-    "date": "2026-07-29",
-    "ts": "2026-07-29T03:05:49.564665",
-    "detail": "Rank \u25bc1 (#9 \u2192 #10)",
-    "confidence": 69.3
-  },
-  {
-    "type": "updated",
     "ticker": "LICI.NS",
     "nse_code": "LICI",
     "signal": "BUY",
@@ -5998,5 +5988,15 @@
     "ts": "2026-12-30T03:06:33.266042",
     "detail": "New SELL recommendation \u2014 confidence 65/100",
     "confidence": 65.2
+  },
+  {
+    "type": "removed",
+    "ticker": "COALINDIA.NS",
+    "nse_code": "COALINDIA",
+    "signal": "SELL",
+    "date": "2026-12-30",
+    "ts": "2026-12-30T04:05:59.589835",
+    "detail": "Dropped \u2014 no longer meets threshold (was 65/100)",
+    "confidence": 0
   }
 ]

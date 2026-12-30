@@ -1,65 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal mean for a swing trade on ADANIGREEN? Current RSI=19, MACD hist=-8.9907, Vol=1.2x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIGREEN.NS",
-      "signal": "SELL",
-      "patterns": "tweezer_top, pivot_point_test, stoch_rsi_overbought_reversal",
-      "rsi": 19.4
-    },
-    "queued_at": "2026-12-28T19:37:47.260688"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of gap_down_continuation, stoch_rsi_overbought_reversal, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=31, MACD hist=-0.7165, Vol=0.5x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "gap_down_continuation, stoch_rsi_overbought_reversal, adx_strong_trend_down",
-      "rsi": 31.5
-    },
-    "queued_at": "2026-12-28T19:37:47.283582"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of doji, engulfing_bearish, tweezer_top mean for a swing trade on COALINDIA? Current RSI=41, MACD hist=-0.0865, Vol=0.8x average. Signal is SELL.",
-    "context": {
-      "ticker": "COALINDIA.NS",
-      "signal": "SELL",
-      "patterns": "doji, engulfing_bearish, tweezer_top",
-      "rsi": 41.5
-    },
-    "queued_at": "2026-12-30T03:06:03.184744"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down, engulfing_bearish mean for a swing trade on ADANIENT? Current RSI=7, MACD hist=-19.7684, Vol=0.2x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIENT.NS",
-      "signal": "SELL",
-      "patterns": "pivot_s1_breakdown, adx_strong_trend_down, engulfing_bearish",
-      "rsi": 7.2
-    },
-    "queued_at": "2026-12-30T03:06:03.215464"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown",
-      "rsi": 21.4
-    },
-    "queued_at": "2026-12-30T04:05:59.309542"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment",
-      "rsi": 25.2
-    },
-    "queued_at": "2026-12-30T04:05:59.340572"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
     "context": {
       "ticker": "ANANTRAJ.NS",
@@ -98,5 +38,65 @@
       "rsi": 25.2
     },
     "queued_at": "2026-12-30T04:05:59.589095"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "bb_lower_bounce, pivot_s1_breakdown, adx_strong_trend_down",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T06:16:06.904792"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "pivot_s1_breakdown, adx_strong_trend_down, three_black_crows",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T06:16:06.923455"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "pivot_s1_breakdown, adx_strong_trend_down, three_black_crows",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T06:16:06.945309"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "bb_lower_bounce, pivot_s1_breakdown, adx_strong_trend_down",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T06:16:06.959683"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "bb_lower_bounce, pivot_s1_breakdown, adx_strong_trend_down",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T06:16:07.093502"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "pivot_s1_breakdown, adx_strong_trend_down, three_black_crows",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T06:16:07.111990"
   }
 ]

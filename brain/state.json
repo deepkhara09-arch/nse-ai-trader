@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 79,
-  "session": "intraday_close",
+  "session": "preopen",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-29",
   "last_counted_date": "2026-12-29",
   "cohort_last_tick_date": "2026-12-29",
-  "last_updated": "2026-12-29T09:45:56.276741",
+  "last_updated": "2026-12-30T03:06:03.037927",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 52.97
   },
   "brain_notes": [
-    "[2026-09-10] Cohort batch #38 complete \u2014 30 candidates ready",
     "[2026-09-11] Pre-open macro: neutral (+0.09)",
     "[2026-09-11] Focus refresh \u2014 promoted: ['BANDHANBNK'] | demoted: ['LICI']",
     "[2026-09-15] Pre-open macro: neutral (-0.12)",
@@ -167,7 +166,8 @@
     "[2026-12-28] Cohort batch #51 complete \u2014 30 candidates ready",
     "[2026-12-28] Focus refresh \u2014 promoted: ['HDFCAMC'] | demoted: ['ASIANPAINT']",
     "[2026-12-29] Cohort batch #52 complete \u2014 30 candidates ready",
-    "[2026-12-29] Pre-open macro: neutral (-0.12)"
+    "[2026-12-29] Pre-open macro: neutral (-0.12)",
+    "[2026-12-30] Pre-open macro: risk_off (-0.31)"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -397,11 +397,6 @@
     "scored_date": "2026-12-29"
   },
   "sessions_done": {
-    "preclose": "2026-12-29",
-    "preopen": "2026-12-29",
-    "morning": "2026-12-29",
-    "midday": "2026-12-29",
-    "afternoon": "2026-12-29",
-    "intraday_close": "2026-12-29"
+    "preopen": "2026-12-30"
   }
 }

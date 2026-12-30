@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "session": "midday",
+  "session": "afternoon",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25274.85,
@@ -61,6 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
+    "Nifty in intraday downtrend \u2014 avoid new longs this session",
     "Global macro risk-off (-0.28) \u2014 Overall macro mood is risk-off (-0.28). US Dow -0.1% overnight. Crude -1.2%. USD/INR +0.1%. Notable: Geopolitical confli"
   ],
   "leading_sectors": [],
@@ -70,7 +71,7 @@
     "IT",
     "Infra"
   ],
-  "intraday_regime": "mixed",
+  "intraday_regime": "trending_down",
   "macro": {
     "date": "2026-12-30",
     "session": "midday",

@@ -1,49 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T04:05:51.668816",
-    "date": "2026-08-25",
-    "ticker": "UNIONBANK.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 70.0,
-    "entry": 184.18,
-    "stop_loss": 177.38,
-    "target": 197.78,
-    "reason": "paper morning",
-    "patterns": [
-      "full_bullish_alignment",
-      "adx_strong_trend_up",
-      "spinning_top",
-      "pivot_point_test",
-      "low_volume_drift",
-      "supertrend_bullish",
-      "stoch_rsi_oversold_reversal",
-      "doji"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T04:05:51.669873",
-    "date": "2026-08-25",
-    "ticker": "ABCAPITAL.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 66.4,
-    "entry": 413.85,
-    "stop_loss": 400.34,
-    "target": 440.86,
-    "reason": "paper morning",
-    "patterns": [
-      "three_white_soldiers",
-      "full_bullish_alignment",
-      "adx_ranging_market",
-      "pivot_point_test",
-      "supertrend_bullish",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T04:05:51.670908",
     "date": "2026-08-25",
     "ticker": "PIDILITIND.NS",
@@ -21317,6 +21273,48 @@
       "three_black_crows",
       "full_bearish_alignment",
       "low_volume_drift"
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T07:50:24.132867",
+    "date": "2026-12-30",
+    "ticker": "NIACL.NS",
+    "session": "afternoon",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 77.8,
+    "entry": 130.22,
+    "stop_loss": 139.49,
+    "target": 117.24,
+    "reason": "paper afternoon",
+    "patterns": [
+      "three_black_crows",
+      "full_bearish_alignment",
+      "bb_lower_bounce",
+      "adx_strong_trend_down",
+      "low_volume_drift",
+      "pivot_s1_breakdown"
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T07:50:24.156253",
+    "date": "2026-12-30",
+    "ticker": "ANANTRAJ.NS",
+    "session": "afternoon",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.6,
+    "entry": 391.4,
+    "stop_loss": 428.75,
+    "target": 339.11,
+    "reason": "paper afternoon",
+    "patterns": [
+      "three_black_crows",
+      "full_bearish_alignment",
+      "adx_strong_trend_down",
+      "near_52w_low",
+      "low_volume_drift",
+      "pivot_s1_breakdown"
     ]
   }
 ]

@@ -1,65 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment",
-      "rsi": 25.2
-    },
-    "queued_at": "2026-12-30T04:05:59.371125"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown",
-      "rsi": 21.4
-    },
-    "queued_at": "2026-12-30T04:05:59.391424"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "bb_lower_bounce, adx_strong_trend_down, pivot_s1_breakdown",
-      "rsi": 21.4
-    },
-    "queued_at": "2026-12-30T04:05:59.557575"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, full_bearish_alignment",
-      "rsi": 25.2
-    },
-    "queued_at": "2026-12-30T04:05:59.589095"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "bb_lower_bounce, pivot_s1_breakdown, adx_strong_trend_down",
-      "rsi": 21.4
-    },
-    "queued_at": "2026-12-30T06:16:06.904792"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "pivot_s1_breakdown, adx_strong_trend_down, three_black_crows",
-      "rsi": 25.2
-    },
-    "queued_at": "2026-12-30T06:16:06.923455"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
     "context": {
       "ticker": "ANANTRAJ.NS",
@@ -98,5 +38,65 @@
       "rsi": 25.2
     },
     "queued_at": "2026-12-30T06:16:07.111990"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of three_black_crows, full_bearish_alignment, bb_lower_bounce mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "three_black_crows, full_bearish_alignment, bb_lower_bounce",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T07:50:24.132439"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of three_black_crows, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "three_black_crows, full_bearish_alignment, adx_strong_trend_down",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T07:50:24.155879"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of three_black_crows, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "three_black_crows, full_bearish_alignment, adx_strong_trend_down",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T07:50:24.179462"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of three_black_crows, full_bearish_alignment, bb_lower_bounce mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "three_black_crows, full_bearish_alignment, bb_lower_bounce",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T07:50:24.195653"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of three_black_crows, full_bearish_alignment, bb_lower_bounce mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "three_black_crows, full_bearish_alignment, bb_lower_bounce",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-30T07:50:24.330180"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of three_black_crows, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "three_black_crows, full_bearish_alignment, adx_strong_trend_down",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-30T07:50:24.353295"
   }
 ]

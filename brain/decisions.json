@@ -1,114 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T09:45:49.049463",
-    "date": "2026-08-25",
-    "ticker": "UNIONBANK.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 64.2,
-    "entry": 187.0,
-    "stop_loss": 180.2,
-    "target": 200.6,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "low_volume_drift",
-      "full_bullish_alignment",
-      "adx_strong_trend_up",
-      "stoch_rsi_oversold_reversal",
-      "supertrend_bullish",
-      "doji",
-      "spinning_top"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T09:45:49.053365",
-    "date": "2026-08-25",
-    "ticker": "SIEMENS.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 76.3,
-    "entry": 4070.0,
-    "stop_loss": 3921.25,
-    "target": 4367.49,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "pivot_r1_breakout",
-      "volume_breakout_bullish",
-      "rsi_bearish_divergence",
-      "full_bullish_alignment",
-      "pivot_r2_breakout",
-      "adx_strong_trend_up",
-      "near_52w_high",
-      "supertrend_bullish",
-      "strong_bullish_marubozu"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T09:45:49.054390",
-    "date": "2026-08-25",
-    "ticker": "SHRIRAMFIN.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 92.6,
-    "entry": 1136.0,
-    "stop_loss": 1099.17,
-    "target": 1209.65,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "full_bullish_alignment",
-      "stoch_rsi_oversold_reversal",
-      "near_52w_high",
-      "supertrend_bullish",
-      "piercing_line",
-      "doji",
-      "pivot_point_test"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T09:45:49.055404",
-    "date": "2026-08-25",
-    "ticker": "ASIANPAINT.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 47.2,
-    "entry": 2640.0,
-    "stop_loss": 2570.05,
-    "target": 2779.91,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "engulfing_bullish",
-      "adx_ranging_market",
-      "stoch_rsi_oversold_reversal",
-      "supertrend_bullish",
-      "low_volume_drift"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T09:45:49.056397",
-    "date": "2026-08-25",
-    "ticker": "HINDALCO.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 43.9,
-    "entry": 1046.6,
-    "stop_loss": 1005.5,
-    "target": 1128.8,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "full_bullish_alignment",
-      "macd_bullish_crossover",
-      "adx_strong_trend_up",
-      "gap_up_reversal"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T09:45:49.057481",
     "date": "2026-08-25",
     "ticker": "GRASIM.NS",
@@ -21318,6 +21209,115 @@
       "near_52w_low",
       "pivot_s1_breakdown",
       "adx_strong_trend_down",
+      "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T10:11:22.690225",
+    "date": "2026-12-31",
+    "ticker": "ADANIENT.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 66.6,
+    "entry": 2248.5,
+    "stop_loss": 2411.39,
+    "target": 2020.45,
+    "reason": "paper preclose",
+    "patterns": [
+      "rsi_bullish_divergence",
+      "low_volume_drift",
+      "pivot_s1_breakdown",
+      "pivot_point_test",
+      "adx_strong_trend_down",
+      "doji",
+      "stoch_rsi_overbought_reversal",
+      "three_black_crows",
+      "full_bearish_alignment",
+      "outside_bar"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T10:11:22.708327",
+    "date": "2026-12-31",
+    "ticker": "NIACL.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 78.8,
+    "entry": 132.04,
+    "stop_loss": 141.94,
+    "target": 118.18,
+    "reason": "paper preclose",
+    "patterns": [
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "bb_lower_bounce",
+      "three_black_crows",
+      "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T10:11:22.725213",
+    "date": "2026-12-31",
+    "ticker": "ADANIGREEN.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 67.0,
+    "entry": 1061.4,
+    "stop_loss": 1132.97,
+    "target": 936.15,
+    "reason": "paper preclose",
+    "patterns": [
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "pivot_point_test",
+      "bearish_harami",
+      "full_bearish_alignment",
+      "outside_bar"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T10:11:22.735643",
+    "date": "2026-12-31",
+    "ticker": "APLAPOLLO.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.5,
+    "entry": 1570.0,
+    "stop_loss": 1657.55,
+    "target": 1447.43,
+    "reason": "paper preclose",
+    "patterns": [
+      "early_recovery",
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "doji",
+      "three_black_crows",
+      "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T10:11:22.759450",
+    "date": "2026-12-31",
+    "ticker": "ANANTRAJ.NS",
+    "session": "preclose",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 56.2,
+    "entry": 388.4,
+    "stop_loss": 428.06,
+    "target": 332.87,
+    "reason": "paper preclose",
+    "patterns": [
+      "strong_bearish_marubozu",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down",
+      "bb_lower_bounce",
+      "near_52w_low",
+      "three_black_crows",
       "full_bearish_alignment"
     ]
   }

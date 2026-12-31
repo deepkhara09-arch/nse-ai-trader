@@ -1,102 +1,52 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, three_black_crows, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "bb_lower_bounce, three_black_crows, pivot_s1_breakdown",
-      "rsi": 19.6
-    },
-    "queued_at": "2026-12-31T09:50:57.552382"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of three_black_crows, pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+15.8257, Vol=1.0x average. Signal is SELL.",
-    "context": {
-      "ticker": "APLAPOLLO.NS",
-      "signal": "SELL",
-      "patterns": "three_black_crows, pivot_s1_breakdown, adx_strong_trend_down",
-      "rsi": 41.0
-    },
-    "queued_at": "2026-12-31T09:50:57.561555"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of strong_bearish_marubozu, bb_lower_bounce, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=22, MACD hist=-1.3476, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "strong_bearish_marubozu, bb_lower_bounce, three_black_crows",
-      "rsi": 22.2
-    },
-    "queued_at": "2026-12-31T09:50:57.579279"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of stoch_rsi_overbought_reversal, outside_bar, rsi_bullish_divergence mean for a swing trade on ADANIENT? Current RSI=9, MACD hist=-12.9917, Vol=0.2x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, low_volume_drift, pivot_s1_breakdown mean for a swing trade on ADANIENT? Current RSI=9, MACD hist=-12.9917, Vol=0.2x average. Signal is SELL.",
     "context": {
       "ticker": "ADANIENT.NS",
       "signal": "SELL",
-      "patterns": "stoch_rsi_overbought_reversal, outside_bar, rsi_bullish_divergence",
+      "patterns": "rsi_bullish_divergence, low_volume_drift, pivot_s1_breakdown",
       "rsi": 9.4
     },
-    "queued_at": "2026-12-31T09:50:57.597183"
+    "queued_at": "2026-12-31T10:19:19.418532"
   },
   {
-    "question": "In Indian NSE markets, what does the combination of strong_bearish_marubozu, bb_lower_bounce, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=22, MACD hist=-1.3476, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "strong_bearish_marubozu, bb_lower_bounce, three_black_crows",
-      "rsi": 22.2
-    },
-    "queued_at": "2026-12-31T09:50:57.615180"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, three_black_crows, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, bb_lower_bounce mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
     "context": {
       "ticker": "NIACL.NS",
       "signal": "SELL",
-      "patterns": "bb_lower_bounce, three_black_crows, pivot_s1_breakdown",
+      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, bb_lower_bounce",
       "rsi": 19.6
     },
-    "queued_at": "2026-12-31T09:50:57.629064"
+    "queued_at": "2026-12-31T10:19:19.436378"
   },
   {
-    "question": "In Indian NSE markets, what does the combination of stoch_rsi_overbought_reversal, outside_bar, rsi_bullish_divergence mean for a swing trade on ADANIENT? Current RSI=9, MACD hist=-12.9917, Vol=0.2x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, pivot_point_test mean for a swing trade on ADANIGREEN? Current RSI=15, MACD hist=-4.3475, Vol=0.9x average. Signal is SELL.",
     "context": {
-      "ticker": "ADANIENT.NS",
+      "ticker": "ADANIGREEN.NS",
       "signal": "SELL",
-      "patterns": "stoch_rsi_overbought_reversal, outside_bar, rsi_bullish_divergence",
-      "rsi": 9.4
+      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, pivot_point_test",
+      "rsi": 14.6
     },
-    "queued_at": "2026-12-31T09:57:59.411569"
+    "queued_at": "2026-12-31T10:19:19.453049"
   },
   {
-    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, three_black_crows, pivot_s1_breakdown mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "bb_lower_bounce, three_black_crows, pivot_s1_breakdown",
-      "rsi": 19.6
-    },
-    "queued_at": "2026-12-31T09:57:59.425161"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of three_black_crows, pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+15.8257, Vol=1.0x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of early_recovery, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+15.8257, Vol=1.0x average. Signal is SELL.",
     "context": {
       "ticker": "APLAPOLLO.NS",
       "signal": "SELL",
-      "patterns": "three_black_crows, pivot_s1_breakdown, adx_strong_trend_down",
+      "patterns": "early_recovery, adx_strong_trend_down, pivot_s1_breakdown",
       "rsi": 41.0
     },
-    "queued_at": "2026-12-31T09:57:59.434120"
+    "queued_at": "2026-12-31T10:19:19.463273"
   },
   {
-    "question": "In Indian NSE markets, what does the combination of strong_bearish_marubozu, bb_lower_bounce, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=22, MACD hist=-1.3476, Vol=0.7x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of strong_bearish_marubozu, pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=22, MACD hist=-1.3476, Vol=0.7x average. Signal is SELL.",
     "context": {
       "ticker": "ANANTRAJ.NS",
       "signal": "SELL",
-      "patterns": "strong_bearish_marubozu, bb_lower_bounce, three_black_crows",
+      "patterns": "strong_bearish_marubozu, pivot_s1_breakdown, adx_strong_trend_down",
       "rsi": 22.2
     },
-    "queued_at": "2026-12-31T09:57:59.451707"
+    "queued_at": "2026-12-31T10:19:19.486483"
   }
 ]

@@ -1,5 +1,5 @@
 # NSE AI Trader — Strategy Report
-> Updated: 2026-12-31 &nbsp;|&nbsp; Day 80 &nbsp;|&nbsp; Phase: paper_trading
+> Updated: 2026-12-31 &nbsp;|&nbsp; Day 81 &nbsp;|&nbsp; Phase: paper_trading
 
 ---
 
@@ -32,12 +32,12 @@ Check back after the paper trading phase accumulates enough data.
 - TITAN.NS
 - MARICO.NS
 - ICICIBANK.NS
-- CUMMINSIND.NS
 - SIEMENS.NS
 - INDUSINDBK.NS
 - FEDERALBNK.NS
 - BEL.NS
 - HDFCAMC.NS
+- EMAMILTD.NS
 
 ---
 

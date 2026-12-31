@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25078.65,
@@ -40,20 +40,36 @@
       "trend_5d": "sideways",
       "trend_20d": "strong_up",
       "ath_pct_60d": -4.63
+    },
+    "Bank": {
+      "symbol": "BANKBEES.NS",
+      "value": 648.33,
+      "day_change_pct": -0.14,
+      "trend_5d": "sideways",
+      "trend_20d": "down",
+      "ath_pct_60d": -4.18
+    },
+    "Infra": {
+      "symbol": "INFRABEES.NS",
+      "value": 938.22,
+      "day_change_pct": -0.41,
+      "trend_5d": "down",
+      "trend_20d": "strong_down",
+      "ath_pct_60d": -6.94
     }
   },
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
     "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
-    "Global macro risk-off (-0.28) \u2014 Overall macro mood is risk-off (-0.28). US Dow -1.0% overnight. USD/INR +0.2%. Notable: Geopolitical conflict / war.",
-    "PCR low (0.53) \u2014 market complacent, caution"
+    "Global macro risk-off (-0.28) \u2014 Overall macro mood is risk-off (-0.28). US Dow -1.0% overnight. USD/INR +0.2%. Notable: Geopolitical conflict / war."
   ],
   "leading_sectors": [],
   "market_regime": "normal",
   "sector_breadth": 0.0,
   "lagging_sectors": [
-    "IT"
+    "IT",
+    "Infra"
   ],
   "intraday_regime": "trending_up",
   "macro": {
@@ -297,16 +313,15 @@
   },
   "pcr": {
     "date": "2026-12-31",
-    "pcr": 0.525,
-    "reading": "complacent_caution",
-    "total_pe_oi": 1533851,
-    "total_ce_oi": 2919664,
-    "spot": 25078.65,
+    "pcr": 0.76,
+    "reading": "bearish_bias",
+    "total_pe_oi": 2081996,
+    "total_ce_oi": 2739687,
+    "spot": 25309.9,
     "max_pain": 25250.0,
-    "max_pain_dist_pct": -0.68,
-    "oi_bias": "call_heavy_resistance",
+    "max_pain_dist_pct": 0.24,
+    "oi_bias": "balanced",
     "ok": true,
     "error": ""
-  },
-  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
+  }
 }

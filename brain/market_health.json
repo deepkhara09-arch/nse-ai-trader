@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-30",
-  "session": "preclose",
+  "date": "2026-12-31",
+  "session": "preopen",
   "nifty": {
     "symbol": "^NSEI",
-    "value": 25274.85,
-    "day_change_pct": -0.46,
-    "trend_5d": "sideways",
+    "value": 25078.65,
+    "day_change_pct": -0.78,
+    "trend_5d": "down",
     "trend_20d": "down",
-    "ath_pct_60d": -3.35
+    "ath_pct_60d": -4.1
   },
   "vix": {
-    "value": 13.1,
+    "value": 13.39,
     "level": "normal",
-    "percentile_30d": 10.0,
-    "avg_30d": 15.02
+    "percentile_30d": 17.0,
+    "avg_30d": 14.95
   },
   "bank_nifty": {
     "symbol": "^NSEBANK",
-    "value": 62849.75,
-    "day_change_pct": -0.86,
+    "value": 62653.45,
+    "day_change_pct": -0.31,
     "trend_5d": "sideways",
     "trend_20d": "down",
-    "ath_pct_60d": -3.59,
+    "ath_pct_60d": -3.9,
     "diverging": false
   },
   "sectors": {
@@ -35,33 +35,18 @@
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
-      "value": 32.48,
-      "day_change_pct": 0.31,
+      "value": 32.32,
+      "day_change_pct": -0.49,
       "trend_5d": "sideways",
       "trend_20d": "strong_up",
-      "ath_pct_60d": -4.16
-    },
-    "Bank": {
-      "symbol": "BANKBEES.NS",
-      "value": 649.24,
-      "day_change_pct": -0.96,
-      "trend_5d": "sideways",
-      "trend_20d": "down",
-      "ath_pct_60d": -4.05
-    },
-    "Infra": {
-      "symbol": "INFRABEES.NS",
-      "value": 942.06,
-      "day_change_pct": -0.56,
-      "trend_5d": "sideways",
-      "trend_20d": "strong_down",
-      "ath_pct_60d": -6.56
+      "ath_pct_60d": -4.63
     }
   },
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.28) \u2014 Overall macro mood is risk-off (-0.28). US Dow -0.1% overnight. Crude -1.2%. USD/INR +0.1%. Notable: Geopolitical confli",
+    "Nifty in downtrend (down) \u2014 only high-confidence BUY signals",
+    "Global macro risk-off (-0.29) \u2014 Overall macro mood is risk-off (-0.29). US Dow -1.0% overnight. USD/INR +0.1%. Notable: US Fed rate hike / hawkish; Geop",
     "PCR low (0.53) \u2014 market complacent, caution"
   ],
   "leading_sectors": [],
@@ -72,64 +57,56 @@
   ],
   "intraday_regime": "mixed",
   "macro": {
-    "date": "2026-12-30",
-    "session": "midday",
-    "generated_at": "2026-12-30T06:15:53.657290",
-    "global_score": 0.145,
+    "date": "2026-12-31",
+    "session": "preopen",
+    "generated_at": "2026-12-31T03:07:42.000416",
+    "global_score": 0.121,
     "india_score": -0.8,
-    "overall_score": -0.28,
+    "overall_score": -0.293,
     "mood": "risk_off",
     "drivers": [
       "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-      "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
-      "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "AI\u2019s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-      "Net-zero economy? GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled.",
-      "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027."
+      "My brother took in our father \u2014 but now he\u2019s evicting my two sisters from our family home. What can I do?",
+      "My husband, 62, wants to retire and visit Japan. Is it selfish to ask him to wait?",
+      "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way",
+      "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019",
+      "Stocks got cheaper in 2026 without falling. But don\u2019t get too excited yet.",
+      "\u2018I have no financial safety net\u2019: I\u2019m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+      "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says"
     ],
     "global_cues": {
       "dow": {
-        "last": 50455.94,
-        "chg_pct": -0.05
+        "last": 49962.51,
+        "chg_pct": -0.98
       },
       "nasdaq": {
-        "last": 24936.33,
-        "chg_pct": -0.61
+        "last": 24729.82,
+        "chg_pct": -0.83
       },
       "sp500": {
-        "last": 7393.4,
-        "chg_pct": -0.34
+        "last": 7331.44,
+        "chg_pct": -0.84
       },
       "nikkei": {
-        "last": 61000.82,
-        "chg_pct": 0.4
-      },
-      "crude": {
-        "last": 78.93,
-        "chg_pct": -1.2
+        "last": 61060.46,
+        "chg_pct": 0.5
       },
       "usdinr": {
-        "last": 93.61,
-        "chg_pct": 0.12
-      },
-      "gold": {
-        "last": 3564.2,
-        "chg_pct": -1.08
+        "last": 93.68,
+        "chg_pct": 0.11
       }
     },
-    "summary": "Overall macro mood is risk-off (-0.28). US Dow -0.1% overnight. Crude -1.2%. USD/INR +0.1%. Notable: Geopolitical conflict / war; Tariffs / trade war.",
+    "summary": "Overall macro mood is risk-off (-0.29). US Dow -1.0% overnight. USD/INR +0.1%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war.",
     "playbook": [
-      "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",
-      "Trade-war headlines spook global markets; IT & export names react most."
+      "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
+      "Geopolitical shocks trigger global risk-off; gold up, equities down initially."
     ],
     "playbook_bias": "risk_off",
     "article_count": 60
   },
   "macro_risk_factor": 0.7,
   "fii_dii": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "fii_net_cr": -369.08,
     "dii_net_cr": 2479.38,
     "combined_net_cr": 2110.3,
@@ -137,12 +114,6 @@
     "ok": true,
     "error": "",
     "history": [
-      {
-        "date": "2026-11-23",
-        "fii": 10308.42,
-        "dii": -4859.8,
-        "combined": 5448.62
-      },
       {
         "date": "2026-11-24",
         "fii": 5672.99,
@@ -316,11 +287,17 @@
         "fii": -369.08,
         "dii": 2479.38,
         "combined": 2110.3
+      },
+      {
+        "date": "2026-12-31",
+        "fii": -369.08,
+        "dii": 2479.38,
+        "combined": 2110.3
       }
     ]
   },
   "pcr": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "pcr": 0.525,
     "reading": "complacent_caution",
     "total_pe_oi": 1533851,

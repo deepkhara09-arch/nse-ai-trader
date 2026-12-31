@@ -18,5 +18,25 @@
       "rsi": 25.2
     },
     "queued_at": "2026-12-30T10:22:48.864699"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of low_volume_drift, adx_strong_trend_down, bb_lower_bounce mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "low_volume_drift, adx_strong_trend_down, bb_lower_bounce",
+      "rsi": 21.4
+    },
+    "queued_at": "2026-12-31T03:07:43.653525"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of near_52w_low, low_volume_drift, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "near_52w_low, low_volume_drift, adx_strong_trend_down",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-31T03:07:43.673222"
   }
 ]

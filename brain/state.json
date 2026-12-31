@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 80,
-  "session": "afternoon",
+  "session": "intraday_close",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-30",
   "last_counted_date": "2026-12-30",
-  "cohort_last_tick_date": "2026-12-30",
-  "last_updated": "2026-12-31T07:45:58.290253",
+  "cohort_last_tick_date": "2026-12-31",
+  "last_updated": "2026-12-31T09:57:59.298417",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -173,45 +173,6 @@
   "schema_version": 11,
   "background_batches": [
     {
-      "id": 50,
-      "day": 7,
-      "start_date": "2026-12-16",
-      "ready": true,
-      "candidates": [
-        "HDFCAMC.NS",
-        "DABUR.NS",
-        "ICICIGI.NS",
-        "ABCAPITAL.NS",
-        "CHOLAFIN.NS",
-        "GODREJCP.NS",
-        "CANBK.NS",
-        "NYKAA.NS",
-        "ASIANPAINT.NS",
-        "SIEMENS.NS",
-        "CIPLA.NS",
-        "PIDILITIND.NS",
-        "HAVELLS.NS",
-        "COLPAL.NS",
-        "ETERNAL.NS",
-        "TITAN.NS",
-        "BEL.NS",
-        "DMART.NS",
-        "EMAMILTD.NS",
-        "MARICO.NS",
-        "BHEL.NS",
-        "HINDALCO.NS",
-        "BANKBARODA.NS",
-        "GICRE.NS",
-        "PAYTM.NS",
-        "RECLTD.NS",
-        "HINDPETRO.NS",
-        "HDFCLIFE.NS",
-        "PFC.NS",
-        "ICICIBANK.NS"
-      ],
-      "scored_date": "2026-12-24"
-    },
-    {
       "id": 51,
       "day": 7,
       "start_date": "2026-12-17",
@@ -330,29 +291,36 @@
     },
     {
       "id": 54,
-      "day": 4,
+      "day": 5,
       "start_date": "2026-12-24",
       "ready": false,
       "candidates": []
     },
     {
       "id": 55,
-      "day": 3,
+      "day": 4,
       "start_date": "2026-12-28",
       "ready": false,
       "candidates": []
     },
     {
       "id": 56,
-      "day": 2,
+      "day": 3,
       "start_date": "2026-12-29",
       "ready": false,
       "candidates": []
     },
     {
       "id": 57,
-      "day": 1,
+      "day": 2,
       "start_date": "2026-12-30",
+      "ready": false,
+      "candidates": []
+    },
+    {
+      "id": 58,
+      "day": 1,
+      "start_date": "2026-12-31",
       "ready": false,
       "candidates": []
     }
@@ -400,6 +368,7 @@
     "preopen": "2026-12-31",
     "morning": "2026-12-31",
     "midday": "2026-12-31",
-    "afternoon": "2026-12-31"
+    "afternoon": "2026-12-31",
+    "intraday_close": "2026-12-31"
   }
 }

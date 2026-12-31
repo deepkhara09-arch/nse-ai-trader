@@ -1,88 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T07:45:45.117087",
-    "date": "2026-08-25",
-    "ticker": "HINDALCO.NS",
-    "session": "afternoon",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 1050.4,
-    "stop_loss": 1009.3,
-    "target": 1132.6,
-    "reason": "paper afternoon",
-    "patterns": [
-      "adx_strong_trend_up",
-      "morning_star",
-      "macd_bullish_crossover",
-      "supertrend_bullish",
-      "stoch_rsi_oversold_reversal",
-      "full_bullish_alignment",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T07:45:45.118160",
-    "date": "2026-08-25",
-    "ticker": "GRASIM.NS",
-    "session": "afternoon",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 60.0,
-    "entry": 3225.3,
-    "stop_loss": 3092.07,
-    "target": 3491.77,
-    "reason": "paper afternoon",
-    "patterns": [
-      "momentum_continuation",
-      "adx_strong_trend_up",
-      "full_bullish_alignment",
-      "rsi_bearish_divergence",
-      "pivot_s1_breakdown"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T07:45:45.119904",
-    "date": "2026-08-25",
-    "ticker": "LT.NS",
-    "session": "afternoon",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 39.6,
-    "entry": 4081.4,
-    "stop_loss": 4006.52,
-    "target": 4231.16,
-    "reason": "paper afternoon",
-    "patterns": [
-      "supertrend_bullish",
-      "stoch_rsi_oversold_reversal",
-      "full_bullish_alignment",
-      "pivot_point_test",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T09:45:49.048415",
-    "date": "2026-08-25",
-    "ticker": "ICICIBANK.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 56.5,
-    "entry": 1422.7,
-    "stop_loss": 1393.87,
-    "target": 1480.36,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "three_white_soldiers",
-      "stoch_rsi_oversold_reversal",
-      "supertrend_bullish",
-      "outside_bar",
-      "pivot_point_test"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T09:45:49.049463",
     "date": "2026-08-25",
     "ticker": "UNIONBANK.NS",
@@ -21314,6 +21231,94 @@
       "three_black_crows",
       "adx_strong_trend_down",
       "low_volume_drift"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T09:50:57.538489",
+    "date": "2026-12-31",
+    "ticker": "ADANIENT.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 66.6,
+    "entry": 2242.6,
+    "stop_loss": 2405.49,
+    "target": 2014.55,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "stoch_rsi_overbought_reversal",
+      "outside_bar",
+      "rsi_bullish_divergence",
+      "low_volume_drift",
+      "three_black_crows",
+      "pivot_s1_breakdown",
+      "pivot_point_test",
+      "adx_strong_trend_down",
+      "full_bearish_alignment",
+      "doji"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T09:50:57.552580",
+    "date": "2026-12-31",
+    "ticker": "NIACL.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 84.2,
+    "entry": 132.28,
+    "stop_loss": 142.18,
+    "target": 118.42,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "bb_lower_bounce",
+      "three_black_crows",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down",
+      "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T09:50:57.561753",
+    "date": "2026-12-31",
+    "ticker": "APLAPOLLO.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.5,
+    "entry": 1569.0,
+    "stop_loss": 1656.55,
+    "target": 1446.43,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "three_black_crows",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down",
+      "early_recovery",
+      "full_bearish_alignment",
+      "doji"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T09:50:57.579474",
+    "date": "2026-12-31",
+    "ticker": "ANANTRAJ.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 56.2,
+    "entry": 387.2,
+    "stop_loss": 426.86,
+    "target": 331.67,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "strong_bearish_marubozu",
+      "bb_lower_bounce",
+      "three_black_crows",
+      "near_52w_low",
+      "pivot_s1_breakdown",
+      "adx_strong_trend_down",
+      "full_bearish_alignment"
     ]
   }
 ]

@@ -1,34 +1,6 @@
 {
   "issues": [
     {
-      "ts": "2026-12-29 15:15 IST",
-      "session": "intraday_close",
-      "component": "market_index",
-      "detail": "Nifty 50",
-      "message": "index data unavailable \u2014 using neutral"
-    },
-    {
-      "ts": "2026-12-29 15:15 IST",
-      "session": "intraday_close",
-      "component": "market_index",
-      "detail": "Bank Nifty",
-      "message": "index data unavailable"
-    },
-    {
-      "ts": "2026-12-29 15:15 IST",
-      "session": "intraday_close",
-      "component": "market_index",
-      "detail": "sectors",
-      "message": "sector ETF data unavailable"
-    },
-    {
-      "ts": "2026-12-29 15:15 IST",
-      "session": "intraday_close",
-      "component": "data_fetch",
-      "detail": "focus stocks",
-      "message": "all price sources returned no data \u2014 using last-known"
-    },
-    {
       "ts": "2026-12-29 18:27 IST",
       "session": "preclose",
       "component": "fii_dii",
@@ -51,16 +23,6 @@
     }
   ],
   "counts": {
-    "market_index": {
-      "total": 3,
-      "last_seen": "2026-12-29 15:15 IST",
-      "last_session": "intraday_close"
-    },
-    "data_fetch": {
-      "total": 1,
-      "last_seen": "2026-12-29 15:15 IST",
-      "last_session": "intraday_close"
-    },
     "fii_dii": {
       "total": 1,
       "last_seen": "2026-12-29 18:27 IST",
@@ -74,8 +36,8 @@
   },
   "last_run": {
     "date": "2026-12-31",
-    "session": "afternoon",
-    "finished_at": "2026-12-31 13:15 IST",
+    "session": "intraday_close",
+    "finished_at": "2026-12-31 15:27 IST",
     "ok": true,
     "issue_count": 0
   }

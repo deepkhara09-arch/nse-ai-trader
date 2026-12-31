@@ -1,42 +1,102 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, three_black_crows mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of full_bearish_alignment, bb_lower_bounce, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
     "context": {
       "ticker": "NIACL.NS",
       "signal": "SELL",
-      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, three_black_crows",
-      "rsi": 21.4
+      "patterns": "full_bearish_alignment, bb_lower_bounce, adx_strong_trend_down",
+      "rsi": 19.6
     },
-    "queued_at": "2026-12-30T10:22:48.841767"
+    "queued_at": "2026-12-31T04:11:12.970180"
   },
   {
-    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, three_black_crows mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of early_recovery, full_bearish_alignment, doji mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+15.8257, Vol=1.0x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "early_recovery, full_bearish_alignment, doji",
+      "rsi": 41.0
+    },
+    "queued_at": "2026-12-31T04:11:12.979364"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of near_52w_low, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4393, Vol=0.3x average. Signal is SELL.",
     "context": {
       "ticker": "ANANTRAJ.NS",
       "signal": "SELL",
-      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, three_black_crows",
+      "patterns": "near_52w_low, full_bearish_alignment, adx_strong_trend_down",
       "rsi": 25.2
     },
-    "queued_at": "2026-12-30T10:22:48.864699"
+    "queued_at": "2026-12-31T04:11:12.996275"
   },
   {
-    "question": "In Indian NSE markets, what does the combination of low_volume_drift, adx_strong_trend_down, bb_lower_bounce mean for a swing trade on NIACL? Current RSI=21, MACD hist=-0.2437, Vol=0.4x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, full_bearish_alignment, stoch_rsi_overbought_reversal mean for a swing trade on ADANIENT? Current RSI=9, MACD hist=-12.9917, Vol=0.2x average. Signal is SELL.",
+    "context": {
+      "ticker": "ADANIENT.NS",
+      "signal": "SELL",
+      "patterns": "rsi_bullish_divergence, full_bearish_alignment, stoch_rsi_overbought_reversal",
+      "rsi": 9.4
+    },
+    "queued_at": "2026-12-31T04:11:13.013877"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of near_52w_low, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4393, Vol=0.3x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "near_52w_low, full_bearish_alignment, adx_strong_trend_down",
+      "rsi": 25.2
+    },
+    "queued_at": "2026-12-31T04:11:13.030727"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of full_bearish_alignment, bb_lower_bounce, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
     "context": {
       "ticker": "NIACL.NS",
       "signal": "SELL",
-      "patterns": "low_volume_drift, adx_strong_trend_down, bb_lower_bounce",
-      "rsi": 21.4
+      "patterns": "full_bearish_alignment, bb_lower_bounce, adx_strong_trend_down",
+      "rsi": 19.6
     },
-    "queued_at": "2026-12-31T03:07:43.653525"
+    "queued_at": "2026-12-31T04:11:13.044650"
   },
   {
-    "question": "In Indian NSE markets, what does the combination of near_52w_low, low_volume_drift, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4404, Vol=0.3x average. Signal is SELL.",
+    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, full_bearish_alignment, stoch_rsi_overbought_reversal mean for a swing trade on ADANIENT? Current RSI=9, MACD hist=-12.9917, Vol=0.2x average. Signal is SELL.",
+    "context": {
+      "ticker": "ADANIENT.NS",
+      "signal": "SELL",
+      "patterns": "rsi_bullish_divergence, full_bearish_alignment, stoch_rsi_overbought_reversal",
+      "rsi": 9.4
+    },
+    "queued_at": "2026-12-31T04:11:13.171991"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of full_bearish_alignment, bb_lower_bounce, adx_strong_trend_down mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
+    "context": {
+      "ticker": "NIACL.NS",
+      "signal": "SELL",
+      "patterns": "full_bearish_alignment, bb_lower_bounce, adx_strong_trend_down",
+      "rsi": 19.6
+    },
+    "queued_at": "2026-12-31T04:11:13.185821"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of early_recovery, full_bearish_alignment, doji mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+15.8257, Vol=1.0x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "early_recovery, full_bearish_alignment, doji",
+      "rsi": 41.0
+    },
+    "queued_at": "2026-12-31T04:11:13.195003"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of near_52w_low, full_bearish_alignment, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=25, MACD hist=-0.4393, Vol=0.3x average. Signal is SELL.",
     "context": {
       "ticker": "ANANTRAJ.NS",
       "signal": "SELL",
-      "patterns": "near_52w_low, low_volume_drift, adx_strong_trend_down",
+      "patterns": "near_52w_low, full_bearish_alignment, adx_strong_trend_down",
       "rsi": 25.2
     },
-    "queued_at": "2026-12-31T03:07:43.673222"
+    "queued_at": "2026-12-31T04:11:13.211944"
   }
 ]

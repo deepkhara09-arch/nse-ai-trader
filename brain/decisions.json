@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T04:05:51.678470",
-    "date": "2026-08-25",
-    "ticker": "LT.NS",
-    "session": "morning",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 35.8,
-    "entry": 4090.0,
-    "stop_loss": 4015.12,
-    "target": 4239.76,
-    "reason": "paper morning",
-    "patterns": [
-      "full_bullish_alignment",
-      "supertrend_bullish",
-      "stoch_rsi_oversold_reversal",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T06:15:57.084365",
-    "date": "2026-08-25",
-    "ticker": "UNIONBANK.NS",
-    "session": "midday",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 64.2,
-    "entry": 185.63,
-    "stop_loss": 178.83,
-    "target": 199.23,
-    "reason": "paper midday",
-    "patterns": [
-      "adx_strong_trend_up",
-      "low_volume_drift",
-      "doji",
-      "stoch_rsi_oversold_reversal",
-      "supertrend_bullish",
-      "spinning_top",
-      "full_bullish_alignment"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T06:15:57.086114",
-    "date": "2026-08-25",
-    "ticker": "PIDILITIND.NS",
-    "session": "midday",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 72.4,
-    "entry": 1649.9,
-    "stop_loss": 1608.53,
-    "target": 1732.64,
-    "reason": "paper midday",
-    "patterns": [
-      "bb_midline_support",
-      "supertrend_bullish",
-      "adx_ranging_market",
-      "full_bullish_alignment",
-      "pivot_point_test"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T06:15:57.088574",
-    "date": "2026-08-25",
-    "ticker": "SIEMENS.NS",
-    "session": "midday",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 76.3,
-    "entry": 4100.0,
-    "stop_loss": 3951.25,
-    "target": 4397.49,
-    "reason": "paper midday",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "pivot_r1_breakout",
-      "adx_strong_trend_up",
-      "strong_bullish_marubozu",
-      "near_52w_high",
-      "volume_breakout_bullish",
-      "pivot_r2_breakout",
-      "supertrend_bullish",
-      "full_bullish_alignment"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T06:15:57.090960",
     "date": "2026-08-25",
     "ticker": "HINDALCO.NS",
@@ -21314,6 +21229,92 @@
       "low_volume_drift",
       "near_52w_low",
       "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T04:11:12.956307",
+    "date": "2026-12-31",
+    "ticker": "ADANIENT.NS",
+    "session": "morning",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 66.7,
+    "entry": 2230.0,
+    "stop_loss": 2392.89,
+    "target": 2001.95,
+    "reason": "paper morning",
+    "patterns": [
+      "rsi_bullish_divergence",
+      "full_bearish_alignment",
+      "stoch_rsi_overbought_reversal",
+      "doji",
+      "outside_bar",
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "three_black_crows",
+      "low_volume_drift"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T04:11:12.970366",
+    "date": "2026-12-31",
+    "ticker": "NIACL.NS",
+    "session": "morning",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 78.8,
+    "entry": 130.38,
+    "stop_loss": 140.28,
+    "target": 116.52,
+    "reason": "paper morning",
+    "patterns": [
+      "full_bearish_alignment",
+      "bb_lower_bounce",
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "three_black_crows"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T04:11:12.979546",
+    "date": "2026-12-31",
+    "ticker": "APLAPOLLO.NS",
+    "session": "morning",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.5,
+    "entry": 1563.1,
+    "stop_loss": 1650.65,
+    "target": 1440.53,
+    "reason": "paper morning",
+    "patterns": [
+      "early_recovery",
+      "full_bearish_alignment",
+      "doji",
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "three_black_crows"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T04:11:12.996465",
+    "date": "2026-12-31",
+    "ticker": "ANANTRAJ.NS",
+    "session": "morning",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.6,
+    "entry": 387.9,
+    "stop_loss": 425.25,
+    "target": 335.61,
+    "reason": "paper morning",
+    "patterns": [
+      "near_52w_low",
+      "full_bearish_alignment",
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown",
+      "three_black_crows",
+      "low_volume_drift"
     ]
   }
 ]

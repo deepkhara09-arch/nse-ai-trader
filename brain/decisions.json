@@ -1,88 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T06:15:57.090960",
-    "date": "2026-08-25",
-    "ticker": "HINDALCO.NS",
-    "session": "midday",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 1048.8,
-    "stop_loss": 1007.7,
-    "target": 1131.0,
-    "reason": "paper midday",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "macd_bullish_crossover",
-      "adx_strong_trend_up",
-      "stoch_rsi_oversold_reversal",
-      "morning_star",
-      "supertrend_bullish",
-      "full_bullish_alignment"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T06:15:57.091981",
-    "date": "2026-08-25",
-    "ticker": "GRASIM.NS",
-    "session": "midday",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 60.0,
-    "entry": 3240.2,
-    "stop_loss": 3106.97,
-    "target": 3506.67,
-    "reason": "paper midday",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "pivot_s1_breakdown",
-      "adx_strong_trend_up",
-      "momentum_continuation",
-      "full_bullish_alignment"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T06:15:57.093661",
-    "date": "2026-08-25",
-    "ticker": "LT.NS",
-    "session": "midday",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 39.6,
-    "entry": 4083.6,
-    "stop_loss": 4008.72,
-    "target": 4233.36,
-    "reason": "paper midday",
-    "patterns": [
-      "rsi_bearish_divergence",
-      "stoch_rsi_oversold_reversal",
-      "supertrend_bullish",
-      "full_bullish_alignment",
-      "pivot_point_test"
-    ]
-  },
-  {
-    "timestamp": "2026-08-25T07:45:45.108487",
-    "date": "2026-08-25",
-    "ticker": "ICICIBANK.NS",
-    "session": "afternoon",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 56.5,
-    "entry": 1422.0,
-    "stop_loss": 1393.17,
-    "target": 1479.66,
-    "reason": "paper afternoon",
-    "patterns": [
-      "outside_bar",
-      "three_white_soldiers",
-      "supertrend_bullish",
-      "stoch_rsi_oversold_reversal",
-      "pivot_point_test",
-      "rsi_bearish_divergence"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T07:45:45.109687",
     "date": "2026-08-25",
     "ticker": "UNIONBANK.NS",
@@ -21315,6 +21232,92 @@
       "pivot_s1_breakdown",
       "three_black_crows",
       "low_volume_drift"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T06:22:28.259447",
+    "date": "2026-12-31",
+    "ticker": "ADANIENT.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 66.7,
+    "entry": 2228.4,
+    "stop_loss": 2391.29,
+    "target": 2000.35,
+    "reason": "paper midday",
+    "patterns": [
+      "stoch_rsi_overbought_reversal",
+      "doji",
+      "outside_bar",
+      "pivot_s1_breakdown",
+      "full_bearish_alignment",
+      "rsi_bullish_divergence",
+      "three_black_crows",
+      "low_volume_drift",
+      "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T06:22:28.273679",
+    "date": "2026-12-31",
+    "ticker": "NIACL.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 78.8,
+    "entry": 131.27,
+    "stop_loss": 141.17,
+    "target": 117.41,
+    "reason": "paper midday",
+    "patterns": [
+      "pivot_s1_breakdown",
+      "full_bearish_alignment",
+      "three_black_crows",
+      "bb_lower_bounce",
+      "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T06:22:28.283165",
+    "date": "2026-12-31",
+    "ticker": "APLAPOLLO.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.5,
+    "entry": 1553.5,
+    "stop_loss": 1641.05,
+    "target": 1430.93,
+    "reason": "paper midday",
+    "patterns": [
+      "early_recovery",
+      "doji",
+      "pivot_s1_breakdown",
+      "full_bearish_alignment",
+      "three_black_crows",
+      "adx_strong_trend_down"
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T06:22:28.300496",
+    "date": "2026-12-31",
+    "ticker": "ANANTRAJ.NS",
+    "session": "midday",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.6,
+    "entry": 389.2,
+    "stop_loss": 426.55,
+    "target": 336.91,
+    "reason": "paper midday",
+    "patterns": [
+      "pivot_s1_breakdown",
+      "near_52w_low",
+      "full_bearish_alignment",
+      "three_black_crows",
+      "low_volume_drift",
+      "adx_strong_trend_down"
     ]
   }
 ]

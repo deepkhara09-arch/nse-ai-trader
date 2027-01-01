@@ -40,6 +40,22 @@
       "trend_5d": "down",
       "trend_20d": "strong_up",
       "ath_pct_60d": -5.46
+    },
+    "Bank": {
+      "symbol": "BANKBEES.NS",
+      "value": 650.86,
+      "day_change_pct": 0.39,
+      "trend_5d": "sideways",
+      "trend_20d": "down",
+      "ath_pct_60d": -3.81
+    },
+    "Infra": {
+      "symbol": "INFRABEES.NS",
+      "value": 943.72,
+      "day_change_pct": 0.59,
+      "trend_5d": "sideways",
+      "trend_20d": "strong_down",
+      "ath_pct_60d": -6.4
     }
   },
   "market_mood": "bearish",
@@ -51,7 +67,7 @@
     "IT"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.5,
+  "sector_breadth": 0.25,
   "lagging_sectors": [
     "Pharma"
   ],
@@ -300,15 +316,16 @@
   "flow_tailwind": true,
   "pcr": {
     "date": "2027-01-01",
-    "pcr": 0.807,
-    "reading": "neutral",
-    "total_pe_oi": 2614807,
-    "total_ce_oi": 3239423,
+    "pcr": 0.796,
+    "reading": "bearish_bias",
+    "total_pe_oi": 2541148,
+    "total_ce_oi": 3190628,
     "spot": 25275.5,
     "max_pain": 25300.0,
     "max_pain_dist_pct": -0.1,
-    "oi_bias": "balanced",
+    "oi_bias": "call_heavy_resistance",
     "ok": true,
     "error": ""
-  }
+  },
+  "oi_note": "Heavy call OI above spot \u2014 option writers see a lid (bearish lean)"
 }

@@ -61,7 +61,8 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Global macro risk-off (-0.24) \u2014 Overall macro mood is risk-off (-0.24). US Dow -0.9% overnight. USD/INR -0.1%. Notable: US Fed rate hike / hawkish; Geop"
+    "Global macro risk-off (-0.24) \u2014 Overall macro mood is risk-off (-0.24). US Dow -0.9% overnight. USD/INR -0.1%. Notable: US Fed rate hike / hawkish; Geop",
+    "Net institutional outflow (\u20b9-1,899 Cr)"
   ],
   "leading_sectors": [
     "IT"
@@ -124,10 +125,10 @@
   "macro_risk_factor": 0.7,
   "fii_dii": {
     "date": "2027-01-01",
-    "fii_net_cr": 1492.62,
-    "dii_net_cr": 1282.5,
-    "combined_net_cr": 2775.12,
-    "signal": "strong_inflow",
+    "fii_net_cr": -683.65,
+    "dii_net_cr": -1215.61,
+    "combined_net_cr": -1899.26,
+    "signal": "outflow",
     "ok": true,
     "error": "",
     "history": [
@@ -307,13 +308,12 @@
       },
       {
         "date": "2027-01-01",
-        "fii": 1492.62,
-        "dii": 1282.5,
-        "combined": 2775.12
+        "fii": -683.65,
+        "dii": -1215.61,
+        "combined": -1899.26
       }
     ]
   },
-  "flow_tailwind": true,
   "pcr": {
     "date": "2027-01-01",
     "pcr": 0.796,

@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
   "day": 81,
-  "session": "morning",
+  "session": "preopen",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
   "last_run_date": "2026-12-31",
   "last_counted_date": "2026-12-31",
   "cohort_last_tick_date": "2026-12-31",
-  "last_updated": "2026-12-31T10:19:19.250846",
+  "last_updated": "2027-01-01T03:05:51.850697",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -68,7 +68,6 @@
     "expectancy": 52.97
   },
   "brain_notes": [
-    "[2026-09-15] Focus refresh \u2014 promoted: ['LICI', 'NYKAA', 'NHPC'] | demoted: ['GRASIM', 'SIEMENS', 'JSWSTEEL']",
     "[2026-09-16] Pre-open macro: neutral (-0.07)",
     "[2026-09-16] Focus refresh \u2014 promoted: ['VBL'] | demoted: ['NIACL']",
     "[2026-09-16] Cohort batch #39 complete \u2014 30 candidates ready",
@@ -167,7 +166,8 @@
     "[2026-12-30] Pre-open macro: risk_off (-0.31)",
     "[2026-12-30] Cohort batch #53 complete \u2014 30 candidates ready",
     "[2026-12-31] Pre-open macro: risk_off (-0.29)",
-    "[2026-12-31] Focus refresh \u2014 promoted: ['EMAMILTD'] | demoted: ['CUMMINSIND']"
+    "[2026-12-31] Focus refresh \u2014 promoted: ['EMAMILTD'] | demoted: ['CUMMINSIND']",
+    "[2027-01-01] Pre-open macro: risk_off (-0.24)"
   ],
   "alert_sent": false,
   "schema_version": 11,
@@ -365,11 +365,6 @@
     "scored_date": "2026-12-30"
   },
   "sessions_done": {
-    "preopen": "2026-12-31",
-    "morning": "2026-12-31",
-    "midday": "2026-12-31",
-    "afternoon": "2026-12-31",
-    "intraday_close": "2026-12-31",
-    "preclose": "2026-12-31"
+    "preopen": "2027-01-01"
   }
 }

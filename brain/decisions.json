@@ -1,28 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T09:45:49.057481",
-    "date": "2026-08-25",
-    "ticker": "GRASIM.NS",
-    "session": "intraday_close",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 95,
-    "entry": 3300.0,
-    "stop_loss": 3166.77,
-    "target": 3566.47,
-    "reason": "paper intraday_close",
-    "patterns": [
-      "pivot_r1_breakout",
-      "rsi_bearish_divergence",
-      "full_bullish_alignment",
-      "adx_strong_trend_up",
-      "stoch_rsi_oversold_reversal",
-      "supertrend_bullish",
-      "momentum_continuation",
-      "pivot_point_test"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T09:45:49.059123",
     "date": "2026-08-25",
     "ticker": "LT.NS",
@@ -21319,6 +21296,27 @@
       "near_52w_low",
       "three_black_crows",
       "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2027-01-01T04:05:57.431126",
+    "date": "2027-01-01",
+    "ticker": "ANANTRAJ.NS",
+    "session": "morning",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 63.4,
+    "entry": 383.85,
+    "stop_loss": 421.85,
+    "target": 330.65,
+    "reason": "paper morning",
+    "patterns": [
+      "adx_strong_trend_down",
+      "shooting_star",
+      "near_52w_low",
+      "full_bearish_alignment",
+      "pivot_s1_breakdown",
+      "three_black_crows"
     ]
   }
 ]

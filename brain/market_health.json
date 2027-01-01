@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "session": "preopen",
+  "session": "morning",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25309.9,
@@ -61,6 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
+    "Nifty choppy intraday \u2014 wait for cleaner setups",
     "Global macro risk-off (-0.24) \u2014 The global macro setup is tilted toward risk-off sentiment (reading -0.24), driven by approximately 1% overnight losses "
   ],
   "leading_sectors": [],
@@ -71,7 +72,7 @@
     "Pharma",
     "Infra"
   ],
-  "intraday_regime": "trending_up",
+  "intraday_regime": "choppy",
   "macro": {
     "date": "2027-01-01",
     "session": "preopen",

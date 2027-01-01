@@ -1,35 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of rsi_bullish_divergence, low_volume_drift, pivot_s1_breakdown mean for a swing trade on ADANIENT? Current RSI=9, MACD hist=-12.9917, Vol=0.2x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIENT.NS",
-      "signal": "SELL",
-      "patterns": "rsi_bullish_divergence, low_volume_drift, pivot_s1_breakdown",
-      "rsi": 9.4
-    },
-    "queued_at": "2026-12-31T10:19:19.418532"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, bb_lower_bounce mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, bb_lower_bounce",
-      "rsi": 19.6
-    },
-    "queued_at": "2026-12-31T10:19:19.436378"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, pivot_s1_breakdown, pivot_point_test mean for a swing trade on ADANIGREEN? Current RSI=15, MACD hist=-4.3475, Vol=0.9x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIGREEN.NS",
-      "signal": "SELL",
-      "patterns": "adx_strong_trend_down, pivot_s1_breakdown, pivot_point_test",
-      "rsi": 14.6
-    },
-    "queued_at": "2026-12-31T10:19:19.453049"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of early_recovery, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+15.8257, Vol=1.0x average. Signal is SELL.",
     "context": {
       "ticker": "APLAPOLLO.NS",
@@ -98,5 +68,35 @@
       "rsi": 22.2
     },
     "queued_at": "2027-01-01T03:05:52.115523"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, shooting_star, near_52w_low mean for a swing trade on ANANTRAJ? Current RSI=17, MACD hist=-1.7222, Vol=1.7x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "adx_strong_trend_down, shooting_star, near_52w_low",
+      "rsi": 17.2
+    },
+    "queued_at": "2027-01-01T04:05:57.430382"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, shooting_star, near_52w_low mean for a swing trade on ANANTRAJ? Current RSI=17, MACD hist=-1.7222, Vol=1.7x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "adx_strong_trend_down, shooting_star, near_52w_low",
+      "rsi": 17.2
+    },
+    "queued_at": "2027-01-01T04:05:57.455118"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, shooting_star, near_52w_low mean for a swing trade on ANANTRAJ? Current RSI=17, MACD hist=-1.7222, Vol=1.7x average. Signal is SELL.",
+    "context": {
+      "ticker": "ANANTRAJ.NS",
+      "signal": "SELL",
+      "patterns": "adx_strong_trend_down, shooting_star, near_52w_low",
+      "rsi": 17.2
+    },
+    "queued_at": "2027-01-01T04:05:57.601211"
   }
 ]

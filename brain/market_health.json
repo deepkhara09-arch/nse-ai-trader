@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "session": "intraday_close",
+  "session": "preclose",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25309.9,
@@ -40,22 +40,6 @@
       "trend_5d": "down",
       "trend_20d": "strong_up",
       "ath_pct_60d": -5.46
-    },
-    "Bank": {
-      "symbol": "BANKBEES.NS",
-      "value": 650.86,
-      "day_change_pct": 0.39,
-      "trend_5d": "sideways",
-      "trend_20d": "down",
-      "ath_pct_60d": -3.81
-    },
-    "Infra": {
-      "symbol": "INFRABEES.NS",
-      "value": 943.72,
-      "day_change_pct": 0.59,
-      "trend_5d": "sideways",
-      "trend_20d": "strong_down",
-      "ath_pct_60d": -6.4
     }
   },
   "market_mood": "bearish",
@@ -67,7 +51,7 @@
     "IT"
   ],
   "market_regime": "normal",
-  "sector_breadth": 0.25,
+  "sector_breadth": 0.5,
   "lagging_sectors": [
     "Pharma"
   ],
@@ -316,13 +300,13 @@
   "flow_tailwind": true,
   "pcr": {
     "date": "2027-01-01",
-    "pcr": 0.766,
-    "reading": "bearish_bias",
-    "total_pe_oi": 2078498,
-    "total_ce_oi": 2713971,
-    "spot": 25309.9,
-    "max_pain": 25250.0,
-    "max_pain_dist_pct": 0.24,
+    "pcr": 0.807,
+    "reading": "neutral",
+    "total_pe_oi": 2614807,
+    "total_ce_oi": 3239423,
+    "spot": 25275.5,
+    "max_pain": 25300.0,
+    "max_pain_dist_pct": -0.1,
     "oi_bias": "balanced",
     "ok": true,
     "error": ""

@@ -1,13 +1,13 @@
 {
   "phase": "paper_trading",
-  "day": 81,
-  "session": "intraday_close",
+  "day": 82,
+  "session": "morning",
   "start_date": "2026-06-22",
   "phase_start_date": "2026-07-15",
-  "last_run_date": "2026-12-31",
-  "last_counted_date": "2026-12-31",
+  "last_run_date": "2027-01-01",
+  "last_counted_date": "2027-01-01",
   "cohort_last_tick_date": "2027-01-01",
-  "last_updated": "2027-01-01T09:52:42.543112",
+  "last_updated": "2027-01-01T10:25:02.441621",
   "focus_stocks": [
     "PIDILITIND.NS",
     "GAIL.NS",
@@ -369,6 +369,7 @@
     "morning": "2027-01-01",
     "midday": "2027-01-01",
     "afternoon": "2027-01-01",
-    "intraday_close": "2027-01-01"
+    "intraday_close": "2027-01-01",
+    "preclose": "2027-01-01"
   }
 }

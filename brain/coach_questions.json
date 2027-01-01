@@ -1,25 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of near_52w_low, bb_lower_bounce, strong_bearish_marubozu mean for a swing trade on ANANTRAJ? Current RSI=22, MACD hist=-1.3476, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "near_52w_low, bb_lower_bounce, strong_bearish_marubozu",
-      "rsi": 22.2
-    },
-    "queued_at": "2027-01-01T03:05:52.115523"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, shooting_star, near_52w_low mean for a swing trade on ANANTRAJ? Current RSI=17, MACD hist=-1.7222, Vol=1.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "adx_strong_trend_down, shooting_star, near_52w_low",
-      "rsi": 17.2
-    },
-    "queued_at": "2027-01-01T04:05:57.430382"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of adx_strong_trend_down, shooting_star, near_52w_low mean for a swing trade on ANANTRAJ? Current RSI=17, MACD hist=-1.7222, Vol=1.7x average. Signal is SELL.",
     "context": {
       "ticker": "ANANTRAJ.NS",
@@ -98,5 +78,25 @@
       "rsi": 40.5
     },
     "queued_at": "2027-01-01T09:52:42.648091"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of spinning_top, inside_bar, full_bearish_alignment mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+14.2269, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "spinning_top, inside_bar, full_bearish_alignment",
+      "rsi": 40.5
+    },
+    "queued_at": "2027-01-01T10:16:32.925332"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of spinning_top, inside_bar, full_bearish_alignment mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+14.2269, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "spinning_top, inside_bar, full_bearish_alignment",
+      "rsi": 40.5
+    },
+    "queued_at": "2027-01-01T10:25:02.561031"
   }
 ]

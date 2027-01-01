@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T10:11:07.473720",
-    "date": "2026-08-25",
-    "ticker": "SBIN.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 44.6,
-    "entry": 1043.9,
-    "stop_loss": 1012.99,
-    "target": 1105.72,
-    "reason": "paper preclose",
-    "patterns": [
-      "full_bullish_alignment",
-      "pivot_s1_breakdown",
-      "pivot_point_test"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T10:11:07.474492",
     "date": "2026-08-25",
     "ticker": "ICICIBANK.NS",
@@ -21322,6 +21304,30 @@
       "adx_strong_trend_down",
       "pivot_s1_breakdown",
       "three_black_crows"
+    ]
+  },
+  {
+    "timestamp": "2027-01-01T07:45:46.659370",
+    "date": "2027-01-01",
+    "ticker": "APLAPOLLO.NS",
+    "session": "afternoon",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.2,
+    "entry": 1547.0,
+    "stop_loss": 1635.43,
+    "target": 1423.2,
+    "reason": "paper afternoon",
+    "patterns": [
+      "pivot_s1_breakdown",
+      "inside_bar",
+      "low_volume_drift",
+      "doji",
+      "three_black_crows",
+      "early_recovery",
+      "adx_strong_trend_down",
+      "spinning_top",
+      "full_bearish_alignment"
     ]
   }
 ]

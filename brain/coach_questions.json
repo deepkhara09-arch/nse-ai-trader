@@ -1,25 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down, rsi_bullish_divergence mean for a swing trade on ADANIENT? Current RSI=9, MACD hist=-12.9917, Vol=0.2x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIENT.NS",
-      "signal": "SELL",
-      "patterns": "pivot_s1_breakdown, adx_strong_trend_down, rsi_bullish_divergence",
-      "rsi": 9.4
-    },
-    "queued_at": "2027-01-01T03:05:52.037057"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of bb_lower_bounce, adx_strong_trend_down, full_bearish_alignment mean for a swing trade on NIACL? Current RSI=20, MACD hist=-0.4886, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "NIACL.NS",
-      "signal": "SELL",
-      "patterns": "bb_lower_bounce, adx_strong_trend_down, full_bearish_alignment",
-      "rsi": 19.6
-    },
-    "queued_at": "2027-01-01T03:05:52.057445"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of bearish_harami, adx_strong_trend_down, pivot_point_test mean for a swing trade on ADANIGREEN? Current RSI=15, MACD hist=-4.3475, Vol=0.9x average. Signal is SELL.",
     "context": {
       "ticker": "ADANIGREEN.NS",
@@ -98,5 +78,25 @@
       "rsi": 40.5
     },
     "queued_at": "2027-01-01T06:16:25.374137"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, inside_bar, low_volume_drift mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+14.2269, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "pivot_s1_breakdown, inside_bar, low_volume_drift",
+      "rsi": 40.5
+    },
+    "queued_at": "2027-01-01T07:45:46.659012"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, inside_bar, low_volume_drift mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+14.2269, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "pivot_s1_breakdown, inside_bar, low_volume_drift",
+      "rsi": 40.5
+    },
+    "queued_at": "2027-01-01T07:45:46.764360"
   }
 ]

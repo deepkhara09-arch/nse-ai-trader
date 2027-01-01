@@ -1,5 +1,5 @@
 {
-  "capital": 78414.13627,
+  "capital": 83804.74107,
   "open_positions": [
     {
       "ticker": "COALINDIA.NS",
@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 384.8,
-      "unrealized_pnl": 51.6,
+      "current_price": 386.7,
+      "unrealized_pnl": 28.8,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -96,8 +96,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 18% vs stop 33% \u2192 35% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 215.8,
-      "unrealized_pnl": 88.56,
+      "current_price": 216.88,
+      "unrealized_pnl": 75.6,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -162,8 +162,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 32% vs stop 47% \u2192 40% win when it resolves, expected -0.1% [unfavourable]"
       ],
-      "current_price": 2214.6,
-      "unrealized_pnl": 101.8,
+      "current_price": 2234.3,
+      "unrealized_pnl": 62.4,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -178,7 +178,7 @@
         "opposing_ratio": 0.42,
         "hist_long_trend": "strong_downtrend"
       },
-      "mfe_pct": 2.62,
+      "mfe_pct": 2.67,
       "mae_pct": -2.49,
       "view_hist": [
         0,
@@ -227,8 +227,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 31% vs stop 49% \u2192 39% win when it resolves, expected -0.5% [unfavourable]"
       ],
-      "current_price": 383.85,
-      "unrealized_pnl": 183.15,
+      "current_price": 388.75,
+      "unrealized_pnl": 129.25,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -248,68 +248,6 @@
       "view_hist": [
         0,
         0,
-        0,
-        0
-      ],
-      "trailing_active": true
-    },
-    {
-      "ticker": "NIACL.NS",
-      "sector": "Insurance",
-      "open_date": "2026-12-28",
-      "open_session": "morning",
-      "action": "SELL",
-      "entry": 135.03,
-      "qty": 40,
-      "invested": 5401.2,
-      "stop_loss": 134.89,
-      "target": 120.57,
-      "style": "swing",
-      "confidence": 79.7,
-      "patterns": [
-        "strong_bearish_marubozu",
-        "engulfing_bearish",
-        "pivot_s1_breakdown",
-        "rsi_bullish_divergence",
-        "adx_strong_trend_down",
-        "low_volume_drift",
-        "full_bearish_alignment"
-      ],
-      "buy_reasons": [
-        "Near lower Bollinger Band",
-        "RSI bullish divergence \u2014 price lower but RSI higher",
-        "All EMAs stacked bearish",
-        "MACD histogram negative",
-        "Negative news sentiment (-0.26, news 1.2x reliable here)",
-        "News sentiment worsening across sessions",
-        "Candlestick: engulfing bearish",
-        "ADX strong trend \u2014 downside momentum confirmed",
-        "Broke below Pivot S1 support \u2014 bearish",
-        "In a long-term strong downtrend (2yr)",
-        "\u2713 Daily setup aligned with the higher-timeframe trend",
-        "Monte Carlo (3000 paths): hits target 40% vs stop 48% \u2192 46% win when it resolves, expected -0.8% [coin-flip]"
-      ],
-      "current_price": 131.89,
-      "unrealized_pnl": 125.6,
-      "max_held_days": 40,
-      "vol_regime_pct": 0.12,
-      "entry_market": {
-        "nifty_trend": "down",
-        "vix": 12.66,
-        "mood": "bearish",
-        "regime": "choppy",
-        "sector_momentum": -0.224,
-        "delivery_signal": "neutral",
-        "rsi": 32.2,
-        "mtf_alignment": "aligned",
-        "opposing_ratio": 0.3,
-        "hist_long_trend": "strong_downtrend"
-      },
-      "mfe_pct": 4.43,
-      "mae_pct": -1.46,
-      "view_hist": [
-        0,
-        1,
         0,
         0
       ],
@@ -1095,6 +1033,78 @@
       "won": false,
       "open_days": 2,
       "forensic_done": true
+    },
+    {
+      "ticker": "NIACL.NS",
+      "sector": "Insurance",
+      "open_date": "2026-12-28",
+      "open_session": "morning",
+      "action": "SELL",
+      "entry": 135.03,
+      "qty": 40,
+      "invested": 5401.2,
+      "stop_loss": 134.89,
+      "target": 120.57,
+      "style": "swing",
+      "confidence": 79.7,
+      "patterns": [
+        "strong_bearish_marubozu",
+        "engulfing_bearish",
+        "pivot_s1_breakdown",
+        "rsi_bullish_divergence",
+        "adx_strong_trend_down",
+        "low_volume_drift",
+        "full_bearish_alignment"
+      ],
+      "buy_reasons": [
+        "Near lower Bollinger Band",
+        "RSI bullish divergence \u2014 price lower but RSI higher",
+        "All EMAs stacked bearish",
+        "MACD histogram negative",
+        "Negative news sentiment (-0.26, news 1.2x reliable here)",
+        "News sentiment worsening across sessions",
+        "Candlestick: engulfing bearish",
+        "ADX strong trend \u2014 downside momentum confirmed",
+        "Broke below Pivot S1 support \u2014 bearish",
+        "In a long-term strong downtrend (2yr)",
+        "\u2713 Daily setup aligned with the higher-timeframe trend",
+        "Monte Carlo (3000 paths): hits target 40% vs stop 48% \u2192 46% win when it resolves, expected -0.8% [coin-flip]"
+      ],
+      "current_price": 133.49,
+      "unrealized_pnl": 61.6,
+      "max_held_days": 40,
+      "vol_regime_pct": 0.12,
+      "entry_market": {
+        "nifty_trend": "down",
+        "vix": 12.66,
+        "mood": "bearish",
+        "regime": "choppy",
+        "sector_momentum": -0.224,
+        "delivery_signal": "neutral",
+        "rsi": 32.2,
+        "mtf_alignment": "aligned",
+        "opposing_ratio": 0.3,
+        "hist_long_trend": "strong_downtrend"
+      },
+      "mfe_pct": 4.43,
+      "mae_pct": -1.46,
+      "view_hist": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "trailing_active": true,
+      "close_date": "2027-01-01",
+      "close_session": "midday",
+      "exit_price": 134.89,
+      "exit_reason": "stop_hit",
+      "pnl": -10.6,
+      "pnl_gross": 5.6,
+      "costs": 16.2,
+      "pnl_pct": -0.2,
+      "won": false,
+      "open_days": 4
     }
   ],
   "daily_snapshots": [
@@ -1260,11 +1270,11 @@
       "daily_pnl": 0.0
     }
   ],
-  "daily_pnl_today": 0.0,
+  "daily_pnl_today": -10.595199999999409,
   "last_snapshot_date": "2026-12-31",
   "lifetime_wins": 8,
-  "lifetime_losses": 3,
-  "lifetime_pnl": 582.72,
+  "lifetime_losses": 4,
+  "lifetime_pnl": 572.12,
   "last_pnl_reset_date": "2027-01-01",
   "max_drawdown_pct": 0.66,
   "current_drawdown_pct": 0.33,

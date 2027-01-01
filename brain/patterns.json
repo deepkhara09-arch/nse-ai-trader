@@ -2731,10 +2731,10 @@
         "last_seen": "2026-08-28"
       },
       "low_volume_drift": {
-        "wins": 1.53,
-        "losses": 2.371,
-        "reliability": 0.395,
-        "last_seen": "2026-12-16"
+        "wins": 1.395,
+        "losses": 3.162,
+        "reliability": 0.306,
+        "last_seen": "2027-01-01"
       },
       "spinning_top": {
         "wins": 3.239,
@@ -2773,10 +2773,10 @@
         "last_seen": "2026-10-19"
       },
       "rsi_bullish_divergence": {
-        "wins": 4.991,
-        "losses": 4.689,
-        "reliability": 0.516,
-        "last_seen": "2026-11-19"
+        "wins": 3.893,
+        "losses": 4.658,
+        "reliability": 0.455,
+        "last_seen": "2027-01-01"
       },
       "inside_bar": {
         "wins": 4.221,
@@ -2827,10 +2827,10 @@
         "last_seen": "2026-10-19"
       },
       "pivot_s1_breakdown": {
-        "wins": 10.474,
-        "losses": 10.447,
-        "reliability": 0.501,
-        "last_seen": "2026-12-24"
+        "wins": 10.001,
+        "losses": 10.975,
+        "reliability": 0.477,
+        "last_seen": "2027-01-01"
       },
       "stoch_rsi_overbought_reversal": {
         "wins": 5.077,
@@ -2935,10 +2935,10 @@
         "last_seen": "2026-12-16"
       },
       "engulfing_bearish": {
-        "wins": 1.989,
-        "losses": 3.031,
-        "reliability": 0.396,
-        "last_seen": "2026-11-06"
+        "wins": 1.439,
+        "losses": 3.193,
+        "reliability": 0.311,
+        "last_seen": "2027-01-01"
       },
       "strong_bullish_marubozu": {
         "wins": 1.605,
@@ -2953,10 +2953,10 @@
         "last_seen": "2026-12-09"
       },
       "full_bearish_alignment": {
-        "wins": 14.157,
-        "losses": 9.134,
-        "reliability": 0.608,
-        "last_seen": "2026-12-24"
+        "wins": 13.518,
+        "losses": 9.722,
+        "reliability": 0.582,
+        "last_seen": "2027-01-01"
       },
       "three_black_crows": {
         "wins": 3.233,
@@ -2965,10 +2965,10 @@
         "last_seen": "2026-12-24"
       },
       "strong_bearish_marubozu": {
-        "wins": 5.374,
-        "losses": 1.91,
-        "reliability": 0.738,
-        "last_seen": "2026-11-27"
+        "wins": 4.39,
+        "losses": 2.56,
+        "reliability": 0.632,
+        "last_seen": "2027-01-01"
       },
       "gap_up_reversal": {
         "wins": 0.0,
@@ -2989,10 +2989,10 @@
         "last_seen": "2026-09-23"
       },
       "adx_strong_trend_down": {
-        "wins": 6.239,
-        "losses": 5.872,
-        "reliability": 0.515,
-        "last_seen": "2026-12-24"
+        "wins": 5.957,
+        "losses": 6.607,
+        "reliability": 0.474,
+        "last_seen": "2027-01-01"
       },
       "oversold_macd_reversal": {
         "wins": 0.0,
@@ -4276,5 +4276,62 @@
         }
       }
     }
+  },
+  "NIACL.NS": {
+    "reliable_patterns": {
+      "strong_bearish_marubozu": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2027-01-01"
+      },
+      "engulfing_bearish": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2027-01-01"
+      },
+      "pivot_s1_breakdown": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2027-01-01"
+      },
+      "rsi_bullish_divergence": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2027-01-01"
+      },
+      "adx_strong_trend_down": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2027-01-01"
+      },
+      "low_volume_drift": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2027-01-01"
+      },
+      "full_bearish_alignment": {
+        "wins": 0.0,
+        "losses": 1.0,
+        "reliability": 0.333,
+        "last_seen": "2027-01-01"
+      }
+    },
+    "preferred_style": "swing",
+    "swing_wins": 0,
+    "swing_losses": 1,
+    "intraday_wins": 0,
+    "intraday_losses": 0,
+    "long_term_wins": 0,
+    "long_term_losses": 0,
+    "atr_stop_hits": 1,
+    "atr_target_hits": 0,
+    "atr_multiplier": 2.5,
+    "last_updated": "2027-01-01"
   }
 }

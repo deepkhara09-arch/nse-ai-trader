@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "session": "morning",
+  "session": "midday",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25309.9,
@@ -61,8 +61,7 @@
   "market_mood": "bearish",
   "trade_allowed": true,
   "warnings": [
-    "Nifty choppy intraday \u2014 wait for cleaner setups",
-    "Global macro risk-off (-0.24) \u2014 The global macro setup is tilted toward risk-off sentiment (reading -0.24), driven by approximately 1% overnight losses "
+    "Global macro risk-off (-0.24) \u2014 Overall macro mood is risk-off (-0.24). US Dow -0.9% overnight. USD/INR -0.1%. Notable: US Fed rate hike / hawkish; Geop"
   ],
   "leading_sectors": [],
   "market_regime": "normal",
@@ -72,14 +71,14 @@
     "Pharma",
     "Infra"
   ],
-  "intraday_regime": "choppy",
+  "intraday_regime": "mixed",
   "macro": {
     "date": "2027-01-01",
-    "session": "preopen",
-    "generated_at": "2027-01-01T03:05:50.453419",
-    "global_score": 0.053,
+    "session": "midday",
+    "generated_at": "2027-01-01T06:16:12.075990",
+    "global_score": 0.061,
     "india_score": -0.6,
-    "overall_score": -0.241,
+    "overall_score": -0.236,
     "mood": "risk_off",
     "drivers": [
       "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -109,11 +108,11 @@
         "chg_pct": 0.5
       },
       "usdinr": {
-        "last": 93.68,
-        "chg_pct": 0.12
+        "last": 93.64,
+        "chg_pct": -0.05
       }
     },
-    "summary": "The global macro setup is tilted toward risk-off sentiment (reading -0.24), driven by approximately 1% overnight losses across major US indices and a 0.1% uptick in USDINR. This weak handover points to a cautious, negative opening cue for the Nifty, despite minor resilience in the Nikkei (+0.5%). A primary risk to monitor is escalating global trade tension following Trump's hike on Canadian auto tariffs to 35%, alongside simmering US-China friction over Taiwan.",
+    "summary": "Overall macro mood is risk-off (-0.24). US Dow -0.9% overnight. USD/INR -0.1%. Notable: US Fed rate hike / hawkish; Geopolitical conflict / war; Tariffs / trade war.",
     "playbook": [
       "Hawkish Fed pressures Nifty via FII outflows and stronger USD.",
       "Geopolitical shocks trigger global risk-off; gold up, equities down initially.",

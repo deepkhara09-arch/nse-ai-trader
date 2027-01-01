@@ -16628,16 +16628,16 @@
     "date": "2027-01-01",
     "ranked": [
       {
-        "ticker": "EMAMILTD.NS",
-        "rank": 1,
-        "composite_score": 60.87,
-        "success_probability": 0.55
-      },
-      {
         "ticker": "UNIONBANK.NS",
-        "rank": 2,
+        "rank": 1,
         "composite_score": 60.83,
         "success_probability": 0.538
+      },
+      {
+        "ticker": "EMAMILTD.NS",
+        "rank": 2,
+        "composite_score": 60.46,
+        "success_probability": 0.55
       },
       {
         "ticker": "INDUSINDBK.NS",
@@ -16652,21 +16652,21 @@
         "success_probability": 0.527
       },
       {
-        "ticker": "LICI.NS",
+        "ticker": "HDFCAMC.NS",
         "rank": 5,
-        "composite_score": 58.24,
-        "success_probability": 0.536
+        "composite_score": 57.28,
+        "success_probability": 0.532
       },
       {
-        "ticker": "HDFCAMC.NS",
+        "ticker": "LICI.NS",
         "rank": 6,
-        "composite_score": 58.13,
-        "success_probability": 0.532
+        "composite_score": 57.26,
+        "success_probability": 0.536
       },
       {
         "ticker": "COALINDIA.NS",
         "rank": 7,
-        "composite_score": 57.22,
+        "composite_score": 56.87,
         "success_probability": 0.515
       },
       {
@@ -16684,26 +16684,26 @@
       {
         "ticker": "SIEMENS.NS",
         "rank": 10,
-        "composite_score": 53.7,
+        "composite_score": 53.72,
         "success_probability": 0.517
       },
       {
         "ticker": "BEL.NS",
         "rank": 11,
-        "composite_score": 52.05,
+        "composite_score": 51.85,
         "success_probability": 0.485
       },
       {
-        "ticker": "ICICIBANK.NS",
+        "ticker": "PIDILITIND.NS",
         "rank": 12,
-        "composite_score": 51.46,
-        "success_probability": 0.486
+        "composite_score": 51.52,
+        "success_probability": 0.585
       },
       {
-        "ticker": "PIDILITIND.NS",
+        "ticker": "ICICIBANK.NS",
         "rank": 13,
-        "composite_score": 51.29,
-        "success_probability": 0.585
+        "composite_score": 51.46,
+        "success_probability": 0.486
       },
       {
         "ticker": "GAIL.NS",
@@ -16714,7 +16714,7 @@
       {
         "ticker": "ONGC.NS",
         "rank": 15,
-        "composite_score": 43.87,
+        "composite_score": 43.77,
         "success_probability": 0.503
       }
     ]

@@ -1,25 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of early_recovery, adx_strong_trend_down, pivot_s1_breakdown mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+15.8257, Vol=1.0x average. Signal is SELL.",
-    "context": {
-      "ticker": "APLAPOLLO.NS",
-      "signal": "SELL",
-      "patterns": "early_recovery, adx_strong_trend_down, pivot_s1_breakdown",
-      "rsi": 41.0
-    },
-    "queued_at": "2026-12-31T10:19:19.463273"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of strong_bearish_marubozu, pivot_s1_breakdown, adx_strong_trend_down mean for a swing trade on ANANTRAJ? Current RSI=22, MACD hist=-1.3476, Vol=0.7x average. Signal is SELL.",
-    "context": {
-      "ticker": "ANANTRAJ.NS",
-      "signal": "SELL",
-      "patterns": "strong_bearish_marubozu, pivot_s1_breakdown, adx_strong_trend_down",
-      "rsi": 22.2
-    },
-    "queued_at": "2026-12-31T10:19:19.486483"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of pivot_s1_breakdown, adx_strong_trend_down, rsi_bullish_divergence mean for a swing trade on ADANIENT? Current RSI=9, MACD hist=-12.9917, Vol=0.2x average. Signal is SELL.",
     "context": {
       "ticker": "ADANIENT.NS",
@@ -98,5 +78,25 @@
       "rsi": 17.2
     },
     "queued_at": "2027-01-01T04:05:57.601211"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of spinning_top, doji, full_bearish_alignment mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+14.2269, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "spinning_top, doji, full_bearish_alignment",
+      "rsi": 40.5
+    },
+    "queued_at": "2027-01-01T06:16:25.190978"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of spinning_top, doji, full_bearish_alignment mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+14.2269, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "spinning_top, doji, full_bearish_alignment",
+      "rsi": 40.5
+    },
+    "queued_at": "2027-01-01T06:16:25.374137"
   }
 ]

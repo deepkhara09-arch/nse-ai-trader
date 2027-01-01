@@ -1,25 +1,5 @@
 [
   {
-    "question": "In Indian NSE markets, what does the combination of bearish_harami, adx_strong_trend_down, pivot_point_test mean for a swing trade on ADANIGREEN? Current RSI=15, MACD hist=-4.3475, Vol=0.9x average. Signal is SELL.",
-    "context": {
-      "ticker": "ADANIGREEN.NS",
-      "signal": "SELL",
-      "patterns": "bearish_harami, adx_strong_trend_down, pivot_point_test",
-      "rsi": 14.6
-    },
-    "queued_at": "2027-01-01T03:05:52.076476"
-  },
-  {
-    "question": "In Indian NSE markets, what does the combination of early_recovery, doji, adx_strong_trend_down mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+15.8257, Vol=1.0x average. Signal is SELL.",
-    "context": {
-      "ticker": "APLAPOLLO.NS",
-      "signal": "SELL",
-      "patterns": "early_recovery, doji, adx_strong_trend_down",
-      "rsi": 41.0
-    },
-    "queued_at": "2027-01-01T03:05:52.089334"
-  },
-  {
     "question": "In Indian NSE markets, what does the combination of near_52w_low, bb_lower_bounce, strong_bearish_marubozu mean for a swing trade on ANANTRAJ? Current RSI=22, MACD hist=-1.3476, Vol=0.7x average. Signal is SELL.",
     "context": {
       "ticker": "ANANTRAJ.NS",
@@ -98,5 +78,25 @@
       "rsi": 40.5
     },
     "queued_at": "2027-01-01T07:45:46.764360"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of early_recovery, spinning_top, low_volume_drift mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+14.2269, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "early_recovery, spinning_top, low_volume_drift",
+      "rsi": 40.5
+    },
+    "queued_at": "2027-01-01T09:45:41.435610"
+  },
+  {
+    "question": "In Indian NSE markets, what does the combination of early_recovery, spinning_top, low_volume_drift mean for a swing trade on APLAPOLLO? Current RSI=41, MACD hist=+14.2269, Vol=0.4x average. Signal is SELL.",
+    "context": {
+      "ticker": "APLAPOLLO.NS",
+      "signal": "SELL",
+      "patterns": "early_recovery, spinning_top, low_volume_drift",
+      "rsi": 40.5
+    },
+    "queued_at": "2027-01-01T09:52:42.648091"
   }
 ]

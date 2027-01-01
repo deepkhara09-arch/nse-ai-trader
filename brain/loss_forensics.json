@@ -121,13 +121,14 @@
       "avg_loss_pct": 4.27
     },
     "weak_pattern:low_volume_drift": {
-      "count": 1,
-      "sum_loss_pct": 3.66,
-      "last": "2026-09-15",
+      "count": 2,
+      "sum_loss_pct": 3.8600000000000003,
+      "last": "2027-01-01",
       "examples": [
-        "SIEMENS"
+        "SIEMENS",
+        "NIACL"
       ],
-      "avg_loss_pct": 3.66
+      "avg_loss_pct": 1.93
     }
   },
   "patterns": {
@@ -147,10 +148,10 @@
     },
     "low_volume_drift": {
       "wins": 2,
-      "losses": 3,
+      "losses": 4,
       "sum_win_pct": 7.33,
-      "sum_loss_pct": 10.15,
-      "edge": -0.188
+      "sum_loss_pct": 10.35,
+      "edge": -0.168
     },
     "spinning_top": {
       "wins": 3,
@@ -196,10 +197,10 @@
     },
     "rsi_bullish_divergence": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "sum_win_pct": 33.379999999999995,
-      "sum_loss_pct": 13.32,
-      "edge": 0.608
+      "sum_loss_pct": 13.52,
+      "edge": 0.552
     },
     "inside_bar": {
       "wins": 7,
@@ -259,10 +260,10 @@
     },
     "pivot_s1_breakdown": {
       "wins": 14,
-      "losses": 14,
+      "losses": 15,
       "sum_win_pct": 90.3,
-      "sum_loss_pct": 44.510000000000005,
-      "edge": 0.545
+      "sum_loss_pct": 44.71000000000001,
+      "edge": 0.524
     },
     "stoch_rsi_overbought_reversal": {
       "wins": 7,
@@ -385,10 +386,10 @@
     },
     "engulfing_bearish": {
       "wins": 2,
-      "losses": 4,
+      "losses": 5,
       "sum_win_pct": 10.600000000000001,
-      "sum_loss_pct": 9.850000000000001,
-      "edge": 0.042
+      "sum_loss_pct": 10.05,
+      "edge": 0.026
     },
     "strong_bullish_marubozu": {
       "wins": 2,
@@ -406,10 +407,10 @@
     },
     "full_bearish_alignment": {
       "wins": 13,
-      "losses": 8,
+      "losses": 9,
       "sum_win_pct": 80.14,
-      "sum_loss_pct": 34.87,
-      "edge": 0.719
+      "sum_loss_pct": 35.07,
+      "edge": 0.683
     },
     "three_black_crows": {
       "wins": 4,
@@ -420,9 +421,9 @@
     },
     "strong_bearish_marubozu": {
       "wins": 6,
-      "losses": 3,
+      "losses": 4,
       "sum_win_pct": 42.540000000000006,
-      "sum_loss_pct": 7.609999999999999,
+      "sum_loss_pct": 7.81,
       "edge": 1.0
     },
     "gap_up_reversal": {
@@ -448,10 +449,10 @@
     },
     "adx_strong_trend_down": {
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "sum_win_pct": 45.16,
-      "sum_loss_pct": 23.130000000000003,
-      "edge": 0.565
+      "sum_loss_pct": 23.330000000000002,
+      "edge": 0.52
     },
     "oversold_macd_reversal": {
       "wins": 0,
@@ -847,6 +848,14 @@
       "loss_pct": 6.92,
       "causes": [
         "weak_pattern:pivot_point_test"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "NIACL",
+      "loss_pct": 0.2,
+      "causes": [
+        "weak_pattern:low_volume_drift"
       ]
     }
   ]

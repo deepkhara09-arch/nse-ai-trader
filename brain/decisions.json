@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-08-25T10:11:07.474492",
-    "date": "2026-08-25",
-    "ticker": "ICICIBANK.NS",
-    "session": "preclose",
-    "action": "BUY",
-    "signal": "BUY",
-    "confidence": 61.4,
-    "entry": 1420.8,
-    "stop_loss": 1391.97,
-    "target": 1478.46,
-    "reason": "paper preclose",
-    "patterns": [
-      "three_white_soldiers",
-      "supertrend_bullish",
-      "pivot_point_test",
-      "outside_bar",
-      "rsi_bearish_divergence",
-      "stoch_rsi_oversold_reversal"
-    ]
-  },
-  {
     "timestamp": "2026-08-25T10:11:07.475492",
     "date": "2026-08-25",
     "ticker": "UNIONBANK.NS",
@@ -21328,6 +21307,30 @@
       "adx_strong_trend_down",
       "spinning_top",
       "full_bearish_alignment"
+    ]
+  },
+  {
+    "timestamp": "2027-01-01T09:45:41.436017",
+    "date": "2027-01-01",
+    "ticker": "APLAPOLLO.NS",
+    "session": "intraday_close",
+    "action": "SELL",
+    "signal": "SELL",
+    "confidence": 58.2,
+    "entry": 1542.0,
+    "stop_loss": 1630.43,
+    "target": 1418.2,
+    "reason": "paper intraday_close",
+    "patterns": [
+      "early_recovery",
+      "spinning_top",
+      "low_volume_drift",
+      "three_black_crows",
+      "doji",
+      "inside_bar",
+      "full_bearish_alignment",
+      "adx_strong_trend_down",
+      "pivot_s1_breakdown"
     ]
   }
 ]

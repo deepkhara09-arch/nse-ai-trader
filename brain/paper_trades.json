@@ -37,8 +37,8 @@
         "\u26a0 Sector momentum +0.40 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 12% vs stop 48% \u2192 20% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 388.5,
-      "unrealized_pnl": 7.2,
+      "current_price": 390.1,
+      "unrealized_pnl": -12.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.063,
       "entry_market": {
@@ -60,7 +60,7 @@
         0
       ],
       "mfe_pct": 3.37,
-      "mae_pct": -0.09
+      "mae_pct": -1.09
     },
     {
       "ticker": "ONGC.NS",
@@ -96,8 +96,8 @@
         "\u2713 Daily setup aligned with the higher-timeframe trend",
         "Monte Carlo (3000 paths): hits target 18% vs stop 33% \u2192 35% win when it resolves, expected +0.0% [unfavourable]"
       ],
-      "current_price": 217.2,
-      "unrealized_pnl": 71.76,
+      "current_price": 217.36,
+      "unrealized_pnl": 69.84,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -162,8 +162,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 32% vs stop 47% \u2192 40% win when it resolves, expected -0.1% [unfavourable]"
       ],
-      "current_price": 2242.0,
-      "unrealized_pnl": 47.0,
+      "current_price": 2243.5,
+      "unrealized_pnl": 44.0,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -227,8 +227,8 @@
         "\u26a0 Sector momentum +0.28 \u2014 shorting a rising sector needs extra conviction",
         "Monte Carlo (3000 paths): hits target 31% vs stop 49% \u2192 39% win when it resolves, expected -0.5% [unfavourable]"
       ],
-      "current_price": 389.4,
-      "unrealized_pnl": 122.1,
+      "current_price": 386.25,
+      "unrealized_pnl": 156.75,
       "max_held_days": 40,
       "vol_regime_pct": 0.09,
       "entry_market": {
@@ -1104,7 +1104,8 @@
       "costs": 16.2,
       "pnl_pct": -0.2,
       "won": false,
-      "open_days": 4
+      "open_days": 4,
+      "forensic_done": true
     }
   ],
   "daily_snapshots": [
@@ -1268,16 +1269,23 @@
       "capital": 78414.14,
       "open_positions": 5,
       "daily_pnl": 0.0
+    },
+    {
+      "date": "2027-01-01",
+      "portfolio_value": 100347.19,
+      "capital": 83804.74,
+      "open_positions": 4,
+      "daily_pnl": -10.6
     }
   ],
   "daily_pnl_today": -10.595199999999409,
-  "last_snapshot_date": "2026-12-31",
+  "last_snapshot_date": "2027-01-01",
   "lifetime_wins": 8,
   "lifetime_losses": 4,
   "lifetime_pnl": 572.12,
   "last_pnl_reset_date": "2027-01-01",
   "max_drawdown_pct": 0.66,
-  "current_drawdown_pct": 0.33,
+  "current_drawdown_pct": 0.5,
   "portfolio_peak": 100854.43,
-  "sessions_since_peak": 1
+  "sessions_since_peak": 2
 }

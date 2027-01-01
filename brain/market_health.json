@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "session": "afternoon",
+  "session": "intraday_close",
   "nifty": {
     "symbol": "^NSEI",
     "value": 25309.9,
@@ -27,11 +27,11 @@
   "sectors": {
     "IT": {
       "symbol": "ITBEES.NS",
-      "value": 35.6,
-      "day_change_pct": 1.34,
-      "trend_5d": "down",
-      "trend_20d": "strong_down",
-      "ath_pct_60d": -9.53
+      "value": 35.66,
+      "day_change_pct": 0.17,
+      "trend_5d": "up",
+      "trend_20d": "down",
+      "ath_pct_60d": -9.38
     },
     "Pharma": {
       "symbol": "PHARMABEES.NS",
@@ -43,19 +43,19 @@
     },
     "Bank": {
       "symbol": "BANKBEES.NS",
-      "value": 648.33,
-      "day_change_pct": -0.14,
+      "value": 650.86,
+      "day_change_pct": 0.39,
       "trend_5d": "sideways",
       "trend_20d": "down",
-      "ath_pct_60d": -4.18
+      "ath_pct_60d": -3.81
     },
     "Infra": {
       "symbol": "INFRABEES.NS",
-      "value": 938.22,
-      "day_change_pct": -0.41,
-      "trend_5d": "down",
+      "value": 943.72,
+      "day_change_pct": 0.59,
+      "trend_5d": "sideways",
       "trend_20d": "strong_down",
-      "ath_pct_60d": -6.94
+      "ath_pct_60d": -6.4
     }
   },
   "market_mood": "bearish",
@@ -63,13 +63,13 @@
   "warnings": [
     "Global macro risk-off (-0.24) \u2014 Overall macro mood is risk-off (-0.24). US Dow -0.9% overnight. USD/INR -0.1%. Notable: US Fed rate hike / hawkish; Geop"
   ],
-  "leading_sectors": [],
+  "leading_sectors": [
+    "IT"
+  ],
   "market_regime": "normal",
-  "sector_breadth": 0.0,
+  "sector_breadth": 0.25,
   "lagging_sectors": [
-    "IT",
-    "Pharma",
-    "Infra"
+    "Pharma"
   ],
   "intraday_regime": "mixed",
   "macro": {
